@@ -1,0 +1,23 @@
+# Espada de Redención
+
+![](../../iconos/redemption_sword.png)
+
+_Arma · Épico_
+
+> La recompensa de Lobbe por el trofeo de la Matriarca. Su filo todavía gotea verde.
+
+## Características
+
+- Una mano
+- Mano principal
+- Daño: 26 - 36
+- Velocidad de ataque: Media
+- Rango: 1 m
+- Nivel requerido: 10
+- Vitalidad +5
+- Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.
+- Peso: 2 kg
+
+## Cómo se consigue
+
+- Recompensa a elegir de la misión [Matriarca](../misiones/quest_lobbe_matriarch.md)

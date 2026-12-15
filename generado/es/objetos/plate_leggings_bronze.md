@@ -1,0 +1,21 @@
+# Perneras de placas (bronce)
+
+![](../../iconos/plate_leggings_bronze.png)
+
+_Armadura · Común_
+
+> Perneras de cuero reforzadas con placas de bronce.
+
+## Características
+
+- Piernas
+- Armadura: 15
+- Nivel requerido: 1
+- Material: Bronce
+- Peso: 2 kg
+
+## Cómo se consigue
+
+- Puede caer como equipo al azar de [Araña diminuta del bosque](../criaturas/tiny_forest_spider.md), [Araña diminuta del bosque](../criaturas/tiny_forest_spider.md) (élite), [Araña del bosque](../criaturas/medium_forest_spider.md), [Araña del bosque](../criaturas/medium_forest_spider.md) (élite), [Araña grande del bosque](../criaturas/forest_spider.md)
+- Se compra a [Nivo](../personajes/nivo.md) por 55 o
+- Se fabrica en [Herrería](../recetas/smithing.md)

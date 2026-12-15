@@ -1,0 +1,129 @@
+/* Colores y fuentes del juego: la paleta de la UI ("A Heráldica", scripts/ui/UiPalette.gd) y las
+   fuentes de assets/ui/fonts (Fira Sans para el texto, Alegreya SC para los títulos; las dos
+   SIL OFL 1.1, licencias en public/fonts). */
+
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/fonts/FiraSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/fonts/FiraSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Alegreya SC';
+  src: url('/fonts/AlegreyaSC-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Alegreya SC';
+  src: url('/fonts/AlegreyaSC-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --vp-font-family-base: 'Fira Sans', ui-sans-serif, system-ui, sans-serif;
+  --vr-title-font: 'Alegreya SC', Georgia, serif;
+
+  /* Claro: el oro no se lee sobre blanco, va el bronce. */
+  --vp-c-brand-1: #8a6332;
+  --vp-c-brand-2: #a87a3d;
+  --vp-c-brand-3: #8a6332;
+  --vp-c-brand-soft: rgba(204, 146, 45, 0.16);
+}
+
+.dark {
+  --vp-c-bg: #0f0b08;         /* PANEL */
+  --vp-c-bg-alt: #16110d;
+  --vp-c-bg-soft: #1b1714;    /* IRON_DARK */
+  --vp-c-bg-elv: #1b1714;
+  --vp-c-text-1: #f7ebd1;     /* TEXT */
+  --vp-c-text-2: #b8a694;     /* MUTED */
+  --vp-c-text-3: #857a6b;     /* DIM */
+  --vp-c-divider: #36312d;    /* IRON */
+  --vp-c-border: #4a3a26;
+  --vp-c-gutter: #000;
+
+  --vp-c-brand-1: #e8b546;    /* GOLD */
+  --vp-c-brand-2: #ffd966;    /* GOLD_BRIGHT */
+  --vp-c-brand-3: #cc922d;    /* GILT */
+  --vp-c-brand-soft: rgba(232, 181, 70, 0.14);
+
+  --vp-button-brand-text: #0f0b08;
+  --vp-button-brand-hover-text: #0f0b08;
+  --vp-button-brand-active-text: #0f0b08;
+
+  /* Botones secundarios en hierro con filete de bronce, como los del juego. */
+  --vp-button-alt-bg: #1b1714;
+  --vp-button-alt-border: #8a6332;
+  --vp-button-alt-text: #f7ebd1;
+  --vp-button-alt-hover-bg: #36312d;
+  --vp-button-alt-hover-border: #cc922d;
+  --vp-button-alt-hover-text: #ffd966;
+  --vp-button-alt-active-bg: #36312d;
+  --vp-button-alt-active-border: #cc922d;
+  --vp-button-alt-active-text: #ffd966;
+
+  --vp-home-hero-name-color: #e8b546;
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(242, 76, 39, 0.28) 0%, rgba(15, 11, 8, 0) 65%);
+  --vp-home-hero-image-filter: blur(48px);
+}
+
+/* Títulos con la fuente de las ventanas del juego. */
+.vp-doc h1,
+.vp-doc h2,
+.VPHero .name,
+.VPHero .text,
+.VPFeature .title,
+.VPNavBarTitle .title {
+  font-family: var(--vr-title-font);
+  letter-spacing: 0.01em;
+}
+.vp-doc h1 {
+  color: var(--vp-c-brand-1);
+}
+.vp-doc h2 {
+  border-top-color: var(--vp-c-divider);
+}
+
+/* La descripción de un objeto, como en el tooltip: gris y sin raya. */
+.vp-doc blockquote {
+  border-left-color: var(--vp-c-brand-3);
+  font-style: italic;
+}
+
+/* Íconos de los objetos. */
+.vp-doc table img {
+  display: inline-block;
+  vertical-align: middle;
+  /* En el celular la columna se achica y el ícono quedaba de 8 px. */
+  width: 32px;
+  min-width: 32px;
+  max-width: none;
+}
+.vp-doc > div > p > img {
+  width: 96px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 6px;
+  background: var(--vp-c-bg-soft);
+}
+
+/* Teclas de la página de Controles. */
+.vp-doc kbd {
+  display: inline-block;
+  min-width: 1.8em;
+  padding: 1px 7px;
+  border: 1px solid var(--vp-c-border);
+  border-bottom-width: 3px;
+  border-radius: 4px;
+  background: var(--vp-c-bg-soft);
+  font-family: var(--vp-font-family-base);
+  font-size: 0.85em;
+  text-align: center;
+}

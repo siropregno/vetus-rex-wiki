@@ -1,0 +1,11 @@
+# Infested Forest
+
+## Creatures
+
+- [Tiny Forest Spider](../creatures/tiny_forest_spider.md)
+- [Forest Spider](../creatures/medium_forest_spider.md)
+
+## Materials to gather
+
+- [White Daisy](../items/craft_flower.md)
+- [Oak Log](../items/log_oak.md)

@@ -1,0 +1,4681 @@
+{
+  "controls": [
+    {
+      "actions": [
+        {
+          "id": "forward",
+          "key": "W",
+          "name": "Avanzar"
+        },
+        {
+          "id": "backward",
+          "key": "S",
+          "name": "Retroceder"
+        },
+        {
+          "id": "left",
+          "key": "A",
+          "name": "Moverse a la izquierda"
+        },
+        {
+          "id": "right",
+          "key": "D",
+          "name": "Moverse a la derecha"
+        },
+        {
+          "id": "rotate_left",
+          "key": "Q",
+          "name": "Girar a la izquierda"
+        },
+        {
+          "id": "rotate_right",
+          "key": "E",
+          "name": "Girar a la derecha"
+        },
+        {
+          "id": "jump",
+          "key": "Espacio",
+          "name": "Saltar"
+        },
+        {
+          "id": "auto_run",
+          "key": "F",
+          "name": "Correr automático"
+        }
+      ],
+      "title": "Movimiento"
+    },
+    {
+      "actions": [
+        {
+          "id": "toggle_combat",
+          "key": "Ctrl",
+          "name": "Modo combate (toque)"
+        },
+        {
+          "id": "unstuck",
+          "key": "Ctrl+R",
+          "name": "Desatascar"
+        },
+        {
+          "id": "ping",
+          "key": "G",
+          "name": "Ping (Shift: marcador de mapa)"
+        }
+      ],
+      "title": "Combate y cámara"
+    },
+    {
+      "actions": [
+        {
+          "id": "character-panel-toggle",
+          "key": "C",
+          "name": "Personaje"
+        },
+        {
+          "id": "inventory-panel-toggle",
+          "key": "I",
+          "name": "Inventario"
+        },
+        {
+          "id": "skills-panel-toggle",
+          "key": "P",
+          "name": "Habilidades"
+        },
+        {
+          "id": "crafting-panel-toggle",
+          "key": "K",
+          "name": "Fabricación"
+        },
+        {
+          "id": "bestiary-toggle",
+          "key": "B",
+          "name": "Atlas"
+        },
+        {
+          "id": "achievements-toggle",
+          "key": "L",
+          "name": "Logros"
+        },
+        {
+          "id": "friends-toggle",
+          "key": "J",
+          "name": "Amigos"
+        },
+        {
+          "id": "map-panel-toggle",
+          "key": "M",
+          "name": "Mapa"
+        },
+        {
+          "id": "minimap-zoom",
+          "key": "N",
+          "name": "Zoom del minimapa"
+        },
+        {
+          "id": "chat-panel-toggle",
+          "key": "T",
+          "name": "Chat"
+        },
+        {
+          "id": "options-menu-toggle",
+          "key": "O",
+          "name": "Opciones"
+        },
+        {
+          "id": "toggle-ui",
+          "key": "Alt+Z",
+          "name": "Ocultar interfaz"
+        }
+      ],
+      "title": "Ventanas"
+    },
+    {
+      "actions": [
+        {
+          "id": "skill_1",
+          "key": "1",
+          "name": "Casillero de habilidad 1"
+        },
+        {
+          "id": "skill_2",
+          "key": "2",
+          "name": "Casillero de habilidad 2"
+        },
+        {
+          "id": "skill_3",
+          "key": "3",
+          "name": "Casillero de habilidad 3"
+        },
+        {
+          "id": "skill_4",
+          "key": "4",
+          "name": "Casillero de habilidad 4"
+        },
+        {
+          "id": "skill_5",
+          "key": "5",
+          "name": "Casillero de habilidad 5"
+        },
+        {
+          "id": "skill_6",
+          "key": "6",
+          "name": "Casillero de habilidad 6"
+        },
+        {
+          "id": "skill_7",
+          "key": "7",
+          "name": "Casillero de habilidad 7"
+        },
+        {
+          "id": "skill_8",
+          "key": "8",
+          "name": "Casillero de habilidad 8"
+        },
+        {
+          "id": "skill_9",
+          "key": "9",
+          "name": "Casillero de habilidad 9"
+        },
+        {
+          "id": "skill_10",
+          "key": "0",
+          "name": "Casillero de habilidad 10"
+        },
+        {
+          "id": "skill_11",
+          "key": "Minus",
+          "name": "Casillero de habilidad 11"
+        },
+        {
+          "id": "skill_12",
+          "key": "Equal",
+          "name": "Casillero de habilidad 12"
+        }
+      ],
+      "title": "Barra de habilidades"
+    }
+  ],
+  "creatures": {
+    "fire_spider": {
+      "elite": {},
+      "id": "fire_spider",
+      "name": "Araña de fuego",
+      "stats": {
+        "armor": 0,
+        "damage": 100,
+        "damage_max": 123,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Seda de araña"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Colmillo de araña"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 143,
+        "gold_min": 48,
+        "health": 400,
+        "health_max": 532,
+        "level": 8,
+        "level_max": 11,
+        "powers": [
+          {
+            "id": "burning_bite",
+            "name": "Mordida ardiente",
+            "rank": 3
+          },
+          {
+            "id": "ember_burst",
+            "name": "Estallido de brasas",
+            "rank": 3
+          }
+        ],
+        "rank": "Élite",
+        "speed": 3.0
+      },
+      "subtitle": "Élite",
+      "zones": [
+        {
+          "id": "golden-forest",
+          "name": "Bosque Dorado"
+        }
+      ]
+    },
+    "forest_spider": {
+      "elite": {},
+      "id": "forest_spider",
+      "name": "Araña grande del bosque",
+      "stats": {
+        "armor": 0,
+        "damage": 86,
+        "damage_max": 86,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Seda de araña"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Colmillo de araña"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 20,
+        "gold_min": 7,
+        "health": 85,
+        "health_max": 85,
+        "level": 5,
+        "level_max": 5,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Mordida venenosa",
+            "rank": 3
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monstruo",
+      "zones": [
+        {
+          "id": "spider-nest",
+          "name": "Nido de arañas"
+        }
+      ]
+    },
+    "medium_forest_spider": {
+      "elite": {
+        "armor": 0,
+        "damage": 84,
+        "damage_max": 84,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Seda de araña"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Colmillo de araña"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 83,
+        "gold_min": 28,
+        "health": 350,
+        "health_max": 350,
+        "level": 4,
+        "level_max": 4,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Mordida venenosa",
+            "rank": 2
+          }
+        ],
+        "rank": "Élite",
+        "speed": 3.0
+      },
+      "id": "medium_forest_spider",
+      "name": "Araña del bosque",
+      "stats": {
+        "armor": 0,
+        "damage": 56,
+        "damage_max": 56,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Seda de araña"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Colmillo de araña"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 14,
+        "gold_min": 5,
+        "health": 70,
+        "health_max": 70,
+        "level": 3,
+        "level_max": 3,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Mordida venenosa",
+            "rank": 2
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monstruo",
+      "zones": [
+        {
+          "id": "infested-forest",
+          "name": "Bosque infestado"
+        }
+      ]
+    },
+    "spider_matriarch": {
+      "elite": {},
+      "id": "spider_matriarch",
+      "name": "Araña matriarca",
+      "stats": {
+        "armor": 0,
+        "damage": 72,
+        "damage_max": 72,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Seda de araña"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Colmillo de araña"
+          },
+          {
+            "item": "steel_scrap",
+            "max": 4,
+            "min": 2,
+            "name": "Trozo de acero"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 173,
+        "gold_min": 58,
+        "health": 6000,
+        "health_max": 6000,
+        "level": 10,
+        "level_max": 10,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Mordida venenosa",
+            "rank": 3
+          }
+        ],
+        "rank": "Único",
+        "speed": 3.0
+      },
+      "subtitle": "Único",
+      "zones": [
+        {
+          "id": "spider-nest",
+          "name": "Nido de arañas"
+        }
+      ]
+    },
+    "tiny_forest_spider": {
+      "elite": {
+        "armor": 0,
+        "damage": 27,
+        "damage_max": 27,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Seda de araña"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Colmillo de araña"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 53,
+        "gold_min": 18,
+        "health": 275,
+        "health_max": 275,
+        "level": 2,
+        "level_max": 2,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Mordida venenosa",
+            "rank": 1
+          }
+        ],
+        "rank": "Élite",
+        "speed": 3.0
+      },
+      "id": "tiny_forest_spider",
+      "name": "Araña diminuta del bosque",
+      "stats": {
+        "armor": 0,
+        "damage": 18,
+        "damage_max": 18,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Seda de araña"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Colmillo de araña"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 8,
+        "gold_min": 3,
+        "health": 55,
+        "health_max": 55,
+        "level": 1,
+        "level_max": 1,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Mordida venenosa",
+            "rank": 1
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monstruo",
+      "zones": [
+        {
+          "id": "dock-road",
+          "name": "Camino del muelle"
+        },
+        {
+          "id": "infested-forest",
+          "name": "Bosque infestado"
+        }
+      ]
+    }
+  },
+  "items": {
+    "bastard_sword_bronze": {
+      "description": "Una espada de mano y media: empuñadura larga y rango más largo.",
+      "icon": "iconos/bastard_sword_bronze.png",
+      "id": "bastard_sword_bronze",
+      "level": 10,
+      "name": "Espada bastarda (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_bastard_sword_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 33 - 45",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 10",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "bastard_sword_iron": {
+      "description": "Una espada de mano y media: empuñadura larga y rango más largo.",
+      "icon": "iconos/bastard_sword_iron.png",
+      "id": "bastard_sword_iron",
+      "level": 12,
+      "name": "Espada bastarda (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_bastard_sword_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 37 - 51",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 12",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "bastard_sword_steel": {
+      "description": "Una espada de mano y media: empuñadura larga y rango más largo.",
+      "icon": "iconos/bastard_sword_steel.png",
+      "id": "bastard_sword_steel",
+      "level": 14,
+      "name": "Espada bastarda (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_bastard_sword_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 41 - 55",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 14",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "broad_sword_bronze": {
+      "description": "Una hoja ancha y pesada que muerde hondo en cada tajo.",
+      "icon": "iconos/broad_sword_bronze.png",
+      "id": "broad_sword_bronze",
+      "level": 5,
+      "name": "Espada ancha (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_broad_sword_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 16 - 22",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 5",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "broad_sword_iron": {
+      "description": "Una hoja ancha y pesada que muerde hondo en cada tajo.",
+      "icon": "iconos/broad_sword_iron.png",
+      "id": "broad_sword_iron",
+      "level": 7,
+      "name": "Espada ancha (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_broad_sword_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 20 - 26",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 7",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "broad_sword_steel": {
+      "description": "Una hoja ancha y pesada que muerde hondo en cada tajo.",
+      "icon": "iconos/broad_sword_steel.png",
+      "id": "broad_sword_steel",
+      "level": 9,
+      "name": "Espada ancha (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_broad_sword_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 22 - 30",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 9",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "broken_paddle": {
+      "description": "Un remo roto.",
+      "icon": "iconos/broken_paddle.png",
+      "id": "broken_paddle",
+      "level": 1,
+      "name": "Remo roto",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "start"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 4 - 6",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 1",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "bronze_scrap": {
+      "description": "Un trozo de bronce sacado de equipo viejo. Se usa en herrería.",
+      "icon": "iconos/bronze_scrap.png",
+      "id": "bronze_scrap",
+      "level": 1,
+      "name": "Trozo de bronce",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 10
+        },
+        {
+          "kind": "salvage",
+          "material": "Bronce"
+        }
+      ],
+      "stats": [
+        "Peso: 0,1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_ingot_bronze",
+          "result": "ingot_bronze",
+          "result_name": "Lingote de bronce",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ]
+    },
+    "craft_flower": {
+      "description": "Una pequeña flor blanca que crece en estado silvestre. Se usa en fabricación y alquimia.",
+      "icon": "iconos/craft_flower.png",
+      "id": "craft_flower",
+      "level": 1,
+      "name": "Margarita blanca",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "infested-forest",
+          "zone_name": "Bosque infestado"
+        },
+        {
+          "kind": "gather",
+          "zone": "dock-road",
+          "zone_name": "Camino del muelle"
+        }
+      ],
+      "stats": [
+        "Peso: 0,001 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "quest",
+          "quest": "quest_flores_01",
+          "quest_name": "Hierbas para el camino"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "regeneration_potion",
+          "result": "regeneration_potion",
+          "result_name": "Poción de regeneración",
+          "station": "alchemy",
+          "station_name": "Alquimia"
+        }
+      ]
+    },
+    "craft_pumpkin": {
+      "description": "Una pequeña calabaza silvestre. Se usa en cocina y fabricación.",
+      "icon": "iconos/craft_pumpkin.png",
+      "id": "craft_pumpkin",
+      "level": 1,
+      "name": "Calabaza",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "golden-forest",
+          "zone_name": "Bosque Dorado"
+        }
+      ],
+      "stats": [
+        "Peso: 1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": []
+    },
+    "hunting_bow_oak": {
+      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque. Tira desde 10 m.",
+      "icon": "iconos/hunting_bow_oak.png",
+      "id": "hunting_bow_oak",
+      "level": 3,
+      "name": "Arco de caza (roble)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_hunting_bow_oak",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Arco · Dos manos",
+        "Mano principal",
+        "Daño: 14 - 18",
+        "Velocidad de ataque: Media",
+        "Rango: 10 m",
+        "Nivel requerido: 3",
+        "Material: Roble",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "hunting_bow_quebracho": {
+      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque. Tira desde 10 m.",
+      "icon": "iconos/hunting_bow_quebracho.png",
+      "id": "hunting_bow_quebracho",
+      "level": 4,
+      "name": "Arco de caza (quebracho)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_hunting_bow_quebracho",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Arco · Dos manos",
+        "Mano principal",
+        "Daño: 14 - 20",
+        "Velocidad de ataque: Media",
+        "Rango: 10 m",
+        "Nivel requerido: 4",
+        "Material: Quebracho",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "hunting_bow_walnut": {
+      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque. Tira desde 10 m.",
+      "icon": "iconos/hunting_bow_walnut.png",
+      "id": "hunting_bow_walnut",
+      "level": 1,
+      "name": "Arco de caza (nogal)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_aranas_01",
+          "quest_name": "A lo barato"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_hunting_bow_walnut",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Arco · Dos manos",
+        "Mano principal",
+        "Daño: 10 - 14",
+        "Velocidad de ataque: Media",
+        "Rango: 10 m",
+        "Nivel requerido: 1",
+        "Material: Nogal",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "ingot_bronze": {
+      "description": "Cinco trozos de bronce fundidos en una barra. En la herrería se forja equipo con ella.",
+      "icon": "iconos/ingot_bronze.png",
+      "id": "ingot_bronze",
+      "level": 1,
+      "name": "Lingote de bronce",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_ingot_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_helmet_bronze",
+          "result": "plate_helmet_bronze",
+          "result_name": "Yelmo de placas (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_chestplate_bronze",
+          "result": "plate_chestplate_bronze",
+          "result_name": "Peto de placas (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_gloves_bronze",
+          "result": "plate_gloves_bronze",
+          "result_name": "Guantes de placas (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_leggings_bronze",
+          "result": "plate_leggings_bronze",
+          "result_name": "Perneras de placas (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_sword_bronze",
+          "result": "long_sword_bronze",
+          "result_name": "Espada larga (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_light_axe_bronze",
+          "result": "light_axe_bronze",
+          "result_name": "Hacha ligera (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_broad_sword_bronze",
+          "result": "broad_sword_bronze",
+          "result_name": "Espada ancha (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_war_hammer_bronze",
+          "result": "war_hammer_bronze",
+          "result_name": "Martillo de guerra (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_spear_bronze",
+          "result": "long_spear_bronze",
+          "result_name": "Lanza larga (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_bastard_sword_bronze",
+          "result": "bastard_sword_bronze",
+          "result_name": "Espada bastarda (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_thrusting_sword_bronze",
+          "result": "thrusting_sword_bronze",
+          "result_name": "Espada perforadora (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ]
+    },
+    "ingot_iron": {
+      "description": "Cinco trozos de hierro fundidos en una barra. En la herrería se forja equipo con ella.",
+      "icon": "iconos/ingot_iron.png",
+      "id": "ingot_iron",
+      "level": 1,
+      "name": "Lingote de hierro",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_ingot_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_helmet_iron",
+          "result": "plate_helmet_iron",
+          "result_name": "Yelmo de placas (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_chestplate_iron",
+          "result": "plate_chestplate_iron",
+          "result_name": "Peto de placas (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_gloves_iron",
+          "result": "plate_gloves_iron",
+          "result_name": "Guantes de placas (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_leggings_iron",
+          "result": "plate_leggings_iron",
+          "result_name": "Perneras de placas (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_sword_iron",
+          "result": "long_sword_iron",
+          "result_name": "Espada larga (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_light_axe_iron",
+          "result": "light_axe_iron",
+          "result_name": "Hacha ligera (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_broad_sword_iron",
+          "result": "broad_sword_iron",
+          "result_name": "Espada ancha (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_war_hammer_iron",
+          "result": "war_hammer_iron",
+          "result_name": "Martillo de guerra (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_spear_iron",
+          "result": "long_spear_iron",
+          "result_name": "Lanza larga (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_bastard_sword_iron",
+          "result": "bastard_sword_iron",
+          "result_name": "Espada bastarda (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_thrusting_sword_iron",
+          "result": "thrusting_sword_iron",
+          "result_name": "Espada perforadora (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ]
+    },
+    "ingot_steel": {
+      "description": "Cinco trozos de acero fundidos en una barra. En la herrería se forja equipo con ella.",
+      "icon": "iconos/ingot_steel.png",
+      "id": "ingot_steel",
+      "level": 1,
+      "name": "Lingote de acero",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_ingot_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_helmet_steel",
+          "result": "plate_helmet_steel",
+          "result_name": "Yelmo de placas (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_chestplate_steel",
+          "result": "plate_chestplate_steel",
+          "result_name": "Peto de placas (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_gloves_steel",
+          "result": "plate_gloves_steel",
+          "result_name": "Guantes de placas (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_leggings_steel",
+          "result": "plate_leggings_steel",
+          "result_name": "Perneras de placas (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_sword_steel",
+          "result": "long_sword_steel",
+          "result_name": "Espada larga (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_light_axe_steel",
+          "result": "light_axe_steel",
+          "result_name": "Hacha ligera (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_broad_sword_steel",
+          "result": "broad_sword_steel",
+          "result_name": "Espada ancha (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_war_hammer_steel",
+          "result": "war_hammer_steel",
+          "result_name": "Martillo de guerra (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_spear_steel",
+          "result": "long_spear_steel",
+          "result_name": "Lanza larga (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_bastard_sword_steel",
+          "result": "bastard_sword_steel",
+          "result_name": "Espada bastarda (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_thrusting_sword_steel",
+          "result": "thrusting_sword_steel",
+          "result_name": "Espada perforadora (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ]
+    },
+    "iron_scrap": {
+      "description": "Un trozo de hierro sacado de equipo viejo. Se usa en herrería.",
+      "icon": "iconos/iron_scrap.png",
+      "id": "iron_scrap",
+      "level": 1,
+      "name": "Trozo de hierro",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 18
+        },
+        {
+          "kind": "salvage",
+          "material": "Hierro"
+        }
+      ],
+      "stats": [
+        "Peso: 0,1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_ingot_iron",
+          "result": "ingot_iron",
+          "result_name": "Lingote de hierro",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ]
+    },
+    "light_axe_bronze": {
+      "description": "Un hacha liviana y rápida en la mano. Parte leña y escudos por igual.",
+      "icon": "iconos/light_axe_bronze.png",
+      "id": "light_axe_bronze",
+      "level": 1,
+      "name": "Hacha ligera (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_light_axe_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 5 - 7",
+        "Velocidad de ataque: Rápida",
+        "Rango: 1 m",
+        "Nivel requerido: 1",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "light_axe_iron": {
+      "description": "Un hacha liviana y rápida en la mano. Parte leña y escudos por igual.",
+      "icon": "iconos/light_axe_iron.png",
+      "id": "light_axe_iron",
+      "level": 3,
+      "name": "Hacha ligera (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_light_axe_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 7 - 9",
+        "Velocidad de ataque: Rápida",
+        "Rango: 1 m",
+        "Nivel requerido: 3",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "light_axe_steel": {
+      "description": "Un hacha liviana y rápida en la mano. Parte leña y escudos por igual.",
+      "icon": "iconos/light_axe_steel.png",
+      "id": "light_axe_steel",
+      "level": 4,
+      "name": "Hacha ligera (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_light_axe_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 8 - 12",
+        "Velocidad de ataque: Rápida",
+        "Rango: 1 m",
+        "Nivel requerido: 4",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "log_oak": {
+      "description": "Un tronco de roble recogido en el bosque. En la Carpintería se corta en tablas.",
+      "icon": "iconos/log_oak.png",
+      "id": "log_oak",
+      "level": 1,
+      "name": "Tronco de roble",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "infested-forest",
+          "zone_name": "Bosque infestado"
+        }
+      ],
+      "stats": [
+        "Peso: 1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_plank_oak",
+          "result": "plank_oak",
+          "result_name": "Tabla de roble",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ]
+    },
+    "log_quebracho": {
+      "description": "Un tronco de quebracho, la más dura de las maderas. En la Carpintería se corta en tablas.",
+      "icon": "iconos/log_quebracho.png",
+      "id": "log_quebracho",
+      "level": 1,
+      "name": "Tronco de quebracho",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "spider-nest",
+          "zone_name": "Nido de arañas"
+        }
+      ],
+      "stats": [
+        "Peso: 1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_plank_quebracho",
+          "result": "plank_quebracho",
+          "result_name": "Tabla de quebracho",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ]
+    },
+    "log_walnut": {
+      "description": "Un tronco de nogal recogido en el bosque. En la Carpintería se corta en tablas.",
+      "icon": "iconos/log_walnut.png",
+      "id": "log_walnut",
+      "level": 1,
+      "name": "Tronco de nogal",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "dock-road",
+          "zone_name": "Camino del muelle"
+        }
+      ],
+      "stats": [
+        "Peso: 1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_plank_walnut",
+          "result": "plank_walnut",
+          "result_name": "Tabla de nogal",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ]
+    },
+    "long_spear_bronze": {
+      "description": "Un asta larga con punta de metal. Pega desde dos pasos de distancia.",
+      "icon": "iconos/long_spear_bronze.png",
+      "id": "long_spear_bronze",
+      "level": 5,
+      "name": "Lanza larga (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_spear_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 16 - 22",
+        "Velocidad de ataque: Media",
+        "Rango: 2 m",
+        "Nivel requerido: 5",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_spear_iron": {
+      "description": "Un asta larga con punta de metal. Pega desde dos pasos de distancia.",
+      "icon": "iconos/long_spear_iron.png",
+      "id": "long_spear_iron",
+      "level": 7,
+      "name": "Lanza larga (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_spear_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 20 - 26",
+        "Velocidad de ataque: Media",
+        "Rango: 2 m",
+        "Nivel requerido: 7",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_spear_steel": {
+      "description": "Un asta larga con punta de metal. Pega desde dos pasos de distancia.",
+      "icon": "iconos/long_spear_steel.png",
+      "id": "long_spear_steel",
+      "level": 9,
+      "name": "Lanza larga (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_spear_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 22 - 30",
+        "Velocidad de ataque: Media",
+        "Rango: 2 m",
+        "Nivel requerido: 9",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_sword_bronze": {
+      "description": "Una hoja recta de doble filo. Lo bastante larga para mantener a raya a una bestia.",
+      "icon": "iconos/long_sword_bronze.png",
+      "id": "long_sword_bronze",
+      "level": 1,
+      "name": "Espada larga (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 70
+        },
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_aranas_01",
+          "quest_name": "A lo barato"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_sword_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 10 - 14",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 1",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_sword_iron": {
+      "description": "Una hoja recta de doble filo. Lo bastante larga para mantener a raya a una bestia.",
+      "icon": "iconos/long_sword_iron.png",
+      "id": "long_sword_iron",
+      "level": 3,
+      "name": "Espada larga (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_sword_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 14 - 18",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 3",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_sword_steel": {
+      "description": "Una hoja recta de doble filo. Lo bastante larga para mantener a raya a una bestia.",
+      "icon": "iconos/long_sword_steel.png",
+      "id": "long_sword_steel",
+      "level": 4,
+      "name": "Espada larga (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_sword_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 14 - 20",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 4",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "matriarch_trophy": {
+      "description": "Un colmillo largo como un antebrazo, arrancado a la Araña Matriarca. Lo pidió Lobbe.",
+      "icon": "iconos/matriarch_trophy.png",
+      "id": "matriarch_trophy",
+      "level": 1,
+      "name": "Trofeo de la Matriarca",
+      "rarity": "Raro",
+      "sources": [
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "drop",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarca"
+        }
+      ],
+      "stats": [
+        "Peso: 0,25 kg"
+      ],
+      "type": "Misión",
+      "type_order": 5,
+      "uses": [
+        {
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarca"
+        }
+      ]
+    },
+    "plank_oak": {
+      "description": "Una tabla de roble cortada de un tronco. En la Carpintería se hacen arcos y báculos con ella.",
+      "icon": "iconos/plank_oak.png",
+      "id": "plank_oak",
+      "level": 1,
+      "name": "Tabla de roble",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "carp_plank_oak",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_wooden_staff_oak",
+          "result": "wooden_staff_oak",
+          "result_name": "Báculo (roble)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_hunting_bow_oak",
+          "result": "hunting_bow_oak",
+          "result_name": "Arco de caza (roble)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_recurve_bow_oak",
+          "result": "recurve_bow_oak",
+          "result_name": "Arco recurvado (roble)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ]
+    },
+    "plank_quebracho": {
+      "description": "Una tabla de quebracho cortada de un tronco. En la Carpintería se hacen arcos y báculos con ella.",
+      "icon": "iconos/plank_quebracho.png",
+      "id": "plank_quebracho",
+      "level": 1,
+      "name": "Tabla de quebracho",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "carp_plank_quebracho",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_wooden_staff_quebracho",
+          "result": "wooden_staff_quebracho",
+          "result_name": "Báculo (quebracho)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_hunting_bow_quebracho",
+          "result": "hunting_bow_quebracho",
+          "result_name": "Arco de caza (quebracho)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_recurve_bow_quebracho",
+          "result": "recurve_bow_quebracho",
+          "result_name": "Arco recurvado (quebracho)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ]
+    },
+    "plank_walnut": {
+      "description": "Una tabla de nogal cortada de un tronco. En la Carpintería se hacen arcos y báculos con ella.",
+      "icon": "iconos/plank_walnut.png",
+      "id": "plank_walnut",
+      "level": 1,
+      "name": "Tabla de nogal",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "carp_plank_walnut",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_hunting_bow_walnut",
+          "result": "hunting_bow_walnut",
+          "result_name": "Arco de caza (nogal)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_wooden_staff_walnut",
+          "result": "wooden_staff_walnut",
+          "result_name": "Báculo (nogal)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_recurve_bow_walnut",
+          "result": "recurve_bow_walnut",
+          "result_name": "Arco recurvado (nogal)",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ]
+    },
+    "plate_chestplate_bronze": {
+      "description": "Placas de bronce remachadas sobre cuero. La protección de un principiante.",
+      "icon": "iconos/plate_chestplate_bronze.png",
+      "id": "plate_chestplate_bronze",
+      "level": 1,
+      "name": "Peto de placas (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 70
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_chestplate_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Torso",
+        "Armadura: 20",
+        "Nivel requerido: 1",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_chestplate_iron": {
+      "description": "Un peto de hierro resistente que brinda una sólida protección al torso.",
+      "icon": "iconos/plate_chestplate_iron.png",
+      "id": "plate_chestplate_iron",
+      "level": 5,
+      "name": "Peto de placas (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 125
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_chestplate_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Torso",
+        "Armadura: 36",
+        "Nivel requerido: 5",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_chestplate_steel": {
+      "description": "Un peto de acero templado, hecho para frenar un golpe pesado.",
+      "icon": "iconos/plate_chestplate_steel.png",
+      "id": "plate_chestplate_steel",
+      "level": 10,
+      "name": "Peto de placas (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_chestplate_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Torso",
+        "Armadura: 56",
+        "Nivel requerido: 10",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_gloves_bronze": {
+      "description": "Guantes de cuero con placas de bronce sobre los nudillos.",
+      "icon": "iconos/plate_gloves_bronze.png",
+      "id": "plate_gloves_bronze",
+      "level": 1,
+      "name": "Guantes de placas (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 25
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_gloves_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Guantes",
+        "Armadura: 7",
+        "Nivel requerido: 1",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_gloves_iron": {
+      "description": "Guantes de hierro resistentes que brindan una sólida protección a las manos.",
+      "icon": "iconos/plate_gloves_iron.png",
+      "id": "plate_gloves_iron",
+      "level": 5,
+      "name": "Guantes de placas (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 45
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_gloves_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Guantes",
+        "Armadura: 13",
+        "Nivel requerido: 5",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_gloves_steel": {
+      "description": "Guanteletes de acero con placas articuladas.",
+      "icon": "iconos/plate_gloves_steel.png",
+      "id": "plate_gloves_steel",
+      "level": 10,
+      "name": "Guantes de placas (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_gloves_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Guantes",
+        "Armadura: 21",
+        "Nivel requerido: 10",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_helmet_bronze": {
+      "description": "Un yelmo de bronce martillado. Alcanza para una primera pelea.",
+      "icon": "iconos/plate_helmet_bronze.png",
+      "id": "plate_helmet_bronze",
+      "level": 1,
+      "name": "Yelmo de placas (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 30
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_helmet_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Cabeza",
+        "Armadura: 8",
+        "Nivel requerido: 1",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_helmet_iron": {
+      "description": "Un yelmo de hierro resistente que brinda una sólida protección a la cabeza.",
+      "icon": "iconos/plate_helmet_iron.png",
+      "id": "plate_helmet_iron",
+      "level": 5,
+      "name": "Yelmo de placas (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 50
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_helmet_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Cabeza",
+        "Armadura: 14",
+        "Nivel requerido: 5",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_helmet_steel": {
+      "description": "Un yelmo de acero forjado, más liviano y más duro que el hierro.",
+      "icon": "iconos/plate_helmet_steel.png",
+      "id": "plate_helmet_steel",
+      "level": 10,
+      "name": "Yelmo de placas (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_helmet_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Cabeza",
+        "Armadura: 21",
+        "Nivel requerido: 10",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_leggings_bronze": {
+      "description": "Perneras de cuero reforzadas con placas de bronce.",
+      "icon": "iconos/plate_leggings_bronze.png",
+      "id": "plate_leggings_bronze",
+      "level": 1,
+      "name": "Perneras de placas (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 55
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_leggings_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Piernas",
+        "Armadura: 15",
+        "Nivel requerido: 1",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_leggings_iron": {
+      "description": "Perneras de hierro duraderas que protegen las piernas.",
+      "icon": "iconos/plate_leggings_iron.png",
+      "id": "plate_leggings_iron",
+      "level": 5,
+      "name": "Perneras de placas (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 95
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_leggings_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Piernas",
+        "Armadura: 27",
+        "Nivel requerido: 5",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_leggings_steel": {
+      "description": "Placas de acero para las piernas que desvían garras y filos.",
+      "icon": "iconos/plate_leggings_steel.png",
+      "id": "plate_leggings_steel",
+      "level": 10,
+      "name": "Perneras de placas (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_leggings_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Piernas",
+        "Armadura: 42",
+        "Nivel requerido: 10",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "recurve_bow_oak": {
+      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón. Tira desde 10 m.",
+      "icon": "iconos/recurve_bow_oak.png",
+      "id": "recurve_bow_oak",
+      "level": 7,
+      "name": "Arco recurvado (roble)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_recurve_bow_oak",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Arco · Dos manos",
+        "Mano principal",
+        "Daño: 20 - 26",
+        "Velocidad de ataque: Media",
+        "Rango: 10 m",
+        "Nivel requerido: 7",
+        "Material: Roble",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "recurve_bow_quebracho": {
+      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón. Tira desde 10 m.",
+      "icon": "iconos/recurve_bow_quebracho.png",
+      "id": "recurve_bow_quebracho",
+      "level": 9,
+      "name": "Arco recurvado (quebracho)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_recurve_bow_quebracho",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Arco · Dos manos",
+        "Mano principal",
+        "Daño: 22 - 30",
+        "Velocidad de ataque: Media",
+        "Rango: 10 m",
+        "Nivel requerido: 9",
+        "Material: Quebracho",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "recurve_bow_walnut": {
+      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón. Tira desde 10 m.",
+      "icon": "iconos/recurve_bow_walnut.png",
+      "id": "recurve_bow_walnut",
+      "level": 5,
+      "name": "Arco recurvado (nogal)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_recurve_bow_walnut",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Arco · Dos manos",
+        "Mano principal",
+        "Daño: 16 - 22",
+        "Velocidad de ataque: Media",
+        "Rango: 10 m",
+        "Nivel requerido: 5",
+        "Material: Nogal",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "redemption_bow": {
+      "description": "La recompensa de Lobbe por el trofeo de la Matriarca. Sus palas brillan de un verde enfermizo. Tira desde 10 m.",
+      "icon": "iconos/redemption_bow.png",
+      "id": "redemption_bow",
+      "level": 10,
+      "name": "Arco de Redención",
+      "rarity": "Épico",
+      "sources": [
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarca"
+        }
+      ],
+      "stats": [
+        "Arco · Dos manos",
+        "Mano principal",
+        "Daño: 26 - 36",
+        "Velocidad de ataque: Media",
+        "Rango: 10 m",
+        "Nivel requerido: 10",
+        "Vitalidad +5",
+        "Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "redemption_spear": {
+      "description": "La recompensa de Lobbe por el trofeo de la Matriarca. Una lanza larga a dos manos; su punta todavía gotea verde.",
+      "icon": "iconos/redemption_spear.png",
+      "id": "redemption_spear",
+      "level": 10,
+      "name": "Lanza de Redención",
+      "rarity": "Épico",
+      "sources": [
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarca"
+        }
+      ],
+      "stats": [
+        "Dos manos",
+        "Mano principal",
+        "Daño: 37 - 49",
+        "Velocidad de ataque: Lenta",
+        "Rango: 2 m",
+        "Nivel requerido: 10",
+        "Vitalidad +5",
+        "Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "redemption_staff": {
+      "description": "La recompensa de Lobbe por el trofeo de la Matriarca. De su cabeza en horquilla se filtra una luz verde.",
+      "icon": "iconos/redemption_staff.png",
+      "id": "redemption_staff",
+      "level": 10,
+      "name": "Báculo de Redención",
+      "rarity": "Épico",
+      "sources": [
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarca"
+        }
+      ],
+      "stats": [
+        "Bastón · Dos manos",
+        "Mano principal",
+        "Daño: 26 - 36",
+        "Velocidad de ataque: Media",
+        "Rango: 1.5 m",
+        "Nivel requerido: 10",
+        "Vitalidad +5",
+        "Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "redemption_sword": {
+      "description": "La recompensa de Lobbe por el trofeo de la Matriarca. Su filo todavía gotea verde.",
+      "icon": "iconos/redemption_sword.png",
+      "id": "redemption_sword",
+      "level": 10,
+      "name": "Espada de Redención",
+      "rarity": "Épico",
+      "sources": [
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarca"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 26 - 36",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 10",
+        "Vitalidad +5",
+        "Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "regeneration_potion": {
+      "description": "Un brebaje de hierbas hecho con margaritas blancas.",
+      "icon": "iconos/regeneration_potion.png",
+      "id": "regeneration_potion",
+      "level": 1,
+      "name": "Poción de regeneración",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "regeneration_potion",
+          "station": "alchemy",
+          "station_name": "Alquimia"
+        }
+      ],
+      "stats": [
+        "Uso: Restaura el 30% de tu salud en 10 segundos.",
+        "Peso: 0,25 kg"
+      ],
+      "type": "Consumible",
+      "type_order": 3,
+      "uses": []
+    },
+    "scythe": {
+      "description": "Una guadaña.",
+      "icon": "iconos/scythe.png",
+      "id": "scythe",
+      "level": 1,
+      "name": "Guadaña",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 150
+        }
+      ],
+      "stats": [
+        "Dos manos",
+        "Mano principal",
+        "Daño: 28 - 38",
+        "Velocidad de ataque: Muy lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 1",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "spider_fang": {
+      "description": "Colmillo afilado de una araña del bosque. Tiene rastros de veneno. Valioso para fabricar venenos.",
+      "icon": "iconos/spider_fang.png",
+      "id": "spider_fang",
+      "level": 1,
+      "name": "Colmillo de araña",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "kind": "shop",
+          "npc": "andren",
+          "npc_name": "Andren",
+          "price": 9
+        }
+      ],
+      "stats": [
+        "Peso: 0,01 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": []
+    },
+    "spider_silk": {
+      "description": "Hilo de seda fino de las arañas del bosque. Se usa en fabricación y alquimia.",
+      "icon": "iconos/spider_silk.png",
+      "id": "spider_silk",
+      "level": 1,
+      "name": "Seda de araña",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        }
+      ],
+      "stats": [
+        "Peso: 0,005 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": []
+    },
+    "steel_scrap": {
+      "description": "Un trozo de acero sacado de equipo viejo. Se usa en herrería.",
+      "icon": "iconos/steel_scrap.png",
+      "id": "steel_scrap",
+      "level": 1,
+      "name": "Trozo de acero",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "kind": "salvage",
+          "material": "Acero"
+        }
+      ],
+      "stats": [
+        "Peso: 0,1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_ingot_steel",
+          "result": "ingot_steel",
+          "result_name": "Lingote de acero",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ]
+    },
+    "thrusting_sword_bronze": {
+      "description": "Una espada larga para perforar armadura y carne.",
+      "icon": "iconos/thrusting_sword_bronze.png",
+      "id": "thrusting_sword_bronze",
+      "level": 10,
+      "name": "Espada perforadora (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_thrusting_sword_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 33 - 45",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 10",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "thrusting_sword_iron": {
+      "description": "Una espada larga para perforar armadura y carne.",
+      "icon": "iconos/thrusting_sword_iron.png",
+      "id": "thrusting_sword_iron",
+      "level": 12,
+      "name": "Espada perforadora (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_thrusting_sword_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 37 - 51",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 12",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "thrusting_sword_steel": {
+      "description": "Una espada larga para perforar armadura y carne.",
+      "icon": "iconos/thrusting_sword_steel.png",
+      "id": "thrusting_sword_steel",
+      "level": 14,
+      "name": "Espada perforadora (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_thrusting_sword_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 41 - 55",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 14",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "tunic_linen": {
+      "description": "Una túnica sencilla de lino sin teñir. Liviana, barata y mejor que nada.",
+      "icon": "iconos/tunic_linen.png",
+      "id": "tunic_linen",
+      "level": 1,
+      "name": "Túnica de aprendiz (lino)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Torso",
+        "Armadura: 10",
+        "Nivel requerido: 1",
+        "Material: Lino",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "tunic_silk": {
+      "description": "Una túnica de seda negra con un brillo suave. Tela fina, de trama apretada.",
+      "icon": "iconos/tunic_silk.png",
+      "id": "tunic_silk",
+      "level": 9,
+      "name": "Túnica de aprendiz (seda)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Torso",
+        "Armadura: 26",
+        "Nivel requerido: 9",
+        "Material: Seda",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "tunic_wool": {
+      "description": "Una túnica de lana parda sin teñir, lo bastante gruesa para amortiguar una mordida.",
+      "icon": "iconos/tunic_wool.png",
+      "id": "tunic_wool",
+      "level": 5,
+      "name": "Túnica de aprendiz (lana)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Torso",
+        "Armadura: 18",
+        "Nivel requerido: 5",
+        "Material: Lana",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "war_hammer_bronze": {
+      "description": "Un martillo pesado, forjado para aplastar armaduras y huesos.",
+      "icon": "iconos/war_hammer_bronze.png",
+      "id": "war_hammer_bronze",
+      "level": 5,
+      "name": "Martillo de guerra (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_war_hammer_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 24 - 32",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 5",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "war_hammer_iron": {
+      "description": "Un martillo pesado, forjado para aplastar armaduras y huesos.",
+      "icon": "iconos/war_hammer_iron.png",
+      "id": "war_hammer_iron",
+      "level": 7,
+      "name": "Martillo de guerra (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_war_hammer_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 27 - 37",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 7",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "war_hammer_steel": {
+      "description": "Un martillo pesado, forjado para aplastar armaduras y huesos.",
+      "icon": "iconos/war_hammer_steel.png",
+      "id": "war_hammer_steel",
+      "level": 9,
+      "name": "Martillo de guerra (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_war_hammer_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 31 - 43",
+        "Velocidad de ataque: Lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 9",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "wooden_staff_oak": {
+      "description": "Un báculo largo a dos manos, de madera tallada y con la cabeza en horquilla.",
+      "icon": "iconos/wooden_staff_oak.png",
+      "id": "wooden_staff_oak",
+      "level": 2,
+      "name": "Báculo (roble)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_wooden_staff_oak",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Bastón · Dos manos",
+        "Mano principal",
+        "Daño: 12 - 16",
+        "Velocidad de ataque: Media",
+        "Rango: 1.5 m",
+        "Nivel requerido: 2",
+        "Material: Roble",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "wooden_staff_quebracho": {
+      "description": "Un báculo largo a dos manos, de madera tallada y con la cabeza en horquilla.",
+      "icon": "iconos/wooden_staff_quebracho.png",
+      "id": "wooden_staff_quebracho",
+      "level": 3,
+      "name": "Báculo (quebracho)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_wooden_staff_quebracho",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Bastón · Dos manos",
+        "Mano principal",
+        "Daño: 14 - 18",
+        "Velocidad de ataque: Media",
+        "Rango: 1.5 m",
+        "Nivel requerido: 3",
+        "Material: Quebracho",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "wooden_staff_walnut": {
+      "description": "Un báculo largo a dos manos, de madera tallada y con la cabeza en horquilla.",
+      "icon": "iconos/wooden_staff_walnut.png",
+      "id": "wooden_staff_walnut",
+      "level": 1,
+      "name": "Báculo (nogal)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_aranas_01",
+          "quest_name": "A lo barato"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_wooden_staff_walnut",
+          "station": "carpentry",
+          "station_name": "Carpintería"
+        }
+      ],
+      "stats": [
+        "Bastón · Dos manos",
+        "Mano principal",
+        "Daño: 10 - 14",
+        "Velocidad de ataque: Media",
+        "Rango: 1.5 m",
+        "Nivel requerido: 1",
+        "Material: Nogal",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    }
+  },
+  "lang": "es",
+  "npcs": {
+    "andren": {
+      "id": "andren",
+      "name": "Andren",
+      "quests": [
+        {
+          "id": "quest_flores_01",
+          "title": "Hierbas para el camino"
+        },
+        {
+          "id": "quest_pocion_01",
+          "title": "Un brebaje para las heridas"
+        },
+        {
+          "id": "quest_aranas_01",
+          "title": "A lo barato"
+        }
+      ],
+      "role": "Pescador",
+      "shop": [
+        {
+          "id": "spider_fang",
+          "name": "Colmillo de araña",
+          "price": 9
+        }
+      ]
+    },
+    "lobbe": {
+      "id": "lobbe",
+      "name": "Lobbe",
+      "quests": [
+        {
+          "id": "quest_lobbe_matriarch",
+          "title": "Matriarca"
+        }
+      ],
+      "role": "Veterana",
+      "shop": []
+    },
+    "nivo": {
+      "id": "nivo",
+      "name": "Nivo",
+      "quests": [],
+      "role": "Herrero",
+      "shop": [
+        {
+          "id": "plate_helmet_bronze",
+          "name": "Yelmo de placas (bronce)",
+          "price": 30
+        },
+        {
+          "id": "plate_chestplate_bronze",
+          "name": "Peto de placas (bronce)",
+          "price": 70
+        },
+        {
+          "id": "plate_gloves_bronze",
+          "name": "Guantes de placas (bronce)",
+          "price": 25
+        },
+        {
+          "id": "plate_leggings_bronze",
+          "name": "Perneras de placas (bronce)",
+          "price": 55
+        },
+        {
+          "id": "plate_helmet_iron",
+          "name": "Yelmo de placas (hierro)",
+          "price": 50
+        },
+        {
+          "id": "plate_chestplate_iron",
+          "name": "Peto de placas (hierro)",
+          "price": 125
+        },
+        {
+          "id": "plate_gloves_iron",
+          "name": "Guantes de placas (hierro)",
+          "price": 45
+        },
+        {
+          "id": "plate_leggings_iron",
+          "name": "Perneras de placas (hierro)",
+          "price": 95
+        },
+        {
+          "id": "long_sword_bronze",
+          "name": "Espada larga (bronce)",
+          "price": 70
+        },
+        {
+          "id": "scythe",
+          "name": "Guadaña",
+          "price": 150
+        },
+        {
+          "id": "bronze_scrap",
+          "name": "Trozo de bronce",
+          "price": 10
+        },
+        {
+          "id": "iron_scrap",
+          "name": "Trozo de hierro",
+          "price": 18
+        }
+      ]
+    }
+  },
+  "quests": {
+    "quest_aranas_01": {
+      "choices": [
+        {
+          "id": "long_sword_bronze",
+          "name": "Espada larga (bronce)"
+        },
+        {
+          "id": "hunting_bow_walnut",
+          "name": "Arco de caza (nogal)"
+        },
+        {
+          "id": "wooden_staff_walnut",
+          "name": "Báculo (nogal)"
+        }
+      ],
+      "description": "¿Sabes qué? Me vendrían muy bien unos colmillos de araña. Son geniales para hacer anzuelos bien baratos... Ay, pero ya estoy muy viejo para eso. ¿Podrías cazar algunas arañas diminutas del bosque y conseguirme sus colmillos? Te recompensaré como corresponde.",
+      "gold": 50,
+      "id": "quest_aranas_01",
+      "items": [],
+      "npc": "andren",
+      "npc_name": "Andren",
+      "objectives": [
+        {
+          "count": 5,
+          "text": "Matar arañas diminutas para obtener colmillos"
+        }
+      ],
+      "order": 3,
+      "required_level": 1,
+      "title": "A lo barato",
+      "xp": 110
+    },
+    "quest_flores_01": {
+      "choices": [],
+      "description": "Antes de ir a cualquier lado, hazle caso a un viejo: aquí afuera nadie te cura gratis. Junto al camino del muelle crecen margaritas blancas. Recoge cinco y vuelve conmigo. Eso sí, guárdalas... las vas a necesitar.",
+      "gold": 0,
+      "id": "quest_flores_01",
+      "items": [],
+      "npc": "andren",
+      "npc_name": "Andren",
+      "objectives": [
+        {
+          "count": 5,
+          "text": "Recoger margaritas blancas junto al camino del muelle"
+        }
+      ],
+      "order": 1,
+      "required_level": 1,
+      "title": "Hierbas para el camino",
+      "xp": 30
+    },
+    "quest_lobbe_matriarch": {
+      "choices": [
+        {
+          "id": "redemption_sword",
+          "name": "Espada de Redención"
+        },
+        {
+          "id": "redemption_staff",
+          "name": "Báculo de Redención"
+        },
+        {
+          "id": "redemption_spear",
+          "name": "Lanza de Redención"
+        },
+        {
+          "id": "redemption_bow",
+          "name": "Arco de Redención"
+        }
+      ],
+      "description": "Bienvenido, guerrero, si quieres demostrar tu fortaleza y destreza, deberás derrotar a la Araña Matriarca y traerme el trofeo de su caída.",
+      "gold": 150,
+      "id": "quest_lobbe_matriarch",
+      "items": [],
+      "npc": "lobbe",
+      "npc_name": "Lobbe",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Llevar a Lobbe el trofeo de la Matriarca"
+        }
+      ],
+      "order": 1,
+      "required_level": 6,
+      "title": "Matriarca",
+      "xp": 975
+    },
+    "quest_pocion_01": {
+      "choices": [],
+      "description": "Cinco margaritas, bien. Ahora algo útil: aprieta K para abrir la fabricación, elige la Poción de regeneración en Alquimia y prepárala con esas margaritas. Tarda un momento; retírala cuando esté lista. Tómala cuando una pelea se ponga fea.",
+      "gold": 15,
+      "id": "quest_pocion_01",
+      "items": [],
+      "npc": "andren",
+      "npc_name": "Andren",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Preparar una Poción de regeneración"
+        }
+      ],
+      "order": 2,
+      "required_level": 1,
+      "title": "Un brebaje para las heridas",
+      "xp": 40
+    }
+  },
+  "recipes": {
+    "alchemy": {
+      "id": "alchemy",
+      "name": "Alquimia",
+      "recipes": [
+        {
+          "id": "regeneration_potion",
+          "ingredients": [
+            {
+              "id": "craft_flower",
+              "name": "Margarita blanca",
+              "quantity": 5
+            }
+          ],
+          "result": "regeneration_potion",
+          "result_name": "Poción de regeneración",
+          "result_quantity": 1,
+          "seconds": 30
+        }
+      ]
+    },
+    "carpentry": {
+      "id": "carpentry",
+      "name": "Carpintería",
+      "recipes": [
+        {
+          "id": "carp_plank_walnut",
+          "ingredients": [
+            {
+              "id": "log_walnut",
+              "name": "Tronco de nogal",
+              "quantity": 1
+            }
+          ],
+          "result": "plank_walnut",
+          "result_name": "Tabla de nogal",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "carp_plank_oak",
+          "ingredients": [
+            {
+              "id": "log_oak",
+              "name": "Tronco de roble",
+              "quantity": 1
+            }
+          ],
+          "result": "plank_oak",
+          "result_name": "Tabla de roble",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "carp_plank_quebracho",
+          "ingredients": [
+            {
+              "id": "log_quebracho",
+              "name": "Tronco de quebracho",
+              "quantity": 1
+            }
+          ],
+          "result": "plank_quebracho",
+          "result_name": "Tabla de quebracho",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "carp_hunting_bow_walnut",
+          "ingredients": [
+            {
+              "id": "plank_walnut",
+              "name": "Tabla de nogal",
+              "quantity": 3
+            }
+          ],
+          "result": "hunting_bow_walnut",
+          "result_name": "Arco de caza (nogal)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_wooden_staff_walnut",
+          "ingredients": [
+            {
+              "id": "plank_walnut",
+              "name": "Tabla de nogal",
+              "quantity": 3
+            }
+          ],
+          "result": "wooden_staff_walnut",
+          "result_name": "Báculo (nogal)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_recurve_bow_walnut",
+          "ingredients": [
+            {
+              "id": "plank_walnut",
+              "name": "Tabla de nogal",
+              "quantity": 3
+            }
+          ],
+          "result": "recurve_bow_walnut",
+          "result_name": "Arco recurvado (nogal)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_wooden_staff_oak",
+          "ingredients": [
+            {
+              "id": "plank_oak",
+              "name": "Tabla de roble",
+              "quantity": 3
+            }
+          ],
+          "result": "wooden_staff_oak",
+          "result_name": "Báculo (roble)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_hunting_bow_oak",
+          "ingredients": [
+            {
+              "id": "plank_oak",
+              "name": "Tabla de roble",
+              "quantity": 3
+            }
+          ],
+          "result": "hunting_bow_oak",
+          "result_name": "Arco de caza (roble)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_recurve_bow_oak",
+          "ingredients": [
+            {
+              "id": "plank_oak",
+              "name": "Tabla de roble",
+              "quantity": 3
+            }
+          ],
+          "result": "recurve_bow_oak",
+          "result_name": "Arco recurvado (roble)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_wooden_staff_quebracho",
+          "ingredients": [
+            {
+              "id": "plank_quebracho",
+              "name": "Tabla de quebracho",
+              "quantity": 3
+            }
+          ],
+          "result": "wooden_staff_quebracho",
+          "result_name": "Báculo (quebracho)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_hunting_bow_quebracho",
+          "ingredients": [
+            {
+              "id": "plank_quebracho",
+              "name": "Tabla de quebracho",
+              "quantity": 3
+            }
+          ],
+          "result": "hunting_bow_quebracho",
+          "result_name": "Arco de caza (quebracho)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_recurve_bow_quebracho",
+          "ingredients": [
+            {
+              "id": "plank_quebracho",
+              "name": "Tabla de quebracho",
+              "quantity": 3
+            }
+          ],
+          "result": "recurve_bow_quebracho",
+          "result_name": "Arco recurvado (quebracho)",
+          "result_quantity": 1,
+          "seconds": 60
+        }
+      ]
+    },
+    "smithing": {
+      "id": "smithing",
+      "name": "Herrería",
+      "recipes": [
+        {
+          "id": "smith_ingot_bronze",
+          "ingredients": [
+            {
+              "id": "bronze_scrap",
+              "name": "Trozo de bronce",
+              "quantity": 5
+            }
+          ],
+          "result": "ingot_bronze",
+          "result_name": "Lingote de bronce",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_ingot_iron",
+          "ingredients": [
+            {
+              "id": "iron_scrap",
+              "name": "Trozo de hierro",
+              "quantity": 5
+            }
+          ],
+          "result": "ingot_iron",
+          "result_name": "Lingote de hierro",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_ingot_steel",
+          "ingredients": [
+            {
+              "id": "steel_scrap",
+              "name": "Trozo de acero",
+              "quantity": 5
+            }
+          ],
+          "result": "ingot_steel",
+          "result_name": "Lingote de acero",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_plate_helmet_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_helmet_bronze",
+          "result_name": "Yelmo de placas (bronce)",
+          "result_quantity": 1,
+          "seconds": 45
+        },
+        {
+          "id": "smith_plate_chestplate_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_chestplate_bronze",
+          "result_name": "Peto de placas (bronce)",
+          "result_quantity": 1,
+          "seconds": 90
+        },
+        {
+          "id": "smith_plate_gloves_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_gloves_bronze",
+          "result_name": "Guantes de placas (bronce)",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_plate_leggings_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_leggings_bronze",
+          "result_name": "Perneras de placas (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_sword_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "long_sword_bronze",
+          "result_name": "Espada larga (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_light_axe_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "light_axe_bronze",
+          "result_name": "Hacha ligera (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_broad_sword_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "broad_sword_bronze",
+          "result_name": "Espada ancha (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_war_hammer_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "war_hammer_bronze",
+          "result_name": "Martillo de guerra (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_spear_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "long_spear_bronze",
+          "result_name": "Lanza larga (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_bastard_sword_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "bastard_sword_bronze",
+          "result_name": "Espada bastarda (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_thrusting_sword_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "thrusting_sword_bronze",
+          "result_name": "Espada perforadora (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_plate_helmet_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_helmet_iron",
+          "result_name": "Yelmo de placas (hierro)",
+          "result_quantity": 1,
+          "seconds": 45
+        },
+        {
+          "id": "smith_plate_chestplate_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_chestplate_iron",
+          "result_name": "Peto de placas (hierro)",
+          "result_quantity": 1,
+          "seconds": 90
+        },
+        {
+          "id": "smith_plate_gloves_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_gloves_iron",
+          "result_name": "Guantes de placas (hierro)",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_plate_leggings_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_leggings_iron",
+          "result_name": "Perneras de placas (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_sword_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "long_sword_iron",
+          "result_name": "Espada larga (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_light_axe_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "light_axe_iron",
+          "result_name": "Hacha ligera (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_broad_sword_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "broad_sword_iron",
+          "result_name": "Espada ancha (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_war_hammer_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "war_hammer_iron",
+          "result_name": "Martillo de guerra (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_spear_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "long_spear_iron",
+          "result_name": "Lanza larga (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_bastard_sword_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "bastard_sword_iron",
+          "result_name": "Espada bastarda (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_thrusting_sword_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "thrusting_sword_iron",
+          "result_name": "Espada perforadora (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_plate_helmet_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_helmet_steel",
+          "result_name": "Yelmo de placas (acero)",
+          "result_quantity": 1,
+          "seconds": 45
+        },
+        {
+          "id": "smith_plate_chestplate_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_chestplate_steel",
+          "result_name": "Peto de placas (acero)",
+          "result_quantity": 1,
+          "seconds": 90
+        },
+        {
+          "id": "smith_plate_gloves_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_gloves_steel",
+          "result_name": "Guantes de placas (acero)",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_plate_leggings_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_leggings_steel",
+          "result_name": "Perneras de placas (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_sword_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "long_sword_steel",
+          "result_name": "Espada larga (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_light_axe_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "light_axe_steel",
+          "result_name": "Hacha ligera (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_broad_sword_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "broad_sword_steel",
+          "result_name": "Espada ancha (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_war_hammer_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "war_hammer_steel",
+          "result_name": "Martillo de guerra (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_spear_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "long_spear_steel",
+          "result_name": "Lanza larga (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_bastard_sword_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "bastard_sword_steel",
+          "result_name": "Espada bastarda (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_thrusting_sword_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "thrusting_sword_steel",
+          "result_name": "Espada perforadora (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        }
+      ]
+    }
+  },
+  "sections": {
+    "controls": "controles",
+    "creatures": "criaturas",
+    "items": "objetos",
+    "npcs": "personajes",
+    "quests": "misiones",
+    "recipes": "recetas",
+    "zones": "zonas"
+  },
+  "zones": {
+    "dock-road": {
+      "creatures": [
+        {
+          "id": "tiny_forest_spider",
+          "name": "Araña diminuta del bosque"
+        }
+      ],
+      "id": "dock-road",
+      "materials": [
+        {
+          "id": "craft_flower",
+          "name": "Margarita blanca"
+        },
+        {
+          "id": "log_walnut",
+          "name": "Tronco de nogal"
+        }
+      ],
+      "name": "Camino del muelle"
+    },
+    "golden-forest": {
+      "creatures": [
+        {
+          "id": "fire_spider",
+          "name": "Araña de fuego"
+        }
+      ],
+      "id": "golden-forest",
+      "materials": [
+        {
+          "id": "craft_pumpkin",
+          "name": "Calabaza"
+        }
+      ],
+      "name": "Bosque Dorado"
+    },
+    "infested-forest": {
+      "creatures": [
+        {
+          "id": "tiny_forest_spider",
+          "name": "Araña diminuta del bosque"
+        },
+        {
+          "id": "medium_forest_spider",
+          "name": "Araña del bosque"
+        }
+      ],
+      "id": "infested-forest",
+      "materials": [
+        {
+          "id": "craft_flower",
+          "name": "Margarita blanca"
+        },
+        {
+          "id": "log_oak",
+          "name": "Tronco de roble"
+        }
+      ],
+      "name": "Bosque infestado"
+    },
+    "spider-nest": {
+      "creatures": [
+        {
+          "id": "forest_spider",
+          "name": "Araña grande del bosque"
+        },
+        {
+          "id": "spider_matriarch",
+          "name": "Araña matriarca"
+        }
+      ],
+      "id": "spider-nest",
+      "materials": [
+        {
+          "id": "log_quebracho",
+          "name": "Tronco de quebracho"
+        }
+      ],
+      "name": "Nido de arañas"
+    }
+  }
+}

@@ -1,0 +1,4681 @@
+{
+  "controls": [
+    {
+      "actions": [
+        {
+          "id": "forward",
+          "key": "W",
+          "name": "Move forward"
+        },
+        {
+          "id": "backward",
+          "key": "S",
+          "name": "Move backward"
+        },
+        {
+          "id": "left",
+          "key": "A",
+          "name": "Move left"
+        },
+        {
+          "id": "right",
+          "key": "D",
+          "name": "Move right"
+        },
+        {
+          "id": "rotate_left",
+          "key": "Q",
+          "name": "Turn left"
+        },
+        {
+          "id": "rotate_right",
+          "key": "E",
+          "name": "Turn right"
+        },
+        {
+          "id": "jump",
+          "key": "Space",
+          "name": "Jump"
+        },
+        {
+          "id": "auto_run",
+          "key": "F",
+          "name": "Auto-run"
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "actions": [
+        {
+          "id": "toggle_combat",
+          "key": "Ctrl",
+          "name": "Combat stance (tap)"
+        },
+        {
+          "id": "unstuck",
+          "key": "Ctrl+R",
+          "name": "Unstuck"
+        },
+        {
+          "id": "ping",
+          "key": "G",
+          "name": "Ping (Shift: map marker)"
+        }
+      ],
+      "title": "Combat and camera"
+    },
+    {
+      "actions": [
+        {
+          "id": "character-panel-toggle",
+          "key": "C",
+          "name": "Character"
+        },
+        {
+          "id": "inventory-panel-toggle",
+          "key": "I",
+          "name": "Inventory"
+        },
+        {
+          "id": "skills-panel-toggle",
+          "key": "P",
+          "name": "Skills"
+        },
+        {
+          "id": "crafting-panel-toggle",
+          "key": "K",
+          "name": "Crafting"
+        },
+        {
+          "id": "bestiary-toggle",
+          "key": "B",
+          "name": "Atlas"
+        },
+        {
+          "id": "achievements-toggle",
+          "key": "L",
+          "name": "Achievements"
+        },
+        {
+          "id": "friends-toggle",
+          "key": "J",
+          "name": "Friends"
+        },
+        {
+          "id": "map-panel-toggle",
+          "key": "M",
+          "name": "Map"
+        },
+        {
+          "id": "minimap-zoom",
+          "key": "N",
+          "name": "Minimap zoom"
+        },
+        {
+          "id": "chat-panel-toggle",
+          "key": "T",
+          "name": "Chat"
+        },
+        {
+          "id": "options-menu-toggle",
+          "key": "O",
+          "name": "Options"
+        },
+        {
+          "id": "toggle-ui",
+          "key": "Alt+Z",
+          "name": "Hide interface"
+        }
+      ],
+      "title": "Windows"
+    },
+    {
+      "actions": [
+        {
+          "id": "skill_1",
+          "key": "1",
+          "name": "Skill slot 1"
+        },
+        {
+          "id": "skill_2",
+          "key": "2",
+          "name": "Skill slot 2"
+        },
+        {
+          "id": "skill_3",
+          "key": "3",
+          "name": "Skill slot 3"
+        },
+        {
+          "id": "skill_4",
+          "key": "4",
+          "name": "Skill slot 4"
+        },
+        {
+          "id": "skill_5",
+          "key": "5",
+          "name": "Skill slot 5"
+        },
+        {
+          "id": "skill_6",
+          "key": "6",
+          "name": "Skill slot 6"
+        },
+        {
+          "id": "skill_7",
+          "key": "7",
+          "name": "Skill slot 7"
+        },
+        {
+          "id": "skill_8",
+          "key": "8",
+          "name": "Skill slot 8"
+        },
+        {
+          "id": "skill_9",
+          "key": "9",
+          "name": "Skill slot 9"
+        },
+        {
+          "id": "skill_10",
+          "key": "0",
+          "name": "Skill slot 10"
+        },
+        {
+          "id": "skill_11",
+          "key": "Minus",
+          "name": "Skill slot 11"
+        },
+        {
+          "id": "skill_12",
+          "key": "Equal",
+          "name": "Skill slot 12"
+        }
+      ],
+      "title": "Skill bar"
+    }
+  ],
+  "creatures": {
+    "fire_spider": {
+      "elite": {},
+      "id": "fire_spider",
+      "name": "Fire Spider",
+      "stats": {
+        "armor": 0,
+        "damage": 100,
+        "damage_max": 123,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Silk"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Fang"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 143,
+        "gold_min": 48,
+        "health": 400,
+        "health_max": 532,
+        "level": 8,
+        "level_max": 11,
+        "powers": [
+          {
+            "id": "burning_bite",
+            "name": "Burning Bite",
+            "rank": 3
+          },
+          {
+            "id": "ember_burst",
+            "name": "Ember Burst",
+            "rank": 3
+          }
+        ],
+        "rank": "Elite",
+        "speed": 3.0
+      },
+      "subtitle": "Elite",
+      "zones": [
+        {
+          "id": "golden-forest",
+          "name": "Golden Forest"
+        }
+      ]
+    },
+    "forest_spider": {
+      "elite": {},
+      "id": "forest_spider",
+      "name": "Big Forest Spider",
+      "stats": {
+        "armor": 0,
+        "damage": 86,
+        "damage_max": 86,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Silk"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Fang"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 20,
+        "gold_min": 7,
+        "health": 85,
+        "health_max": 85,
+        "level": 5,
+        "level_max": 5,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Venomous Bite",
+            "rank": 3
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monster",
+      "zones": [
+        {
+          "id": "spider-nest",
+          "name": "Spider Nest"
+        }
+      ]
+    },
+    "medium_forest_spider": {
+      "elite": {
+        "armor": 0,
+        "damage": 84,
+        "damage_max": 84,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Silk"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Fang"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 83,
+        "gold_min": 28,
+        "health": 350,
+        "health_max": 350,
+        "level": 4,
+        "level_max": 4,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Venomous Bite",
+            "rank": 2
+          }
+        ],
+        "rank": "Elite",
+        "speed": 3.0
+      },
+      "id": "medium_forest_spider",
+      "name": "Forest Spider",
+      "stats": {
+        "armor": 0,
+        "damage": 56,
+        "damage_max": 56,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Silk"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Fang"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 14,
+        "gold_min": 5,
+        "health": 70,
+        "health_max": 70,
+        "level": 3,
+        "level_max": 3,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Venomous Bite",
+            "rank": 2
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monster",
+      "zones": [
+        {
+          "id": "infested-forest",
+          "name": "Infested Forest"
+        }
+      ]
+    },
+    "spider_matriarch": {
+      "elite": {},
+      "id": "spider_matriarch",
+      "name": "Spider Matriarch",
+      "stats": {
+        "armor": 0,
+        "damage": 72,
+        "damage_max": 72,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Silk"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Fang"
+          },
+          {
+            "item": "steel_scrap",
+            "max": 4,
+            "min": 2,
+            "name": "Steel Scrap"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 173,
+        "gold_min": 58,
+        "health": 6000,
+        "health_max": 6000,
+        "level": 10,
+        "level_max": 10,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Venomous Bite",
+            "rank": 3
+          }
+        ],
+        "rank": "Unique",
+        "speed": 3.0
+      },
+      "subtitle": "Unique",
+      "zones": [
+        {
+          "id": "spider-nest",
+          "name": "Spider Nest"
+        }
+      ]
+    },
+    "tiny_forest_spider": {
+      "elite": {
+        "armor": 0,
+        "damage": 27,
+        "damage_max": 27,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Silk"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Fang"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 53,
+        "gold_min": 18,
+        "health": 275,
+        "health_max": 275,
+        "level": 2,
+        "level_max": 2,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Venomous Bite",
+            "rank": 1
+          }
+        ],
+        "rank": "Elite",
+        "speed": 3.0
+      },
+      "id": "tiny_forest_spider",
+      "name": "Tiny Forest Spider",
+      "stats": {
+        "armor": 0,
+        "damage": 18,
+        "damage_max": 18,
+        "drops": [
+          {
+            "item": "spider_silk",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Silk"
+          },
+          {
+            "item": "spider_fang",
+            "max": 3,
+            "min": 1,
+            "name": "Spider Fang"
+          }
+        ],
+        "equipment_chance": 1.0,
+        "gold_max": 8,
+        "gold_min": 3,
+        "health": 55,
+        "health_max": 55,
+        "level": 1,
+        "level_max": 1,
+        "powers": [
+          {
+            "id": "venomous_bite",
+            "name": "Venomous Bite",
+            "rank": 1
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monster",
+      "zones": [
+        {
+          "id": "dock-road",
+          "name": "Dock Road"
+        },
+        {
+          "id": "infested-forest",
+          "name": "Infested Forest"
+        }
+      ]
+    }
+  },
+  "items": {
+    "bastard_sword_bronze": {
+      "description": "A hand-and-a-half sword: a long grip and a longer reach.",
+      "icon": "iconos/bastard_sword_bronze.png",
+      "id": "bastard_sword_bronze",
+      "level": 10,
+      "name": "Bastard Sword (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_bastard_sword_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 33 - 45",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 10",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "bastard_sword_iron": {
+      "description": "A hand-and-a-half sword: a long grip and a longer reach.",
+      "icon": "iconos/bastard_sword_iron.png",
+      "id": "bastard_sword_iron",
+      "level": 12,
+      "name": "Bastard Sword (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_bastard_sword_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 37 - 51",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 12",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "bastard_sword_steel": {
+      "description": "A hand-and-a-half sword: a long grip and a longer reach.",
+      "icon": "iconos/bastard_sword_steel.png",
+      "id": "bastard_sword_steel",
+      "level": 14,
+      "name": "Bastard Sword (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_bastard_sword_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 41 - 55",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 14",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "broad_sword_bronze": {
+      "description": "A wide, heavy blade that bites deep with every swing.",
+      "icon": "iconos/broad_sword_bronze.png",
+      "id": "broad_sword_bronze",
+      "level": 5,
+      "name": "Broad Sword (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_broad_sword_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 16 - 22",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 5",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "broad_sword_iron": {
+      "description": "A wide, heavy blade that bites deep with every swing.",
+      "icon": "iconos/broad_sword_iron.png",
+      "id": "broad_sword_iron",
+      "level": 7,
+      "name": "Broad Sword (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_broad_sword_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 20 - 26",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 7",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "broad_sword_steel": {
+      "description": "A wide, heavy blade that bites deep with every swing.",
+      "icon": "iconos/broad_sword_steel.png",
+      "id": "broad_sword_steel",
+      "level": 9,
+      "name": "Broad Sword (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_broad_sword_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 22 - 30",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 9",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "broken_paddle": {
+      "description": "A broken paddle.",
+      "icon": "iconos/broken_paddle.png",
+      "id": "broken_paddle",
+      "level": 1,
+      "name": "Broken paddle",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "start"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 4 - 6",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 1",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "bronze_scrap": {
+      "description": "A chunk of bronze salvaged from old gear. Used in smithing.",
+      "icon": "iconos/bronze_scrap.png",
+      "id": "bronze_scrap",
+      "level": 1,
+      "name": "Bronze Scrap",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 10
+        },
+        {
+          "kind": "salvage",
+          "material": "Bronze"
+        }
+      ],
+      "stats": [
+        "Weight: 0.1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_ingot_bronze",
+          "result": "ingot_bronze",
+          "result_name": "Bronze Ingot",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ]
+    },
+    "craft_flower": {
+      "description": "A small white flower that grows in the wild. Used in crafting and alchemy.",
+      "icon": "iconos/craft_flower.png",
+      "id": "craft_flower",
+      "level": 1,
+      "name": "White Daisy",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "infested-forest",
+          "zone_name": "Infested Forest"
+        },
+        {
+          "kind": "gather",
+          "zone": "dock-road",
+          "zone_name": "Dock Road"
+        }
+      ],
+      "stats": [
+        "Weight: 0.001 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "quest",
+          "quest": "quest_flores_01",
+          "quest_name": "Herbs for the road"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "regeneration_potion",
+          "result": "regeneration_potion",
+          "result_name": "Regeneration Potion",
+          "station": "alchemy",
+          "station_name": "Alchemy"
+        }
+      ]
+    },
+    "craft_pumpkin": {
+      "description": "A small wild pumpkin. Used in cooking and crafting.",
+      "icon": "iconos/craft_pumpkin.png",
+      "id": "craft_pumpkin",
+      "level": 1,
+      "name": "Pumpkin",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "golden-forest",
+          "zone_name": "Golden Forest"
+        }
+      ],
+      "stats": [
+        "Weight: 1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": []
+    },
+    "hunting_bow_oak": {
+      "description": "A plain wooden bow, the kind hunters carry into the woods. Shoots from 10 m.",
+      "icon": "iconos/hunting_bow_oak.png",
+      "id": "hunting_bow_oak",
+      "level": 3,
+      "name": "Hunting Bow (oak)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_hunting_bow_oak",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Bow · Two-Handed",
+        "Main Hand",
+        "Damage: 14 - 18",
+        "Attack Speed: Medium",
+        "Range: 10 m",
+        "Level Required: 3",
+        "Material: Oak",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "hunting_bow_quebracho": {
+      "description": "A plain wooden bow, the kind hunters carry into the woods. Shoots from 10 m.",
+      "icon": "iconos/hunting_bow_quebracho.png",
+      "id": "hunting_bow_quebracho",
+      "level": 4,
+      "name": "Hunting Bow (quebracho)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_hunting_bow_quebracho",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Bow · Two-Handed",
+        "Main Hand",
+        "Damage: 14 - 20",
+        "Attack Speed: Medium",
+        "Range: 10 m",
+        "Level Required: 4",
+        "Material: Quebracho",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "hunting_bow_walnut": {
+      "description": "A plain wooden bow, the kind hunters carry into the woods. Shoots from 10 m.",
+      "icon": "iconos/hunting_bow_walnut.png",
+      "id": "hunting_bow_walnut",
+      "level": 1,
+      "name": "Hunting Bow (walnut)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_aranas_01",
+          "quest_name": "Going cheap"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_hunting_bow_walnut",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Bow · Two-Handed",
+        "Main Hand",
+        "Damage: 10 - 14",
+        "Attack Speed: Medium",
+        "Range: 10 m",
+        "Level Required: 1",
+        "Material: Walnut",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "ingot_bronze": {
+      "description": "Five bronze scraps smelted into one bar. The smithy forges gear from it.",
+      "icon": "iconos/ingot_bronze.png",
+      "id": "ingot_bronze",
+      "level": 1,
+      "name": "Bronze Ingot",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_ingot_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_helmet_bronze",
+          "result": "plate_helmet_bronze",
+          "result_name": "Plate Helmet (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_chestplate_bronze",
+          "result": "plate_chestplate_bronze",
+          "result_name": "Plate Chestplate (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_gloves_bronze",
+          "result": "plate_gloves_bronze",
+          "result_name": "Plate Gloves (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_leggings_bronze",
+          "result": "plate_leggings_bronze",
+          "result_name": "Plate Leggings (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_sword_bronze",
+          "result": "long_sword_bronze",
+          "result_name": "Long Sword (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_light_axe_bronze",
+          "result": "light_axe_bronze",
+          "result_name": "Light Axe (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_broad_sword_bronze",
+          "result": "broad_sword_bronze",
+          "result_name": "Broad Sword (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_war_hammer_bronze",
+          "result": "war_hammer_bronze",
+          "result_name": "War Hammer (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_spear_bronze",
+          "result": "long_spear_bronze",
+          "result_name": "Long Spear (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_bastard_sword_bronze",
+          "result": "bastard_sword_bronze",
+          "result_name": "Bastard Sword (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_thrusting_sword_bronze",
+          "result": "thrusting_sword_bronze",
+          "result_name": "Thrusting Sword (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ]
+    },
+    "ingot_iron": {
+      "description": "Five iron scraps smelted into one bar. The smithy forges gear from it.",
+      "icon": "iconos/ingot_iron.png",
+      "id": "ingot_iron",
+      "level": 1,
+      "name": "Iron Ingot",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_ingot_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_helmet_iron",
+          "result": "plate_helmet_iron",
+          "result_name": "Plate Helmet (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_chestplate_iron",
+          "result": "plate_chestplate_iron",
+          "result_name": "Plate Chestplate (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_gloves_iron",
+          "result": "plate_gloves_iron",
+          "result_name": "Plate Gloves (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_leggings_iron",
+          "result": "plate_leggings_iron",
+          "result_name": "Plate Leggings (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_sword_iron",
+          "result": "long_sword_iron",
+          "result_name": "Long Sword (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_light_axe_iron",
+          "result": "light_axe_iron",
+          "result_name": "Light Axe (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_broad_sword_iron",
+          "result": "broad_sword_iron",
+          "result_name": "Broad Sword (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_war_hammer_iron",
+          "result": "war_hammer_iron",
+          "result_name": "War Hammer (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_spear_iron",
+          "result": "long_spear_iron",
+          "result_name": "Long Spear (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_bastard_sword_iron",
+          "result": "bastard_sword_iron",
+          "result_name": "Bastard Sword (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_thrusting_sword_iron",
+          "result": "thrusting_sword_iron",
+          "result_name": "Thrusting Sword (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ]
+    },
+    "ingot_steel": {
+      "description": "Five steel scraps smelted into one bar. The smithy forges gear from it.",
+      "icon": "iconos/ingot_steel.png",
+      "id": "ingot_steel",
+      "level": 1,
+      "name": "Steel Ingot",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_ingot_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_helmet_steel",
+          "result": "plate_helmet_steel",
+          "result_name": "Plate Helmet (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_chestplate_steel",
+          "result": "plate_chestplate_steel",
+          "result_name": "Plate Chestplate (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_gloves_steel",
+          "result": "plate_gloves_steel",
+          "result_name": "Plate Gloves (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_plate_leggings_steel",
+          "result": "plate_leggings_steel",
+          "result_name": "Plate Leggings (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_sword_steel",
+          "result": "long_sword_steel",
+          "result_name": "Long Sword (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_light_axe_steel",
+          "result": "light_axe_steel",
+          "result_name": "Light Axe (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_broad_sword_steel",
+          "result": "broad_sword_steel",
+          "result_name": "Broad Sword (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_war_hammer_steel",
+          "result": "war_hammer_steel",
+          "result_name": "War Hammer (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_long_spear_steel",
+          "result": "long_spear_steel",
+          "result_name": "Long Spear (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_bastard_sword_steel",
+          "result": "bastard_sword_steel",
+          "result_name": "Bastard Sword (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_thrusting_sword_steel",
+          "result": "thrusting_sword_steel",
+          "result_name": "Thrusting Sword (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ]
+    },
+    "iron_scrap": {
+      "description": "A chunk of iron salvaged from old gear. Used in smithing.",
+      "icon": "iconos/iron_scrap.png",
+      "id": "iron_scrap",
+      "level": 1,
+      "name": "Iron Scrap",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 18
+        },
+        {
+          "kind": "salvage",
+          "material": "Iron"
+        }
+      ],
+      "stats": [
+        "Weight: 0.1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_ingot_iron",
+          "result": "ingot_iron",
+          "result_name": "Iron Ingot",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ]
+    },
+    "light_axe_bronze": {
+      "description": "A light axe, quick in the hand. It splits wood and shields alike.",
+      "icon": "iconos/light_axe_bronze.png",
+      "id": "light_axe_bronze",
+      "level": 1,
+      "name": "Light Axe (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_light_axe_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 5 - 7",
+        "Attack Speed: Fast",
+        "Range: 1 m",
+        "Level Required: 1",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "light_axe_iron": {
+      "description": "A light axe, quick in the hand. It splits wood and shields alike.",
+      "icon": "iconos/light_axe_iron.png",
+      "id": "light_axe_iron",
+      "level": 3,
+      "name": "Light Axe (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_light_axe_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 7 - 9",
+        "Attack Speed: Fast",
+        "Range: 1 m",
+        "Level Required: 3",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "light_axe_steel": {
+      "description": "A light axe, quick in the hand. It splits wood and shields alike.",
+      "icon": "iconos/light_axe_steel.png",
+      "id": "light_axe_steel",
+      "level": 4,
+      "name": "Light Axe (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_light_axe_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 8 - 12",
+        "Attack Speed: Fast",
+        "Range: 1 m",
+        "Level Required: 4",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "log_oak": {
+      "description": "An oak log gathered in the wild. Carpentry saws it into planks.",
+      "icon": "iconos/log_oak.png",
+      "id": "log_oak",
+      "level": 1,
+      "name": "Oak Log",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "infested-forest",
+          "zone_name": "Infested Forest"
+        }
+      ],
+      "stats": [
+        "Weight: 1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_plank_oak",
+          "result": "plank_oak",
+          "result_name": "Oak Plank",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ]
+    },
+    "log_quebracho": {
+      "description": "A log of quebracho, the hardest of the woods. Carpentry saws it into planks.",
+      "icon": "iconos/log_quebracho.png",
+      "id": "log_quebracho",
+      "level": 1,
+      "name": "Quebracho Log",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "spider-nest",
+          "zone_name": "Spider Nest"
+        }
+      ],
+      "stats": [
+        "Weight: 1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_plank_quebracho",
+          "result": "plank_quebracho",
+          "result_name": "Quebracho Plank",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ]
+    },
+    "log_walnut": {
+      "description": "A walnut log gathered in the wild. Carpentry saws it into planks.",
+      "icon": "iconos/log_walnut.png",
+      "id": "log_walnut",
+      "level": 1,
+      "name": "Walnut Log",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "dock-road",
+          "zone_name": "Dock Road"
+        }
+      ],
+      "stats": [
+        "Weight: 1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_plank_walnut",
+          "result": "plank_walnut",
+          "result_name": "Walnut Plank",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ]
+    },
+    "long_spear_bronze": {
+      "description": "A long shaft with a metal point. It strikes from two steps away.",
+      "icon": "iconos/long_spear_bronze.png",
+      "id": "long_spear_bronze",
+      "level": 5,
+      "name": "Long Spear (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_spear_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 16 - 22",
+        "Attack Speed: Medium",
+        "Range: 2 m",
+        "Level Required: 5",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_spear_iron": {
+      "description": "A long shaft with a metal point. It strikes from two steps away.",
+      "icon": "iconos/long_spear_iron.png",
+      "id": "long_spear_iron",
+      "level": 7,
+      "name": "Long Spear (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_spear_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 20 - 26",
+        "Attack Speed: Medium",
+        "Range: 2 m",
+        "Level Required: 7",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_spear_steel": {
+      "description": "A long shaft with a metal point. It strikes from two steps away.",
+      "icon": "iconos/long_spear_steel.png",
+      "id": "long_spear_steel",
+      "level": 9,
+      "name": "Long Spear (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_spear_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 22 - 30",
+        "Attack Speed: Medium",
+        "Range: 2 m",
+        "Level Required: 9",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_sword_bronze": {
+      "description": "A straight, double-edged blade. Long enough to keep a beast at arm's length.",
+      "icon": "iconos/long_sword_bronze.png",
+      "id": "long_sword_bronze",
+      "level": 1,
+      "name": "Long Sword (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 70
+        },
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_aranas_01",
+          "quest_name": "Going cheap"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_sword_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 10 - 14",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 1",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_sword_iron": {
+      "description": "A straight, double-edged blade. Long enough to keep a beast at arm's length.",
+      "icon": "iconos/long_sword_iron.png",
+      "id": "long_sword_iron",
+      "level": 3,
+      "name": "Long Sword (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_sword_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 14 - 18",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 3",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "long_sword_steel": {
+      "description": "A straight, double-edged blade. Long enough to keep a beast at arm's length.",
+      "icon": "iconos/long_sword_steel.png",
+      "id": "long_sword_steel",
+      "level": 4,
+      "name": "Long Sword (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_long_sword_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 14 - 20",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 4",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "matriarch_trophy": {
+      "description": "A fang as long as a forearm, taken from the Spider Matriarch. Lobbe asked for it.",
+      "icon": "iconos/matriarch_trophy.png",
+      "id": "matriarch_trophy",
+      "level": 1,
+      "name": "Matriarch's Trophy",
+      "rarity": "Rare",
+      "sources": [
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "drop",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarch"
+        }
+      ],
+      "stats": [
+        "Weight: 0.25 kg"
+      ],
+      "type": "Quest",
+      "type_order": 5,
+      "uses": [
+        {
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarch"
+        }
+      ]
+    },
+    "plank_oak": {
+      "description": "An oak plank sawn from a log. Carpentry builds bows and staves from it.",
+      "icon": "iconos/plank_oak.png",
+      "id": "plank_oak",
+      "level": 1,
+      "name": "Oak Plank",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "carp_plank_oak",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_wooden_staff_oak",
+          "result": "wooden_staff_oak",
+          "result_name": "Wooden Staff (oak)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_hunting_bow_oak",
+          "result": "hunting_bow_oak",
+          "result_name": "Hunting Bow (oak)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_recurve_bow_oak",
+          "result": "recurve_bow_oak",
+          "result_name": "Recurve Bow (oak)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ]
+    },
+    "plank_quebracho": {
+      "description": "A quebracho plank sawn from a log. Carpentry builds bows and staves from it.",
+      "icon": "iconos/plank_quebracho.png",
+      "id": "plank_quebracho",
+      "level": 1,
+      "name": "Quebracho Plank",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "carp_plank_quebracho",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_wooden_staff_quebracho",
+          "result": "wooden_staff_quebracho",
+          "result_name": "Wooden Staff (quebracho)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_hunting_bow_quebracho",
+          "result": "hunting_bow_quebracho",
+          "result_name": "Hunting Bow (quebracho)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_recurve_bow_quebracho",
+          "result": "recurve_bow_quebracho",
+          "result_name": "Recurve Bow (quebracho)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ]
+    },
+    "plank_walnut": {
+      "description": "A walnut plank sawn from a log. Carpentry builds bows and staves from it.",
+      "icon": "iconos/plank_walnut.png",
+      "id": "plank_walnut",
+      "level": 1,
+      "name": "Walnut Plank",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "carp_plank_walnut",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "carp_hunting_bow_walnut",
+          "result": "hunting_bow_walnut",
+          "result_name": "Hunting Bow (walnut)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_wooden_staff_walnut",
+          "result": "wooden_staff_walnut",
+          "result_name": "Wooden Staff (walnut)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "carp_recurve_bow_walnut",
+          "result": "recurve_bow_walnut",
+          "result_name": "Recurve Bow (walnut)",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ]
+    },
+    "plate_chestplate_bronze": {
+      "description": "Bronze plates riveted over leather. A beginner's protection.",
+      "icon": "iconos/plate_chestplate_bronze.png",
+      "id": "plate_chestplate_bronze",
+      "level": 1,
+      "name": "Plate Chestplate (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 70
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_chestplate_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Chest",
+        "Armor: 20",
+        "Level Required: 1",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_chestplate_iron": {
+      "description": "A sturdy iron chestplate that provides solid protection for the torso.",
+      "icon": "iconos/plate_chestplate_iron.png",
+      "id": "plate_chestplate_iron",
+      "level": 5,
+      "name": "Plate Chestplate (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 125
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_chestplate_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Chest",
+        "Armor: 36",
+        "Level Required: 5",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_chestplate_steel": {
+      "description": "A breastplate of tempered steel, made to stop a heavy blow.",
+      "icon": "iconos/plate_chestplate_steel.png",
+      "id": "plate_chestplate_steel",
+      "level": 10,
+      "name": "Plate Chestplate (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_chestplate_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Chest",
+        "Armor: 56",
+        "Level Required: 10",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_gloves_bronze": {
+      "description": "Leather gloves with bronze plates over the knuckles.",
+      "icon": "iconos/plate_gloves_bronze.png",
+      "id": "plate_gloves_bronze",
+      "level": 1,
+      "name": "Plate Gloves (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 25
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_gloves_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Gloves",
+        "Armor: 7",
+        "Level Required: 1",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_gloves_iron": {
+      "description": "Sturdy iron gloves that provide solid hand protection.",
+      "icon": "iconos/plate_gloves_iron.png",
+      "id": "plate_gloves_iron",
+      "level": 5,
+      "name": "Plate Gloves (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 45
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_gloves_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Gloves",
+        "Armor: 13",
+        "Level Required: 5",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_gloves_steel": {
+      "description": "Steel gauntlets with jointed plates.",
+      "icon": "iconos/plate_gloves_steel.png",
+      "id": "plate_gloves_steel",
+      "level": 10,
+      "name": "Plate Gloves (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_gloves_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Gloves",
+        "Armor: 21",
+        "Level Required: 10",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_helmet_bronze": {
+      "description": "A hammered bronze helmet. Good enough for a first fight.",
+      "icon": "iconos/plate_helmet_bronze.png",
+      "id": "plate_helmet_bronze",
+      "level": 1,
+      "name": "Plate Helmet (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 30
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_helmet_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Head",
+        "Armor: 8",
+        "Level Required: 1",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_helmet_iron": {
+      "description": "A sturdy iron helmet that provides solid head protection.",
+      "icon": "iconos/plate_helmet_iron.png",
+      "id": "plate_helmet_iron",
+      "level": 5,
+      "name": "Plate Helmet (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 50
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_helmet_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Head",
+        "Armor: 14",
+        "Level Required: 5",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_helmet_steel": {
+      "description": "A helmet of forged steel, lighter and harder than iron.",
+      "icon": "iconos/plate_helmet_steel.png",
+      "id": "plate_helmet_steel",
+      "level": 10,
+      "name": "Plate Helmet (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_helmet_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Head",
+        "Armor: 21",
+        "Level Required: 10",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_leggings_bronze": {
+      "description": "Leather leggings reinforced with bronze plates.",
+      "icon": "iconos/plate_leggings_bronze.png",
+      "id": "plate_leggings_bronze",
+      "level": 1,
+      "name": "Plate Leggings (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 55
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_leggings_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Legs",
+        "Armor: 15",
+        "Level Required: 1",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_leggings_iron": {
+      "description": "Durable iron leggings that protect the legs.",
+      "icon": "iconos/plate_leggings_iron.png",
+      "id": "plate_leggings_iron",
+      "level": 5,
+      "name": "Plate Leggings (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 95
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_leggings_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Legs",
+        "Armor: 27",
+        "Level Required: 5",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "plate_leggings_steel": {
+      "description": "Steel leg plates that turn aside claws and blades.",
+      "icon": "iconos/plate_leggings_steel.png",
+      "id": "plate_leggings_steel",
+      "level": 10,
+      "name": "Plate Leggings (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_plate_leggings_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Legs",
+        "Armor: 42",
+        "Level Required: 10",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "recurve_bow_oak": {
+      "description": "Its tips curve away from the archer: more power from the same pull. Shoots from 10 m.",
+      "icon": "iconos/recurve_bow_oak.png",
+      "id": "recurve_bow_oak",
+      "level": 7,
+      "name": "Recurve Bow (oak)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_recurve_bow_oak",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Bow · Two-Handed",
+        "Main Hand",
+        "Damage: 20 - 26",
+        "Attack Speed: Medium",
+        "Range: 10 m",
+        "Level Required: 7",
+        "Material: Oak",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "recurve_bow_quebracho": {
+      "description": "Its tips curve away from the archer: more power from the same pull. Shoots from 10 m.",
+      "icon": "iconos/recurve_bow_quebracho.png",
+      "id": "recurve_bow_quebracho",
+      "level": 9,
+      "name": "Recurve Bow (quebracho)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_recurve_bow_quebracho",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Bow · Two-Handed",
+        "Main Hand",
+        "Damage: 22 - 30",
+        "Attack Speed: Medium",
+        "Range: 10 m",
+        "Level Required: 9",
+        "Material: Quebracho",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "recurve_bow_walnut": {
+      "description": "Its tips curve away from the archer: more power from the same pull. Shoots from 10 m.",
+      "icon": "iconos/recurve_bow_walnut.png",
+      "id": "recurve_bow_walnut",
+      "level": 5,
+      "name": "Recurve Bow (walnut)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_recurve_bow_walnut",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Bow · Two-Handed",
+        "Main Hand",
+        "Damage: 16 - 22",
+        "Attack Speed: Medium",
+        "Range: 10 m",
+        "Level Required: 5",
+        "Material: Walnut",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "redemption_bow": {
+      "description": "Lobbe's reward for the Matriarch's trophy. Its limbs glow a sickly green. Shoots from 10 m.",
+      "icon": "iconos/redemption_bow.png",
+      "id": "redemption_bow",
+      "level": 10,
+      "name": "Bow of Redemption",
+      "rarity": "Epic",
+      "sources": [
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarch"
+        }
+      ],
+      "stats": [
+        "Bow · Two-Handed",
+        "Main Hand",
+        "Damage: 26 - 36",
+        "Attack Speed: Medium",
+        "Range: 10 m",
+        "Level Required: 10",
+        "Vitality +5",
+        "On hit: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "redemption_spear": {
+      "description": "Lobbe's reward for the Matriarch's trophy. A long spear for both hands; its point still drips green.",
+      "icon": "iconos/redemption_spear.png",
+      "id": "redemption_spear",
+      "level": 10,
+      "name": "Spear of Redemption",
+      "rarity": "Epic",
+      "sources": [
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarch"
+        }
+      ],
+      "stats": [
+        "Two-Handed",
+        "Main Hand",
+        "Damage: 37 - 49",
+        "Attack Speed: Slow",
+        "Range: 2 m",
+        "Level Required: 10",
+        "Vitality +5",
+        "On hit: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "redemption_staff": {
+      "description": "Lobbe's reward for the Matriarch's trophy. A green light seeps from its forked head.",
+      "icon": "iconos/redemption_staff.png",
+      "id": "redemption_staff",
+      "level": 10,
+      "name": "Staff of Redemption",
+      "rarity": "Epic",
+      "sources": [
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarch"
+        }
+      ],
+      "stats": [
+        "Staff · Two-Handed",
+        "Main Hand",
+        "Damage: 26 - 36",
+        "Attack Speed: Medium",
+        "Range: 1.5 m",
+        "Level Required: 10",
+        "Vitality +5",
+        "On hit: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "redemption_sword": {
+      "description": "Lobbe's reward for the Matriarch's trophy. Its edge still drips green.",
+      "icon": "iconos/redemption_sword.png",
+      "id": "redemption_sword",
+      "level": 10,
+      "name": "Sword of Redemption",
+      "rarity": "Epic",
+      "sources": [
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_lobbe_matriarch",
+          "quest_name": "Matriarch"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 26 - 36",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 10",
+        "Vitality +5",
+        "On hit: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "regeneration_potion": {
+      "description": "A herbal brew made from white daisies.",
+      "icon": "iconos/regeneration_potion.png",
+      "id": "regeneration_potion",
+      "level": 1,
+      "name": "Regeneration Potion",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "regeneration_potion",
+          "station": "alchemy",
+          "station_name": "Alchemy"
+        }
+      ],
+      "stats": [
+        "Use: Restores 30% of your health over 10 seconds.",
+        "Weight: 0.25 kg"
+      ],
+      "type": "Consumable",
+      "type_order": 3,
+      "uses": []
+    },
+    "scythe": {
+      "description": "A scythe.",
+      "icon": "iconos/scythe.png",
+      "id": "scythe",
+      "level": 1,
+      "name": "Scythe",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "shop",
+          "npc": "nivo",
+          "npc_name": "Nivo",
+          "price": 150
+        }
+      ],
+      "stats": [
+        "Two-Handed",
+        "Main Hand",
+        "Damage: 28 - 38",
+        "Attack Speed: Very Slow",
+        "Range: 1 m",
+        "Level Required: 1",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "spider_fang": {
+      "description": "Sharp fang from a forest spider. Contains traces of venom. Valuable for poison crafting.",
+      "icon": "iconos/spider_fang.png",
+      "id": "spider_fang",
+      "level": 1,
+      "name": "Spider Fang",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "kind": "shop",
+          "npc": "andren",
+          "npc_name": "Andren",
+          "price": 9
+        }
+      ],
+      "stats": [
+        "Weight: 0.01 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": []
+    },
+    "spider_silk": {
+      "description": "Fine silk thread from forest spiders. Used in crafting and alchemy.",
+      "icon": "iconos/spider_silk.png",
+      "id": "spider_silk",
+      "level": 1,
+      "name": "Spider Silk",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        }
+      ],
+      "stats": [
+        "Weight: 0.005 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": []
+    },
+    "steel_scrap": {
+      "description": "A chunk of steel salvaged from old gear. Used in smithing.",
+      "icon": "iconos/steel_scrap.png",
+      "id": "steel_scrap",
+      "level": 1,
+      "name": "Steel Scrap",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        },
+        {
+          "kind": "salvage",
+          "material": "Steel"
+        }
+      ],
+      "stats": [
+        "Weight: 0.1 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "smith_ingot_steel",
+          "result": "ingot_steel",
+          "result_name": "Steel Ingot",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ]
+    },
+    "thrusting_sword_bronze": {
+      "description": "A long, thin blade for piercing armor and flesh.",
+      "icon": "iconos/thrusting_sword_bronze.png",
+      "id": "thrusting_sword_bronze",
+      "level": 10,
+      "name": "Thrusting Sword (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_thrusting_sword_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 33 - 45",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 10",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "thrusting_sword_iron": {
+      "description": "A long, thin blade for piercing armor and flesh.",
+      "icon": "iconos/thrusting_sword_iron.png",
+      "id": "thrusting_sword_iron",
+      "level": 12,
+      "name": "Thrusting Sword (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_thrusting_sword_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 37 - 51",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 12",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "thrusting_sword_steel": {
+      "description": "A long, thin blade for piercing armor and flesh.",
+      "icon": "iconos/thrusting_sword_steel.png",
+      "id": "thrusting_sword_steel",
+      "level": 14,
+      "name": "Thrusting Sword (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "smith_thrusting_sword_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 41 - 55",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 14",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "tunic_linen": {
+      "description": "A plain tunic of undyed linen. Light, cheap and better than nothing.",
+      "icon": "iconos/tunic_linen.png",
+      "id": "tunic_linen",
+      "level": 1,
+      "name": "Apprentice's Tunic (linen)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Chest",
+        "Armor: 10",
+        "Level Required: 1",
+        "Material: Linen",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "tunic_silk": {
+      "description": "A tunic of black silk with a soft sheen. Fine cloth, tightly woven.",
+      "icon": "iconos/tunic_silk.png",
+      "id": "tunic_silk",
+      "level": 9,
+      "name": "Apprentice's Tunic (silk)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Chest",
+        "Armor: 26",
+        "Level Required: 9",
+        "Material: Silk",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "tunic_wool": {
+      "description": "A tunic of undyed brown wool, thick enough to soften a bite.",
+      "icon": "iconos/tunic_wool.png",
+      "id": "tunic_wool",
+      "level": 5,
+      "name": "Apprentice's Tunic (wool)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Chest",
+        "Armor: 18",
+        "Level Required: 5",
+        "Material: Wool",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "war_hammer_bronze": {
+      "description": "A heavy hammer forged to crush armor and bone.",
+      "icon": "iconos/war_hammer_bronze.png",
+      "id": "war_hammer_bronze",
+      "level": 5,
+      "name": "War Hammer (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_war_hammer_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 24 - 32",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 5",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "war_hammer_iron": {
+      "description": "A heavy hammer forged to crush armor and bone.",
+      "icon": "iconos/war_hammer_iron.png",
+      "id": "war_hammer_iron",
+      "level": 7,
+      "name": "War Hammer (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_war_hammer_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 27 - 37",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 7",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "war_hammer_steel": {
+      "description": "A heavy hammer forged to crush armor and bone.",
+      "icon": "iconos/war_hammer_steel.png",
+      "id": "war_hammer_steel",
+      "level": 9,
+      "name": "War Hammer (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_war_hammer_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 31 - 43",
+        "Attack Speed: Slow",
+        "Range: 1 m",
+        "Level Required: 9",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "wooden_staff_oak": {
+      "description": "A long two-handed staff of carved wood with a forked head.",
+      "icon": "iconos/wooden_staff_oak.png",
+      "id": "wooden_staff_oak",
+      "level": 2,
+      "name": "Wooden Staff (oak)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_wooden_staff_oak",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Staff · Two-Handed",
+        "Main Hand",
+        "Damage: 12 - 16",
+        "Attack Speed: Medium",
+        "Range: 1.5 m",
+        "Level Required: 2",
+        "Material: Oak",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "wooden_staff_quebracho": {
+      "description": "A long two-handed staff of carved wood with a forked head.",
+      "icon": "iconos/wooden_staff_quebracho.png",
+      "id": "wooden_staff_quebracho",
+      "level": 3,
+      "name": "Wooden Staff (quebracho)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_wooden_staff_quebracho",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Staff · Two-Handed",
+        "Main Hand",
+        "Damage: 14 - 18",
+        "Attack Speed: Medium",
+        "Range: 1.5 m",
+        "Level Required: 3",
+        "Material: Quebracho",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "wooden_staff_walnut": {
+      "description": "A long two-handed staff of carved wood with a forked head.",
+      "icon": "iconos/wooden_staff_walnut.png",
+      "id": "wooden_staff_walnut",
+      "level": 1,
+      "name": "Wooden Staff (walnut)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "choice": true,
+          "kind": "quest",
+          "quest": "quest_aranas_01",
+          "quest_name": "Going cheap"
+        },
+        {
+          "kind": "craft",
+          "recipe": "carp_wooden_staff_walnut",
+          "station": "carpentry",
+          "station_name": "Carpentry"
+        }
+      ],
+      "stats": [
+        "Staff · Two-Handed",
+        "Main Hand",
+        "Damage: 10 - 14",
+        "Attack Speed: Medium",
+        "Range: 1.5 m",
+        "Level Required: 1",
+        "Material: Walnut",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    }
+  },
+  "lang": "en",
+  "npcs": {
+    "andren": {
+      "id": "andren",
+      "name": "Andren",
+      "quests": [
+        {
+          "id": "quest_flores_01",
+          "title": "Herbs for the road"
+        },
+        {
+          "id": "quest_pocion_01",
+          "title": "A brew for the wounds"
+        },
+        {
+          "id": "quest_aranas_01",
+          "title": "Going cheap"
+        }
+      ],
+      "role": "Fisherman",
+      "shop": [
+        {
+          "id": "spider_fang",
+          "name": "Spider Fang",
+          "price": 9
+        }
+      ]
+    },
+    "lobbe": {
+      "id": "lobbe",
+      "name": "Lobbe",
+      "quests": [
+        {
+          "id": "quest_lobbe_matriarch",
+          "title": "Matriarch"
+        }
+      ],
+      "role": "Veteran",
+      "shop": []
+    },
+    "nivo": {
+      "id": "nivo",
+      "name": "Nivo",
+      "quests": [],
+      "role": "Blacksmith",
+      "shop": [
+        {
+          "id": "plate_helmet_bronze",
+          "name": "Plate Helmet (bronze)",
+          "price": 30
+        },
+        {
+          "id": "plate_chestplate_bronze",
+          "name": "Plate Chestplate (bronze)",
+          "price": 70
+        },
+        {
+          "id": "plate_gloves_bronze",
+          "name": "Plate Gloves (bronze)",
+          "price": 25
+        },
+        {
+          "id": "plate_leggings_bronze",
+          "name": "Plate Leggings (bronze)",
+          "price": 55
+        },
+        {
+          "id": "plate_helmet_iron",
+          "name": "Plate Helmet (iron)",
+          "price": 50
+        },
+        {
+          "id": "plate_chestplate_iron",
+          "name": "Plate Chestplate (iron)",
+          "price": 125
+        },
+        {
+          "id": "plate_gloves_iron",
+          "name": "Plate Gloves (iron)",
+          "price": 45
+        },
+        {
+          "id": "plate_leggings_iron",
+          "name": "Plate Leggings (iron)",
+          "price": 95
+        },
+        {
+          "id": "long_sword_bronze",
+          "name": "Long Sword (bronze)",
+          "price": 70
+        },
+        {
+          "id": "scythe",
+          "name": "Scythe",
+          "price": 150
+        },
+        {
+          "id": "bronze_scrap",
+          "name": "Bronze Scrap",
+          "price": 10
+        },
+        {
+          "id": "iron_scrap",
+          "name": "Iron Scrap",
+          "price": 18
+        }
+      ]
+    }
+  },
+  "quests": {
+    "quest_aranas_01": {
+      "choices": [
+        {
+          "id": "long_sword_bronze",
+          "name": "Long Sword (bronze)"
+        },
+        {
+          "id": "hunting_bow_walnut",
+          "name": "Hunting Bow (walnut)"
+        },
+        {
+          "id": "wooden_staff_walnut",
+          "name": "Wooden Staff (walnut)"
+        }
+      ],
+      "description": "You know what? I could really use some spider fangs. They're great for making really cheap fishing hooks...Oh, but I'm too old for that. Maybe you could hunt some tiny spiders in the forest and get their fangs for me? I'll reward you properly.",
+      "gold": 50,
+      "id": "quest_aranas_01",
+      "items": [],
+      "npc": "andren",
+      "npc_name": "Andren",
+      "objectives": [
+        {
+          "count": 5,
+          "text": "Kill tiny spiders to get their fangs"
+        }
+      ],
+      "order": 3,
+      "required_level": 1,
+      "title": "Going cheap",
+      "xp": 110
+    },
+    "quest_flores_01": {
+      "choices": [],
+      "description": "Before you go anywhere, listen to an old man: out here nobody heals you for free. White daisies grow along the road by the dock. Pick five of them and come back to me. Keep them, though... you'll need them.",
+      "gold": 0,
+      "id": "quest_flores_01",
+      "items": [],
+      "npc": "andren",
+      "npc_name": "Andren",
+      "objectives": [
+        {
+          "count": 5,
+          "text": "Pick white daisies along the dock road"
+        }
+      ],
+      "order": 1,
+      "required_level": 1,
+      "title": "Herbs for the road",
+      "xp": 30
+    },
+    "quest_lobbe_matriarch": {
+      "choices": [
+        {
+          "id": "redemption_sword",
+          "name": "Sword of Redemption"
+        },
+        {
+          "id": "redemption_staff",
+          "name": "Staff of Redemption"
+        },
+        {
+          "id": "redemption_spear",
+          "name": "Spear of Redemption"
+        },
+        {
+          "id": "redemption_bow",
+          "name": "Bow of Redemption"
+        }
+      ],
+      "description": "Welcome, warrior. If you want to prove your strength and skill, you must defeat the Spider Matriarch and bring me the trophy of her fall.",
+      "gold": 150,
+      "id": "quest_lobbe_matriarch",
+      "items": [],
+      "npc": "lobbe",
+      "npc_name": "Lobbe",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Bring Lobbe the Matriarch's trophy"
+        }
+      ],
+      "order": 1,
+      "required_level": 6,
+      "title": "Matriarch",
+      "xp": 975
+    },
+    "quest_pocion_01": {
+      "choices": [],
+      "description": "Five daisies, good. Now something useful: press K to open your crafting, choose the Regeneration Potion in Alchemy and brew it with those daisies. It takes a moment to be ready; collect it when it is done. Drink it when a fight goes badly.",
+      "gold": 15,
+      "id": "quest_pocion_01",
+      "items": [],
+      "npc": "andren",
+      "npc_name": "Andren",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Brew a Regeneration Potion"
+        }
+      ],
+      "order": 2,
+      "required_level": 1,
+      "title": "A brew for the wounds",
+      "xp": 40
+    }
+  },
+  "recipes": {
+    "alchemy": {
+      "id": "alchemy",
+      "name": "Alchemy",
+      "recipes": [
+        {
+          "id": "regeneration_potion",
+          "ingredients": [
+            {
+              "id": "craft_flower",
+              "name": "White Daisy",
+              "quantity": 5
+            }
+          ],
+          "result": "regeneration_potion",
+          "result_name": "Regeneration Potion",
+          "result_quantity": 1,
+          "seconds": 30
+        }
+      ]
+    },
+    "carpentry": {
+      "id": "carpentry",
+      "name": "Carpentry",
+      "recipes": [
+        {
+          "id": "carp_plank_walnut",
+          "ingredients": [
+            {
+              "id": "log_walnut",
+              "name": "Walnut Log",
+              "quantity": 1
+            }
+          ],
+          "result": "plank_walnut",
+          "result_name": "Walnut Plank",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "carp_plank_oak",
+          "ingredients": [
+            {
+              "id": "log_oak",
+              "name": "Oak Log",
+              "quantity": 1
+            }
+          ],
+          "result": "plank_oak",
+          "result_name": "Oak Plank",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "carp_plank_quebracho",
+          "ingredients": [
+            {
+              "id": "log_quebracho",
+              "name": "Quebracho Log",
+              "quantity": 1
+            }
+          ],
+          "result": "plank_quebracho",
+          "result_name": "Quebracho Plank",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "carp_hunting_bow_walnut",
+          "ingredients": [
+            {
+              "id": "plank_walnut",
+              "name": "Walnut Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "hunting_bow_walnut",
+          "result_name": "Hunting Bow (walnut)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_wooden_staff_walnut",
+          "ingredients": [
+            {
+              "id": "plank_walnut",
+              "name": "Walnut Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "wooden_staff_walnut",
+          "result_name": "Wooden Staff (walnut)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_recurve_bow_walnut",
+          "ingredients": [
+            {
+              "id": "plank_walnut",
+              "name": "Walnut Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "recurve_bow_walnut",
+          "result_name": "Recurve Bow (walnut)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_wooden_staff_oak",
+          "ingredients": [
+            {
+              "id": "plank_oak",
+              "name": "Oak Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "wooden_staff_oak",
+          "result_name": "Wooden Staff (oak)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_hunting_bow_oak",
+          "ingredients": [
+            {
+              "id": "plank_oak",
+              "name": "Oak Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "hunting_bow_oak",
+          "result_name": "Hunting Bow (oak)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_recurve_bow_oak",
+          "ingredients": [
+            {
+              "id": "plank_oak",
+              "name": "Oak Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "recurve_bow_oak",
+          "result_name": "Recurve Bow (oak)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_wooden_staff_quebracho",
+          "ingredients": [
+            {
+              "id": "plank_quebracho",
+              "name": "Quebracho Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "wooden_staff_quebracho",
+          "result_name": "Wooden Staff (quebracho)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_hunting_bow_quebracho",
+          "ingredients": [
+            {
+              "id": "plank_quebracho",
+              "name": "Quebracho Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "hunting_bow_quebracho",
+          "result_name": "Hunting Bow (quebracho)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "carp_recurve_bow_quebracho",
+          "ingredients": [
+            {
+              "id": "plank_quebracho",
+              "name": "Quebracho Plank",
+              "quantity": 3
+            }
+          ],
+          "result": "recurve_bow_quebracho",
+          "result_name": "Recurve Bow (quebracho)",
+          "result_quantity": 1,
+          "seconds": 60
+        }
+      ]
+    },
+    "smithing": {
+      "id": "smithing",
+      "name": "Smithing",
+      "recipes": [
+        {
+          "id": "smith_ingot_bronze",
+          "ingredients": [
+            {
+              "id": "bronze_scrap",
+              "name": "Bronze Scrap",
+              "quantity": 5
+            }
+          ],
+          "result": "ingot_bronze",
+          "result_name": "Bronze Ingot",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_ingot_iron",
+          "ingredients": [
+            {
+              "id": "iron_scrap",
+              "name": "Iron Scrap",
+              "quantity": 5
+            }
+          ],
+          "result": "ingot_iron",
+          "result_name": "Iron Ingot",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_ingot_steel",
+          "ingredients": [
+            {
+              "id": "steel_scrap",
+              "name": "Steel Scrap",
+              "quantity": 5
+            }
+          ],
+          "result": "ingot_steel",
+          "result_name": "Steel Ingot",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_plate_helmet_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_helmet_bronze",
+          "result_name": "Plate Helmet (bronze)",
+          "result_quantity": 1,
+          "seconds": 45
+        },
+        {
+          "id": "smith_plate_chestplate_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_chestplate_bronze",
+          "result_name": "Plate Chestplate (bronze)",
+          "result_quantity": 1,
+          "seconds": 90
+        },
+        {
+          "id": "smith_plate_gloves_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_gloves_bronze",
+          "result_name": "Plate Gloves (bronze)",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_plate_leggings_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_leggings_bronze",
+          "result_name": "Plate Leggings (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_sword_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "long_sword_bronze",
+          "result_name": "Long Sword (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_light_axe_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "light_axe_bronze",
+          "result_name": "Light Axe (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_broad_sword_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "broad_sword_bronze",
+          "result_name": "Broad Sword (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_war_hammer_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "war_hammer_bronze",
+          "result_name": "War Hammer (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_spear_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "long_spear_bronze",
+          "result_name": "Long Spear (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_bastard_sword_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "bastard_sword_bronze",
+          "result_name": "Bastard Sword (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_thrusting_sword_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "thrusting_sword_bronze",
+          "result_name": "Thrusting Sword (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_plate_helmet_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_helmet_iron",
+          "result_name": "Plate Helmet (iron)",
+          "result_quantity": 1,
+          "seconds": 45
+        },
+        {
+          "id": "smith_plate_chestplate_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_chestplate_iron",
+          "result_name": "Plate Chestplate (iron)",
+          "result_quantity": 1,
+          "seconds": 90
+        },
+        {
+          "id": "smith_plate_gloves_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_gloves_iron",
+          "result_name": "Plate Gloves (iron)",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_plate_leggings_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_leggings_iron",
+          "result_name": "Plate Leggings (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_sword_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "long_sword_iron",
+          "result_name": "Long Sword (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_light_axe_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "light_axe_iron",
+          "result_name": "Light Axe (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_broad_sword_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "broad_sword_iron",
+          "result_name": "Broad Sword (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_war_hammer_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "war_hammer_iron",
+          "result_name": "War Hammer (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_spear_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "long_spear_iron",
+          "result_name": "Long Spear (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_bastard_sword_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "bastard_sword_iron",
+          "result_name": "Bastard Sword (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_thrusting_sword_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "thrusting_sword_iron",
+          "result_name": "Thrusting Sword (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_plate_helmet_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_helmet_steel",
+          "result_name": "Plate Helmet (steel)",
+          "result_quantity": 1,
+          "seconds": 45
+        },
+        {
+          "id": "smith_plate_chestplate_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_chestplate_steel",
+          "result_name": "Plate Chestplate (steel)",
+          "result_quantity": 1,
+          "seconds": 90
+        },
+        {
+          "id": "smith_plate_gloves_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_gloves_steel",
+          "result_name": "Plate Gloves (steel)",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "smith_plate_leggings_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "plate_leggings_steel",
+          "result_name": "Plate Leggings (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_sword_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "long_sword_steel",
+          "result_name": "Long Sword (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_light_axe_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "light_axe_steel",
+          "result_name": "Light Axe (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_broad_sword_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "broad_sword_steel",
+          "result_name": "Broad Sword (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_war_hammer_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "war_hammer_steel",
+          "result_name": "War Hammer (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_long_spear_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "long_spear_steel",
+          "result_name": "Long Spear (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_bastard_sword_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "bastard_sword_steel",
+          "result_name": "Bastard Sword (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_thrusting_sword_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "thrusting_sword_steel",
+          "result_name": "Thrusting Sword (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        }
+      ]
+    }
+  },
+  "sections": {
+    "controls": "controls",
+    "creatures": "creatures",
+    "items": "items",
+    "npcs": "characters",
+    "quests": "quests",
+    "recipes": "recipes",
+    "zones": "zones"
+  },
+  "zones": {
+    "dock-road": {
+      "creatures": [
+        {
+          "id": "tiny_forest_spider",
+          "name": "Tiny Forest Spider"
+        }
+      ],
+      "id": "dock-road",
+      "materials": [
+        {
+          "id": "craft_flower",
+          "name": "White Daisy"
+        },
+        {
+          "id": "log_walnut",
+          "name": "Walnut Log"
+        }
+      ],
+      "name": "Dock Road"
+    },
+    "golden-forest": {
+      "creatures": [
+        {
+          "id": "fire_spider",
+          "name": "Fire Spider"
+        }
+      ],
+      "id": "golden-forest",
+      "materials": [
+        {
+          "id": "craft_pumpkin",
+          "name": "Pumpkin"
+        }
+      ],
+      "name": "Golden Forest"
+    },
+    "infested-forest": {
+      "creatures": [
+        {
+          "id": "tiny_forest_spider",
+          "name": "Tiny Forest Spider"
+        },
+        {
+          "id": "medium_forest_spider",
+          "name": "Forest Spider"
+        }
+      ],
+      "id": "infested-forest",
+      "materials": [
+        {
+          "id": "craft_flower",
+          "name": "White Daisy"
+        },
+        {
+          "id": "log_oak",
+          "name": "Oak Log"
+        }
+      ],
+      "name": "Infested Forest"
+    },
+    "spider-nest": {
+      "creatures": [
+        {
+          "id": "forest_spider",
+          "name": "Big Forest Spider"
+        },
+        {
+          "id": "spider_matriarch",
+          "name": "Spider Matriarch"
+        }
+      ],
+      "id": "spider-nest",
+      "materials": [
+        {
+          "id": "log_quebracho",
+          "name": "Quebracho Log"
+        }
+      ],
+      "name": "Spider Nest"
+    }
+  }
+}

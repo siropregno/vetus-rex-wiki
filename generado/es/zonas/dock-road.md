@@ -1,0 +1,10 @@
+# Camino del muelle
+
+## Criaturas
+
+- [Araña diminuta del bosque](../criaturas/tiny_forest_spider.md)
+
+## Materiales para recolectar
+
+- [Margarita blanca](../objetos/craft_flower.md)
+- [Tronco de nogal](../objetos/log_walnut.md)
