@@ -50,7 +50,7 @@ con un workflow y el DNS en Cloudflare. Ya está preparado acá:
 
 ### Lo que hace Siro, una sola vez
 
-1. Crear el repo **público** `siropregno/Vetus-Rex-wiki`, vacío (sin README ni licencia), y
+1. Crear el repo **público** `siropregno/vetus-rex-wiki`, vacío (sin README ni licencia), y
    sumar a Tomás (Nethercap) en Settings > Collaborators. Tomás sube esta carpeta, que ya es un
    repo con `origin` apuntando ahí (`node_modules/` y lo compilado no suben, están en
    `.gitignore`): `git push -u origin main`.

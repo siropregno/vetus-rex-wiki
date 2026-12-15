@@ -34,6 +34,7 @@ _The default keys. Change them in Options > Keys._
 | Atlas | <kbd>B</kbd> |
 | Achievements | <kbd>L</kbd> |
 | Friends | <kbd>J</kbd> |
+| Guide | <kbd>H</kbd> |
 | Map | <kbd>M</kbd> |
 | Minimap zoom | <kbd>N</kbd> |
 | Chat | <kbd>T</kbd> |

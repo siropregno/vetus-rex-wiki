@@ -34,6 +34,7 @@ _Las teclas de fábrica. Se cambian en Opciones > Teclas._
 | Atlas | <kbd>B</kbd> |
 | Logros | <kbd>L</kbd> |
 | Amigos | <kbd>J</kbd> |
+| Guía | <kbd>H</kbd> |
 | Mapa | <kbd>M</kbd> |
 | Zoom del minimapa | <kbd>N</kbd> |
 | Chat | <kbd>T</kbd> |

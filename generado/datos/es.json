@@ -103,6 +103,11 @@
           "name": "Amigos"
         },
         {
+          "id": "guide-toggle",
+          "key": "H",
+          "name": "Guía"
+        },
+        {
           "id": "map-panel-toggle",
           "key": "M",
           "name": "Mapa"
