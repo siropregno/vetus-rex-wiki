@@ -206,6 +206,7 @@
       "elite": {},
       "id": "fire_spider",
       "name": "Araña de fuego",
+      "notes": [],
       "stats": {
         "armor": 0,
         "damage": 100,
@@ -249,8 +250,8 @@
       "subtitle": "Élite",
       "zones": [
         {
-          "id": "golden-forest",
-          "name": "Bosque Dorado"
+          "id": "cave-ruins",
+          "name": "Ruinas de la Cueva"
         }
       ]
     },
@@ -258,6 +259,7 @@
       "elite": {},
       "id": "forest_spider",
       "name": "Araña grande del bosque",
+      "notes": [],
       "stats": {
         "armor": 0,
         "damage": 86,
@@ -339,6 +341,7 @@
       },
       "id": "medium_forest_spider",
       "name": "Araña del bosque",
+      "notes": [],
       "stats": {
         "armor": 0,
         "damage": 56,
@@ -386,6 +389,46 @@
       "elite": {},
       "id": "spider_matriarch",
       "name": "Araña matriarca",
+      "notes": [
+        {
+          "rows": [
+            {
+              "name": "Fase 1",
+              "text": "Golpea el piso cada 9 s."
+            },
+            {
+              "name": "Al 66 % de vida",
+              "text": "Pone 3 sacos de huevos."
+            },
+            {
+              "name": "Fase 2 · 60 % de vida",
+              "text": "Su golpe además te atrapa 1 s en telarañas y llega cada 7 s."
+            },
+            {
+              "name": "Al 33 % de vida",
+              "text": "Pone 3 sacos de huevos."
+            }
+          ],
+          "title": "Fases"
+        },
+        {
+          "rows": [
+            {
+              "name": "Golpe al piso",
+              "text": "Marca un círculo de 5 m a su alrededor y a los 2 s golpea a los que sigan adentro (2 veces su daño). Si la aturdes mientras carga, no golpea."
+            },
+            {
+              "name": "Trabada",
+              "text": "Después de cada golpe queda 3 s enredada en su tela: no se mueve ni pega, y recibe un 25 % más de daño."
+            },
+            {
+              "name": "Sacos de huevos",
+              "text": "Si nadie lo rompe, a los 10 s revienta y suelta 2 arañas diminutas. El fuego le hace 3 veces el daño."
+            }
+          ],
+          "title": "Ataques"
+        }
+      ],
       "stats": {
         "armor": 0,
         "damage": 72,
@@ -473,6 +516,7 @@
       },
       "id": "tiny_forest_spider",
       "name": "Araña diminuta del bosque",
+      "notes": [],
       "stats": {
         "armor": 0,
         "damage": 18,
@@ -2846,7 +2890,7 @@
         "Rango: 10 m",
         "Nivel requerido: 10",
         "Vitalidad +5",
-        "Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
         "Peso: 2 kg"
       ],
       "type": "Arma",
@@ -2876,7 +2920,7 @@
         "Rango: 2 m",
         "Nivel requerido: 10",
         "Vitalidad +5",
-        "Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
         "Peso: 2 kg"
       ],
       "type": "Arma",
@@ -2906,7 +2950,7 @@
         "Rango: 1.5 m",
         "Nivel requerido: 10",
         "Vitalidad +5",
-        "Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
         "Peso: 2 kg"
       ],
       "type": "Arma",
@@ -2936,7 +2980,7 @@
         "Rango: 1 m",
         "Nivel requerido: 10",
         "Vitalidad +5",
-        "Al pegar: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
         "Peso: 2 kg"
       ],
       "type": "Arma",
@@ -4602,6 +4646,17 @@
     "zones": "zonas"
   },
   "zones": {
+    "cave-ruins": {
+      "creatures": [
+        {
+          "id": "fire_spider",
+          "name": "Araña de fuego"
+        }
+      ],
+      "id": "cave-ruins",
+      "materials": [],
+      "name": "Ruinas de la Cueva"
+    },
     "dock-road": {
       "creatures": [
         {
@@ -4623,12 +4678,7 @@
       "name": "Camino del muelle"
     },
     "golden-forest": {
-      "creatures": [
-        {
-          "id": "fire_spider",
-          "name": "Araña de fuego"
-        }
-      ],
+      "creatures": [],
       "id": "golden-forest",
       "materials": [
         {

@@ -2,7 +2,7 @@
 
 _Elite_
 
-**Where it appears:** [Golden Forest](../zones/golden-forest.md)
+**Where it appears:** [Cave Ruins](../zones/cave-ruins.md)
 
 | Level | Health | Damage | Armor | Speed |
 |---|---|---|---|---|

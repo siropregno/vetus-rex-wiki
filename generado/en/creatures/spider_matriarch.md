@@ -21,3 +21,16 @@ _Unique_
 | Gold | 58–173 g |
 
 _The chances show up in the in-game Atlas once the entry is complete._
+
+## Phases
+
+- **Phase 1.** She slams the ground every 9 s.
+- **At 66% health.** She lays 3 egg sacs.
+- **Phase 2 · 60% health.** Her slam also traps you in webs for 1 s and comes every 7 s.
+- **At 33% health.** She lays 3 egg sacs.
+
+## Attacks
+
+- **Ground slam.** She marks a 5 m circle around her and 2 s later hits everyone still inside (2 times her damage). Stun her while she winds up and she won't slam.
+- **Stuck.** After each slam she is stuck in her web for 3 s: she can't move or attack, and takes 25% more damage.
+- **Egg sacs.** If nobody breaks it, after 10 s it hatches into 2 tiny spiders. Fire does 3 times the damage to it.

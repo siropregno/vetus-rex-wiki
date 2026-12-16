@@ -2,7 +2,7 @@
 
 _Élite_
 
-**Dónde aparece:** [Bosque Dorado](../zonas/golden-forest.md)
+**Dónde aparece:** [Ruinas de la Cueva](../zonas/cave-ruins.md)
 
 | Nivel | Vida | Daño | Armadura | Velocidad |
 |---|---|---|---|---|

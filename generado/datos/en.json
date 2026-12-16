@@ -206,6 +206,7 @@
       "elite": {},
       "id": "fire_spider",
       "name": "Fire Spider",
+      "notes": [],
       "stats": {
         "armor": 0,
         "damage": 100,
@@ -249,8 +250,8 @@
       "subtitle": "Elite",
       "zones": [
         {
-          "id": "golden-forest",
-          "name": "Golden Forest"
+          "id": "cave-ruins",
+          "name": "Cave Ruins"
         }
       ]
     },
@@ -258,6 +259,7 @@
       "elite": {},
       "id": "forest_spider",
       "name": "Big Forest Spider",
+      "notes": [],
       "stats": {
         "armor": 0,
         "damage": 86,
@@ -339,6 +341,7 @@
       },
       "id": "medium_forest_spider",
       "name": "Forest Spider",
+      "notes": [],
       "stats": {
         "armor": 0,
         "damage": 56,
@@ -386,6 +389,46 @@
       "elite": {},
       "id": "spider_matriarch",
       "name": "Spider Matriarch",
+      "notes": [
+        {
+          "rows": [
+            {
+              "name": "Phase 1",
+              "text": "She slams the ground every 9 s."
+            },
+            {
+              "name": "At 66% health",
+              "text": "She lays 3 egg sacs."
+            },
+            {
+              "name": "Phase 2 · 60% health",
+              "text": "Her slam also traps you in webs for 1 s and comes every 7 s."
+            },
+            {
+              "name": "At 33% health",
+              "text": "She lays 3 egg sacs."
+            }
+          ],
+          "title": "Phases"
+        },
+        {
+          "rows": [
+            {
+              "name": "Ground slam",
+              "text": "She marks a 5 m circle around her and 2 s later hits everyone still inside (2 times her damage). Stun her while she winds up and she won't slam."
+            },
+            {
+              "name": "Stuck",
+              "text": "After each slam she is stuck in her web for 3 s: she can't move or attack, and takes 25% more damage."
+            },
+            {
+              "name": "Egg sacs",
+              "text": "If nobody breaks it, after 10 s it hatches into 2 tiny spiders. Fire does 3 times the damage to it."
+            }
+          ],
+          "title": "Attacks"
+        }
+      ],
       "stats": {
         "armor": 0,
         "damage": 72,
@@ -473,6 +516,7 @@
       },
       "id": "tiny_forest_spider",
       "name": "Tiny Forest Spider",
+      "notes": [],
       "stats": {
         "armor": 0,
         "damage": 18,
@@ -2846,7 +2890,7 @@
         "Range: 10 m",
         "Level Required: 10",
         "Vitality +5",
-        "On hit: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Passive: poisons for 6 s (12% of the hit per second). Every 8 s.",
         "Weight: 2 kg"
       ],
       "type": "Weapon",
@@ -2876,7 +2920,7 @@
         "Range: 2 m",
         "Level Required: 10",
         "Vitality +5",
-        "On hit: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Passive: poisons for 6 s (12% of the hit per second). Every 8 s.",
         "Weight: 2 kg"
       ],
       "type": "Weapon",
@@ -2906,7 +2950,7 @@
         "Range: 1.5 m",
         "Level Required: 10",
         "Vitality +5",
-        "On hit: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Passive: poisons for 6 s (12% of the hit per second). Every 8 s.",
         "Weight: 2 kg"
       ],
       "type": "Weapon",
@@ -2936,7 +2980,7 @@
         "Range: 1 m",
         "Level Required: 10",
         "Vitality +5",
-        "On hit: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Passive: poisons for 6 s (12% of the hit per second). Every 8 s.",
         "Weight: 2 kg"
       ],
       "type": "Weapon",
@@ -4602,6 +4646,17 @@
     "zones": "zones"
   },
   "zones": {
+    "cave-ruins": {
+      "creatures": [
+        {
+          "id": "fire_spider",
+          "name": "Fire Spider"
+        }
+      ],
+      "id": "cave-ruins",
+      "materials": [],
+      "name": "Cave Ruins"
+    },
     "dock-road": {
       "creatures": [
         {
@@ -4623,12 +4678,7 @@
       "name": "Dock Road"
     },
     "golden-forest": {
-      "creatures": [
-        {
-          "id": "fire_spider",
-          "name": "Fire Spider"
-        }
-      ],
+      "creatures": [],
       "id": "golden-forest",
       "materials": [
         {
