@@ -8,7 +8,7 @@ _Único_
 |---|---|---|---|---|
 | 10 | 6000 | 72 | 0 | 3,0 m/s |
 
-**Poderes:** Mordida venenosa (rango 3)
+**Poderes:** Mordida venenosa (rango 3), Telaraña (rango 1)
 
 **Botín**
 
@@ -26,7 +26,7 @@ _Los porcentajes se ven en el Atlas del juego al completar la entrada._
 
 - **Fase 1.** Golpea el piso cada 9 s.
 - **Al 66 % de vida.** Pone 3 sacos de huevos.
-- **Fase 2 · 60 % de vida.** Su golpe además te atrapa 1 s en telarañas y llega cada 7 s.
+- **Fase 2 · 60 % de vida.** Empieza a escupir telarañas a su objetivo (2 s atrapado) y golpea el piso cada 7 s.
 - **Al 33 % de vida.** Pone 3 sacos de huevos.
 
 ## Ataques

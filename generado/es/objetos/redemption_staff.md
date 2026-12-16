@@ -15,7 +15,7 @@ _Arma · Épico_
 - Rango: 1.5 m
 - Nivel requerido: 10
 - Vitalidad +5
-- Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.
+- Pasiva: 40% de probabilidad de envenenar 6 s (12% del golpe por segundo).
 - Peso: 2 kg
 
 ## Cómo se consigue

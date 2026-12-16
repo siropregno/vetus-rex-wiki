@@ -15,7 +15,7 @@ _Weapon · Epic_
 - Range: 10 m
 - Level Required: 10
 - Vitality +5
-- Passive: poisons for 6 s (12% of the hit per second). Every 8 s.
+- Passive: 40% chance to poison for 6 s (12% of the hit per second).
 - Weight: 2 kg
 
 ## How to get it
