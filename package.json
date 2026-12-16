@@ -3,11 +3,29 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vitepress dev",
-    "build": "vitepress build",
-    "preview": "vitepress preview"
+    "assets": "node scripts/assets.mjs",
+    "dev": "npm run assets && next dev",
+    "build": "npm run assets && next build && node scripts/postbuild.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test": "vitest run",
+    "test:e2e": "node scripts/e2e.mjs",
+    "typecheck": "tsc --noEmit",
+    "prepare": "git config core.hooksPath .githooks || true"
+  },
+  "dependencies": {
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "vitepress": "^1.6.4"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright-core": "^1.66.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }

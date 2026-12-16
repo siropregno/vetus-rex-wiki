@@ -1,0 +1,5 @@
+#!/bin/sh
+# Pruebas de compuerta antes de cada commit (npm test: vitest, ~1 s, sin red ni navegador).
+# Se activa solo con npm install (script "prepare": git config core.hooksPath .githooks).
+# Los tipos y el build completo los revisa `next build` en el deploy; el navegador, npm run test:e2e.
+npm test --silent

@@ -1,0 +1,199 @@
+// npm run test:e2e: el sitio ya compilado (out/, npm run build) en un navegador de verdad,
+// servido como GitHub Pages (scripts/serve.mjs). Prueba lo que necesita JavaScript: búsqueda,
+// tooltips del juego, idioma, tablas, página al azar, menú del celular, y que ninguna página
+// tire errores en la consola.
+//
+// Navegador: en Windows usa Edge (ya instalado); en otro lado el Chromium de playwright-core
+// (npx playwright-core install chromium). E2E_CHANNEL=chrome|msedge|... para elegir otro.
+import { existsSync } from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { chromium } from 'playwright-core'
+import { start } from './serve.mjs'
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+if (!existsSync(path.join(ROOT, 'out', 'index.html'))) {
+  console.error('e2e: falta out/. Corré primero npm run build.')
+  process.exit(1)
+}
+
+const server = await start(0)
+const BASE = `http://localhost:${server.address().port}`
+const channel = process.env.E2E_CHANNEL ?? (process.platform === 'win32' ? 'msedge' : undefined)
+const browser = await chromium.launch(channel ? { channel } : {})
+
+const consoleErrors = []
+const failures = []
+let passed = 0
+
+/** Una página nueva que anota los errores de consola con la dirección donde pasaron. */
+async function open(viewport = { width: 1440, height: 900 }) {
+  const page = await browser.newPage({ viewport })
+  page.setDefaultTimeout(10_000)
+  page.on('pageerror', (e) => consoleErrors.push(`${page.url()}: ${e.message}`))
+  page.on('console', (m) => {
+    if (m.type() !== 'error') return
+    // el 404 de /no-existe es a propósito (lo prueba la última revisión)
+    if (page.url().endsWith('/no-existe') && m.text().includes('404')) return
+    consoleErrors.push(`${page.url()}: ${m.text()}`)
+  })
+  return page
+}
+
+function assert(cond, message) {
+  if (!cond) throw new Error(message)
+}
+
+async function check(name, fn) {
+  const page = await open(name.startsWith('celular') ? { width: 390, height: 844 } : undefined)
+  try {
+    await fn(page)
+    passed++
+    console.log(`  ok  ${name}`)
+  } catch (e) {
+    failures.push(name)
+    console.log(`  MAL ${name}\n      ${String(e.message).split('\n')[0]}`)
+  } finally {
+    await page.close()
+  }
+}
+
+const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+
+console.log(`e2e en ${BASE} (${channel ?? 'chromium'})`)
+
+await check('portada: la barra propia de la wiki, sin la de la web', async (page) => {
+  await page.goto(BASE + '/')
+  assert(await page.locator('.wiki-header .brand').isVisible(), 'no está el logo de la wiki')
+  assert((await page.locator('a[href$="/news"], a[href$="/ranking"], a[href$="/forum"]').count()) === 0, 'quedaron enlaces de la barra de la web')
+  assert((await page.locator('.wiki-header a[href="https://vetusrex.online/es"]').count()) === 1, 'falta el enlace al sitio oficial')
+})
+
+await check('búsqueda: "/" para escribir, flechas y Enter', async (page) => {
+  await page.goto(BASE + '/', { waitUntil: 'networkidle' })
+  await page.keyboard.press('/')
+  assert(await page.locator('.search input').evaluate((el) => el === document.activeElement), '"/" no lleva a la búsqueda')
+  // "matriarca" a secas es la misión "Matriarca" (coincidencia exacta): primero va ella
+  await page.keyboard.type('matriarca')
+  const options = page.locator('.search-results [role="option"] .search-name')
+  await options.first().waitFor()
+  const names = await options.allInnerTexts()
+  assert(names[0] === 'Matriarca' && names.includes('Araña matriarca'), `resultados: ${names.join(', ')}`)
+  // flecha abajo hasta la criatura y Enter
+  for (let i = 0; i < names.indexOf('Araña matriarca'); i++) await page.keyboard.press('ArrowDown')
+  await page.keyboard.press('Enter')
+  await page.waitForURL('**/criaturas/spider_matriarch')
+})
+
+await check('búsqueda: sin resultados lo dice', async (page) => {
+  await page.goto(BASE + '/')
+  await page.locator('.search input').fill('zzzzqqq')
+  await page.locator('.search-empty').filter({ hasText: 'zzzzqqq' }).waitFor()
+})
+
+await check('tooltip de un objeto: el del juego', async (page) => {
+  await page.goto(BASE + '/objetos/')
+  await page.locator('[data-tip="items/redemption_sword"]').first().hover()
+  const tip = page.locator('.tooltip')
+  await tip.waitFor()
+  assert((await tip.locator('.gtip-panel').count()) === 2, 'no son los dos recuadros del juego')
+  assert((await tip.locator('.gtip-name').innerText()) === 'Espada de Redención', 'el nombre no es el del objeto')
+  assert(await tip.locator('.gtip-name.g-epic').isVisible(), 'el nombre no va en el color de la rareza')
+  assert(await tip.locator('.gtip-icon.gf-epic').isVisible(), 'el ícono no lleva el marco de su rareza')
+  assert((await tip.locator('.gtip-attr').innerText()).includes('Vitalidad +5'), 'falta el atributo en celeste')
+  assert((await tip.locator('.gtip-rarity').innerText()) === 'Épico', 'falta la rareza al pie')
+  const font = await tip.locator('.gtip').evaluate((el) => getComputedStyle(el).fontFamily)
+  assert(font.includes('Fira Sans'), `la fuente es ${font}`)
+  await page.mouse.move(1, 1)
+  await tip.waitFor({ state: 'detached' })
+})
+
+await check('tooltip de un consumible: uso y "Clic derecho para usar."', async (page) => {
+  await page.goto(BASE + '/objetos/')
+  await page.locator('[data-tip="items/regeneration_potion"]').first().hover()
+  const tip = page.locator('.tooltip')
+  await tip.waitFor()
+  const text = await tip.innerText()
+  assert(text.includes('Uso: ') && text.includes('Clic derecho para usar.'), text)
+})
+
+await check('tooltip de una criatura', async (page) => {
+  await page.goto(BASE + '/criaturas/')
+  await page.locator('[data-tip="creatures/forest_spider"]').first().hover()
+  await page.locator('.tooltip dl.tooltip-rows').waitFor()
+})
+
+await check('idioma: la misma página en inglés', async (page) => {
+  await page.goto(BASE + '/criaturas/spider_matriarch')
+  await page.locator('.lang-toggle').click()
+  await page.locator('a.lang-option[hreflang="en"]').click()
+  await page.waitForURL('**/en/creatures/spider_matriarch')
+  assert((await page.locator('html').getAttribute('lang')) === 'en', 'html lang no es en')
+  assert((await page.locator('h1').innerText()).toLowerCase().includes('spider matriarch'), 'el título no está en inglés')
+})
+
+await check('tabla: pestañas, filtro y orden', async (page) => {
+  await page.goto(BASE + '/objetos/')
+  const rows = page.locator('.sort-table tbody tr')
+  const total = await rows.count()
+  await page.locator('.tabs [role="tab"]').filter({ hasText: 'Material' }).click()
+  const types = await page.locator('.sort-table tbody tr td:nth-child(2)').allInnerTexts()
+  assert(types.length > 0 && types.length < total && types.every((t) => t === 'Material'), `la pestaña Material muestra: ${[...new Set(types)].join(', ')}`)
+  await page.locator('.tabs [role="tab"]').first().click()
+  await page.locator('.table-filter').fill('hierro')
+  const names = await page.locator('.sort-table tbody tr td:nth-child(1)').allInnerTexts()
+  assert(names.length > 0 && names.every((n) => fold(n).includes('hierro')), `el filtro deja: ${names.join(', ')}`)
+  await page.locator('.table-filter').fill('')
+  await page.locator('th button.th-sort').filter({ hasText: 'Nivel' }).click()
+  const levels = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map((l) => (l === '—' ? 1 : Number(l)))
+  assert(levels.every((l, i) => i === 0 || l >= levels[i - 1]), 'no quedó ordenado por nivel')
+  await page.locator('th button.th-sort').filter({ hasText: 'Nivel' }).click()
+  const desc = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map((l) => (l === '—' ? 1 : Number(l)))
+  assert(desc.every((l, i) => i === 0 || l <= desc[i - 1]), 'el segundo clic no invierte el orden')
+})
+
+await check('página al azar: lleva a otra página que existe', async (page) => {
+  await page.goto(BASE + '/', { waitUntil: 'networkidle' })
+  await page.locator('.wiki-header .medal-button').click()
+  await page.waitForURL((u) => u.pathname !== '/' && !u.hash)
+  await page.waitForLoadState('load')
+  assert((await page.locator('.notfound').count()) === 0, `llevó a una página que no existe: ${page.url()}`)
+  assert(await page.locator('main#content h1').first().isVisible(), 'la página no tiene título')
+})
+
+await check('celular: el menú lateral abre y cierra', async (page) => {
+  await page.goto(BASE + '/', { waitUntil: 'networkidle' })
+  assert(!(await page.locator('.wiki-header .medal-button').isVisible()), 'el dado no entra en la barra del celular')
+  await page.locator('.mobile-toggle').click()
+  assert((await page.locator('html').getAttribute('data-nav')) === 'open', 'no abrió')
+  // espera a que termine de deslizarse
+  await page.waitForFunction(() => document.querySelector('.sidebar').getBoundingClientRect().x >= 0, null, { timeout: 2000 }).catch(() => {
+    throw new Error('el menú no está en pantalla')
+  })
+  await page.locator('.nav-scrim').click({ position: { x: 370, y: 400 } })
+  assert((await page.locator('html').getAttribute('data-nav')) !== 'open', 'el fondo no lo cierra')
+})
+
+await check('direcciones: las de la wiki vieja andan y lo que no existe da 404', async (page) => {
+  for (const url of ['/objetos/long_sword_iron', '/objetos/', '/en/items/', '/controles', '/en/controls']) {
+    const r = await page.goto(BASE + url)
+    assert(r.status() === 200, `${url} respondió ${r.status()}`)
+  }
+  const r = await page.goto(BASE + '/no-existe')
+  assert(r.status() === 404, `/no-existe respondió ${r.status()}`)
+  assert(await page.locator('.notfound').isVisible(), 'no es la página 404')
+})
+
+await browser.close()
+server.close()
+
+if (consoleErrors.length) {
+  failures.push('errores de consola')
+  console.log(`  MAL errores de consola:\n${consoleErrors.map((e) => `      ${e}`).join('\n')}`)
+} else {
+  passed++
+  console.log('  ok  sin errores de consola en ninguna página')
+}
+
+console.log(`e2e: ${passed} bien, ${failures.length} mal`)
+process.exit(failures.length ? 1 : 0)

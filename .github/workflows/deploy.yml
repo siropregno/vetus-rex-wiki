@@ -1,10 +1,12 @@
 # Publica la wiki en GitHub Pages (wiki.vetusrex.online) en cada push a main.
 # Igual que la web (siropregno/Vetus-Rex-web): Settings > Pages > Source = GitHub Actions.
+# En los pull requests corre todo menos la publicación.
 name: Publicar la wiki
 
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -13,7 +15,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -26,22 +28,36 @@ jobs:
       - name: Node
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
 
       - name: Dependencias
         run: npm ci
 
-      # Falla si algún link apunta a una página que no existe.
+      # Rutas, búsqueda, imágenes, contrato con los datos del juego, textos y el marco.
+      - name: Pruebas
+        run: npm test
+
+      # Next revisa los tipos; postbuild falla si un link apunta a una página que no existe o
+      # si se perdió una dirección de la wiki vieja.
       - name: Compilar
         run: npm run build
 
+      # El sitio compilado en Chromium: búsqueda, tooltips, idioma, tablas, menú del celular.
+      - name: Navegador
+        run: npx playwright-core install --with-deps chromium
+
+      - name: Pruebas en el navegador
+        run: npm run test:e2e
+
       - name: Subir el sitio
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .vitepress/dist
+          path: out
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:
