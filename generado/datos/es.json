@@ -402,7 +402,7 @@
             },
             {
               "name": "Fase 2 · 60 % de vida",
-              "text": "Su golpe además te atrapa 1 s en telarañas y llega cada 7 s."
+              "text": "Empieza a escupir telarañas a su objetivo (2 s atrapado) y golpea el piso cada 7 s."
             },
             {
               "name": "Al 33 % de vida",
@@ -465,6 +465,11 @@
             "id": "venomous_bite",
             "name": "Mordida venenosa",
             "rank": 3
+          },
+          {
+            "id": "web_spit",
+            "name": "Telaraña",
+            "rank": 1
           }
         ],
         "rank": "Único",
@@ -2890,7 +2895,7 @@
         "Rango: 10 m",
         "Nivel requerido: 10",
         "Vitalidad +5",
-        "Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Pasiva: 40% de probabilidad de envenenar 6 s (12% del golpe por segundo).",
         "Peso: 2 kg"
       ],
       "type": "Arma",
@@ -2920,7 +2925,7 @@
         "Rango: 2 m",
         "Nivel requerido: 10",
         "Vitalidad +5",
-        "Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Pasiva: 40% de probabilidad de envenenar 6 s (12% del golpe por segundo).",
         "Peso: 2 kg"
       ],
       "type": "Arma",
@@ -2950,7 +2955,7 @@
         "Rango: 1.5 m",
         "Nivel requerido: 10",
         "Vitalidad +5",
-        "Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Pasiva: 40% de probabilidad de envenenar 6 s (12% del golpe por segundo).",
         "Peso: 2 kg"
       ],
       "type": "Arma",
@@ -2980,7 +2985,7 @@
         "Rango: 1 m",
         "Nivel requerido: 10",
         "Vitalidad +5",
-        "Pasiva: envenena 6 s (12% del golpe por segundo). Cada 8 s.",
+        "Pasiva: 40% de probabilidad de envenenar 6 s (12% del golpe por segundo).",
         "Peso: 2 kg"
       ],
       "type": "Arma",

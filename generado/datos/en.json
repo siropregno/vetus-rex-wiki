@@ -402,7 +402,7 @@
             },
             {
               "name": "Phase 2 · 60% health",
-              "text": "Her slam also traps you in webs for 1 s and comes every 7 s."
+              "text": "She starts spitting webs at her target (2 s trapped) and slams every 7 s."
             },
             {
               "name": "At 33% health",
@@ -465,6 +465,11 @@
             "id": "venomous_bite",
             "name": "Venomous Bite",
             "rank": 3
+          },
+          {
+            "id": "web_spit",
+            "name": "Web Spit",
+            "rank": 1
           }
         ],
         "rank": "Unique",
@@ -2890,7 +2895,7 @@
         "Range: 10 m",
         "Level Required: 10",
         "Vitality +5",
-        "Passive: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Passive: 40% chance to poison for 6 s (12% of the hit per second).",
         "Weight: 2 kg"
       ],
       "type": "Weapon",
@@ -2920,7 +2925,7 @@
         "Range: 2 m",
         "Level Required: 10",
         "Vitality +5",
-        "Passive: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Passive: 40% chance to poison for 6 s (12% of the hit per second).",
         "Weight: 2 kg"
       ],
       "type": "Weapon",
@@ -2950,7 +2955,7 @@
         "Range: 1.5 m",
         "Level Required: 10",
         "Vitality +5",
-        "Passive: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Passive: 40% chance to poison for 6 s (12% of the hit per second).",
         "Weight: 2 kg"
       ],
       "type": "Weapon",
@@ -2980,7 +2985,7 @@
         "Range: 1 m",
         "Level Required: 10",
         "Vitality +5",
-        "Passive: poisons for 6 s (12% of the hit per second). Every 8 s.",
+        "Passive: 40% chance to poison for 6 s (12% of the hit per second).",
         "Weight: 2 kg"
       ],
       "type": "Weapon",
