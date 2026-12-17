@@ -1,3 +1,11 @@
 node_modules/
-.vitepress/cache/
-.vitepress/dist/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+
+# Los arma scripts/assets.mjs desde generado/ e imagenes/ en cada build.
+public/iconos/
+public/datos/
+public/img/
