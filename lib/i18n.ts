@@ -43,6 +43,16 @@ const es = {
   contents: 'Contenidos',
   gallery: 'Galería',
   noImage: 'Sin imagen todavía',
+  view3d: {
+    open: 'Ver en 3D',
+    back: 'Ver la imagen',
+    loading: 'Cargando el modelo…',
+    error: 'No se pudo cargar el modelo.',
+    hint: 'Arrastrá para girar; rueda o pellizco para acercar.',
+    alone: 'Solo',
+    worn: 'Equipado',
+    anims: { idle: 'Reposo', combat: 'En guardia', attack: 'Ataque', run: 'Correr', walk: 'Caminar', get_hit: 'Golpe', dies: 'Muerte' },
+  },
   // el del juego (locale/es.po), debajo del efecto de un consumible en el tooltip
   useHint: 'Clic derecho para usar.',
   // fichas
@@ -201,6 +211,16 @@ const en: Strings = {
   contents: 'Contents',
   gallery: 'Gallery',
   noImage: 'No image yet',
+  view3d: {
+    open: 'View in 3D',
+    back: 'Show the picture',
+    loading: 'Loading the model…',
+    error: 'The model could not be loaded.',
+    hint: 'Drag to rotate; scroll or pinch to zoom.',
+    alone: 'Alone',
+    worn: 'Equipped',
+    anims: { idle: 'Idle', combat: 'Combat stance', attack: 'Attack', run: 'Run', walk: 'Walk', get_hit: 'Hit', dies: 'Death' },
+  },
   useHint: 'Right-click to use.',
   type: 'Type',
   rarity: 'Rarity',

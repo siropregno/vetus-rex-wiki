@@ -12,6 +12,8 @@ La wiki del juego para jugadores, en [wiki.vetusrex.online](https://wiki.vetusre
   La wiki es un sitio aparte, con su propia barra y su propio pie, pero se ve de la misma familia.
 - **El tooltip del juego:** el de los objetos es copia del que se ve adentro del juego
   (`scenes/ui/ItemTooltip.tscn`): mismos recuadros, colores, marco de rareza en el ícono y fuente.
+- **Ver en 3D:** las fichas de armas, armaduras, criaturas y personajes tienen el modelo del juego
+  para girarlo, con sus animaciones (ver "Modelos 3D").
 
 ## Cómo se usa
 
@@ -31,6 +33,7 @@ del juego a `public/` y achican las capturas de `imagenes/` a WebP.
 
 | Carpeta / archivo | Qué es | ¿Se edita a mano? |
 |---|---|---|
+| `modelos/` | Los modelos 3D empaquetados (`scripts/modelos.mjs`): el manifiesto va a git y los archivos (`m/`), a Cloudflare R2. Ver "Modelos 3D" | **No**: se rehace con cada exportación |
 | `generado/` | Lo que escribe el exportador del juego: `datos/*.json` (de acá salen las páginas), `iconos/` y las páginas Markdown de la wiki vieja (solo se usan para revisar que sus direcciones sigan andando) | **No**: se rehace en cada exportación |
 | `imagenes/` | Las capturas: criaturas, personajes, zonas, armaduras puestas, materiales en el mundo. Ver [imagenes/LEEME.md](imagenes/LEEME.md) | Sí |
 | `lib/` | Lo que no dibuja: el contrato con los datos (`model.ts`), direcciones (`routes.ts`), textos en los dos idiomas (`i18n.ts`), búsqueda, formatos, el tooltip del juego (`game-tooltip.ts`) | Sí |
@@ -95,7 +98,106 @@ git push                      # el workflow publica solo
 ```
 
 Si el exportador cambia la forma de los datos, `tests/contrato.test.ts` dice qué se rompió y
-`lib/model.ts` es el lugar para acompañar el cambio.
+`lib/model.ts` es el lugar para acompañar el cambio. Los modelos 3D tienen sus propios pasos,
+antes del commit: ver "Modelos 3D".
+
+## Modelos 3D
+
+El botón **Ver en 3D** de una ficha cambia la imagen por el modelo del juego, que se puede girar
+y acercar. Las armas y los cascos se ven solos o puestos en un personaje (con reposo, guardia y
+ataque según el arma). Las pecheras, guantes y perneras son ropa pintada sobre el cuerpo y se ven
+puestas. Las criaturas tienen sus animaciones y los personajes, su ropa del juego. Nada de 3D se
+baja hasta el clic: ni three.js (`lib/visor3d.ts`) ni el modelo.
+
+### Cómo se actualizan
+
+Salen del juego, como los datos, y se actualizan junto con ellos. Primero, desde el repo del
+juego (con el proyecto importado), el exportador saca un `.glb` por cada cosa que la wiki publica.
+Usa el mismo filtro que los datos, `publico.cfg`, así que lo oculto no se exporta:
+
+```bash
+_godot/Godot_v4.8-stable_win64_console.exe --headless --path . -s tools/wiki_models.gd -- --out=<carpeta temporal>
+```
+
+Después, en esta carpeta y en este orden:
+
+```bash
+npm run modelos -- <carpeta temporal>   # deja modelos/manifest.json y modelos/m/*
+npm run modelos:subir                   # sube a R2 los archivos nuevos (con las claves de .env.r2)
+npm test && npm run build
+git add -A generado modelos             # entra solo el manifiesto: modelos/m/ está en .gitignore
+git commit -m "Datos de la versión 0.x"
+git push                                # el workflow publica solo
+```
+
+Primero se sube y después se publica el manifiesto: al revés, por un rato las páginas pedirían
+archivos que todavía no están. Lo que ya no usa ninguna página queda en el bucket hasta que se
+corre `npm run modelos:subir -- --borrar`. Eso se hace con la wiki nueva ya publicada, porque
+antes la que está en línea todavía lo pide. `-- --probar` dice qué haría sin tocar nada.
+
+`scripts/modelos.mjs` deja en cada modelo solo las animaciones que usa la wiki y le borra los
+nombres internos y los metadatos. Además le pone adentro el aviso de derechos, lo comprime
+(meshopt, unos 1,8 MB todo) y lo nombra por el hash de su contenido: un archivo que ya está en el
+bucket es el mismo y no se vuelve a subir. El manifiesto (qué archivo es qué objeto) se usa solo
+al compilar y no se publica: cada página ya trae las direcciones de sus modelos.
+
+### Dónde están: Cloudflare R2
+
+Los archivos no van a este repo, que es público: con un `git clone` cualquiera se llevaría todos
+juntos, y en el historial quedarían para siempre aunque después se borren. Van a un bucket de
+Cloudflare R2 con dominio propio, `modelos.vetusrex.online`, donde se puede borrar o reemplazar un
+modelo y limitar desde qué sitios se piden. A esta escala entra en el plan gratis (10 GB y
+descargas sin costo).
+
+- **De dónde los bajan las páginas:** `MODELOS_URL` al compilar. En el deploy es una variable del
+  repo (paso 5 de abajo). Sin ella, la wiki se arma igual pero sin "Ver en 3D".
+- **En local:** con `modelos/m/` y sin `MODELOS_URL`, `npm run dev` y `npm run build` los sirven
+  desde el mismo sitio (`public/modelos/m/`). Con `MODELOS_URL=https://modelos.vetusrex.online/`,
+  desde R2.
+- **Las claves para subir:** en `.env.r2` en esta carpeta (está en `.gitignore`), solo en la PC
+  de quien actualiza la wiki:
+
+  ```
+  R2_ACCOUNT_ID=<el Account ID de Cloudflare>
+  R2_ACCESS_KEY_ID=<Access Key ID del token>
+  R2_SECRET_ACCESS_KEY=<Secret Access Key del token>
+  R2_BUCKET=vetus-rex-modelos
+  ```
+
+### Configurar R2 (una sola vez)
+
+Ya está hecho (2026-12-17); queda por si hay que rehacerlo. En el panel de Cloudflare, en la cuenta
+donde está `vetusrex.online`:
+
+1. **R2 object storage > Create bucket:** `vetus-rex-modelos`.
+2. **El bucket > Settings > Custom Domains > Add:** `modelos.vetusrex.online` > Continue >
+   Connect Domain, y esperar a que diga *Active*. El acceso por `r2.dev` queda apagado: con el
+   dominio propio no hace falta.
+3. **El bucket > Settings > CORS Policy > Add CORS policy > JSON** (la wiki pide los modelos
+   desde otro subdominio; los `localhost` son para probar con `npm run dev` y `npm run preview`):
+
+   ```json
+   [
+     {
+       "AllowedOrigins": ["https://wiki.vetusrex.online", "http://localhost:3000", "http://localhost:4173"],
+       "AllowedMethods": ["GET"],
+       "MaxAgeSeconds": 86400
+     }
+   ]
+   ```
+
+4. **R2 object storage > Overview > API Tokens > Manage > Create Account API token:** permiso
+   **Object Read & Write**, solo para el bucket `vetus-rex-modelos`. Da el *Access Key ID* y el
+   *Secret Access Key* (este se ve una sola vez): van al `.env.r2` de quien sube, con el Account ID.
+5. **GitHub, este repo > Settings > Secrets and variables > Actions > Variables > New repository
+   variable:** `MODELOS_URL` = `https://modelos.vetusrex.online/`.
+
+6. **Opcional, en la zona `vetusrex.online` > Caching > Cache Rules > Create rule:** si el
+   hostname es `modelos.vetusrex.online`, *Eligible for cache*. Sin esto Cloudflare guarda las
+   texturas (`.webp`) pero no los `.glb`, que se le piden a R2 cada vez (igual entra en el plan
+   gratis: 10 millones de lecturas por mes).
+
+Después, la primera subida: `npm run modelos:subir` y el push del manifiesto.
 
 ## Publicación
 
@@ -108,5 +210,6 @@ Actions** con el dominio `wiki.vetusrex.online` y HTTPS, y en Cloudflare un **CN
 `siropregno.github.io` en **Solo DNS** (con la nube naranja GitHub no puede comprobar el dominio ni
 renovar el certificado). `public/CNAME` queda por si alguna vez se publica desde una rama.
 
-Más adelante: que el workflow de releases del juego corra el exportador y empuje `generado/` a este
-repo solo (necesita un token con permiso de escritura en el repo de la wiki).
+Más adelante: que el workflow de releases del juego corra los exportadores, suba los modelos a R2 y
+empuje `generado/` y el manifiesto a este repo solo (necesita un token con permiso de escritura en
+el repo de la wiki y las claves de R2 como secretos de ese repo).

@@ -39,9 +39,13 @@ jobs:
         run: npm test
 
       # Next revisa los tipos; postbuild falla si un link apunta a una página que no existe o
-      # si se perdió una dirección de la wiki vieja.
+      # si se perdió una dirección de la wiki vieja. MODELOS_URL (Settings > Secrets and
+      # variables > Actions > Variables) es de donde las páginas bajan los modelos 3D; sin ella
+      # no hay "Ver en 3D" (ver LEEME.md, "Modelos 3D").
       - name: Compilar
         run: npm run build
+        env:
+          MODELOS_URL: ${{ vars.MODELOS_URL }}
 
       # El sitio compilado en Chromium: búsqueda, tooltips, idioma, tablas, menú del celular.
       - name: Navegador

@@ -5,7 +5,7 @@ import { range, statLine } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import type { Item, Source } from '@/lib/model'
 import type { W } from '@/lib/wiki'
-import { Article, Infobox, InfoboxImage, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, InfoboxImage, With3D, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { CreatureLink, EntryLink, Gold, ItemLink, Qty, joined } from '../links'
 
@@ -25,7 +25,11 @@ export function ItemPage({ w, id }: { w: W; id: string }) {
     <Infobox
       title={item.name}
       titleClass={`r-${rarity}`}
-      image={<InfoboxImage w={w} shot={shots[0]} icon={w.icon(id)} alt={item.name} />}
+      image={
+        <With3D w={w} section="items" id={id}>
+          <InfoboxImage w={w} shot={shots[0]} icon={w.icon(id)} alt={item.name} />
+        </With3D>
+      }
       groups={[
         {
           rows: [

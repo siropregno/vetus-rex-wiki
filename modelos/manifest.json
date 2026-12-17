@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "items": {
+  "broken_paddle": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/b6250dbb28c6d908.glb"
+  },
+  "redemption_sword": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/bec6f71d1d127ec8.glb",
+   "glow": "#2eff38"
+  },
+  "redemption_staff": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "staff",
+   "two_handed": true,
+   "model": "m/3216adbfd946fe1d.glb",
+   "glow": "#2eff38"
+  },
+  "redemption_spear": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "two_handed",
+   "two_handed": true,
+   "model": "m/7abeda509b3cc88e.glb",
+   "glow": "#2eff38"
+  },
+  "redemption_bow": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "bow",
+   "two_handed": true,
+   "model": "m/9a9ea2fe8f2e3636.glb",
+   "glow": "#2eff38"
+  },
+  "scythe": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "two_handed",
+   "two_handed": true,
+   "model": "m/610c5f365d419c01.glb"
+  },
+  "long_sword_bronze": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/41e8609224cd8ec3.glb"
+  },
+  "long_sword_iron": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/8585c591bd4a131f.glb"
+  },
+  "long_sword_steel": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/101408e8f6ae5634.glb"
+  },
+  "broad_sword_bronze": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/b57d9b439e6287b2.glb"
+  },
+  "broad_sword_iron": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/9e192363cb414226.glb"
+  },
+  "broad_sword_steel": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/ede73f8c2648e3ef.glb"
+  },
+  "bastard_sword_bronze": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/078138ca5572fa7e.glb"
+  },
+  "bastard_sword_iron": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/512d3b25289f63ad.glb"
+  },
+  "bastard_sword_steel": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/8381af5ee06e74e5.glb"
+  },
+  "light_axe_bronze": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/63a4a94f20b542f4.glb"
+  },
+  "light_axe_iron": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/153fcca388dd0db8.glb"
+  },
+  "light_axe_steel": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/a4f40fd5a707f75d.glb"
+  },
+  "war_hammer_bronze": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/56787ad38f6c0465.glb"
+  },
+  "war_hammer_iron": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/11485e6651979f7c.glb"
+  },
+  "war_hammer_steel": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/bf5dc17d63eba148.glb"
+  },
+  "thrusting_sword_bronze": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/db8d9fdbdaa5167b.glb"
+  },
+  "thrusting_sword_iron": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/9e421e45c2ffd65f.glb"
+  },
+  "thrusting_sword_steel": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/bc43d7dd41712f8a.glb"
+  },
+  "long_spear_bronze": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/1c500a713a35221c.glb"
+  },
+  "long_spear_iron": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/4846445ef93447a6.glb"
+  },
+  "long_spear_steel": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/7519c5756df8b3dd.glb"
+  },
+  "hunting_bow_walnut": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "bow",
+   "two_handed": true,
+   "model": "m/0e789f019fcdf134.glb"
+  },
+  "hunting_bow_oak": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "bow",
+   "two_handed": true,
+   "model": "m/59e27991701f5992.glb"
+  },
+  "hunting_bow_quebracho": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "bow",
+   "two_handed": true,
+   "model": "m/40dba3856825c000.glb"
+  },
+  "recurve_bow_walnut": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "bow",
+   "two_handed": true,
+   "model": "m/0290a52eb528efe1.glb"
+  },
+  "recurve_bow_oak": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "bow",
+   "two_handed": true,
+   "model": "m/1c6907a5425ab038.glb"
+  },
+  "recurve_bow_quebracho": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "bow",
+   "two_handed": true,
+   "model": "m/2fabc47674359dc2.glb"
+  },
+  "wooden_staff_walnut": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "staff",
+   "two_handed": true,
+   "model": "m/473a9e76ba2b7146.glb"
+  },
+  "wooden_staff_oak": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "staff",
+   "two_handed": true,
+   "model": "m/6becc16485a6df53.glb"
+  },
+  "wooden_staff_quebracho": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "staff",
+   "two_handed": true,
+   "model": "m/0b74ed65a8a3454a.glb"
+  },
+  "plate_helmet_bronze": {
+   "slot": "HEAD",
+   "weapon_type": "none",
+   "two_handed": false,
+   "model": "m/dfb98442ddad5c17.glb"
+  },
+  "plate_chestplate_bronze": {
+   "slot": "CHEST",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/24cc987b7a0ab39a.webp",
+   "surface": 0
+  },
+  "plate_gloves_bronze": {
+   "slot": "GLOVES",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/24cc987b7a0ab39a.webp",
+   "surface": 1
+  },
+  "plate_leggings_bronze": {
+   "slot": "LEGS",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/24cc987b7a0ab39a.webp",
+   "surface": 2
+  },
+  "plate_helmet_iron": {
+   "slot": "HEAD",
+   "weapon_type": "none",
+   "two_handed": false,
+   "model": "m/bf9c1c2d97af294a.glb"
+  },
+  "plate_chestplate_iron": {
+   "slot": "CHEST",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/a6ec3ed91d2cbcf6.webp",
+   "surface": 0
+  },
+  "plate_gloves_iron": {
+   "slot": "GLOVES",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/a6ec3ed91d2cbcf6.webp",
+   "surface": 1
+  },
+  "plate_leggings_iron": {
+   "slot": "LEGS",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/a6ec3ed91d2cbcf6.webp",
+   "surface": 2
+  },
+  "plate_helmet_steel": {
+   "slot": "HEAD",
+   "weapon_type": "none",
+   "two_handed": false,
+   "model": "m/1f858607ba25a544.glb"
+  },
+  "plate_chestplate_steel": {
+   "slot": "CHEST",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/9de6d6fbc3550edc.webp",
+   "surface": 0
+  },
+  "plate_gloves_steel": {
+   "slot": "GLOVES",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/9de6d6fbc3550edc.webp",
+   "surface": 1
+  },
+  "plate_leggings_steel": {
+   "slot": "LEGS",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/9de6d6fbc3550edc.webp",
+   "surface": 2
+  },
+  "tunic_linen": {
+   "slot": "CHEST",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/39a2b24212e261d7.webp",
+   "surface": 0
+  },
+  "tunic_wool": {
+   "slot": "CHEST",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/ae6f8f0a28fb31d4.webp",
+   "surface": 0
+  },
+  "tunic_silk": {
+   "slot": "CHEST",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/2c2864eab095dc5d.webp",
+   "surface": 0
+  }
+ },
+ "creatures": {
+  "tiny_forest_spider": {
+   "model": "m/c3e40b7fee2ab386.glb",
+   "scale": 0.55,
+   "animations": [
+    "attack",
+    "dies",
+    "get_hit",
+    "idle",
+    "walk"
+   ]
+  },
+  "medium_forest_spider": {
+   "model": "m/c3e40b7fee2ab386.glb",
+   "scale": 0.8,
+   "animations": [
+    "attack",
+    "dies",
+    "get_hit",
+    "idle",
+    "walk"
+   ]
+  },
+  "forest_spider": {
+   "model": "m/c3e40b7fee2ab386.glb",
+   "scale": 1,
+   "animations": [
+    "attack",
+    "dies",
+    "get_hit",
+    "idle",
+    "walk"
+   ]
+  },
+  "fire_spider": {
+   "model": "m/2af3ead247caeca8.glb",
+   "scale": 1.25,
+   "animations": [
+    "attack",
+    "dies",
+    "get_hit",
+    "idle",
+    "walk"
+   ]
+  },
+  "spider_matriarch": {
+   "model": "m/c3e40b7fee2ab386.glb",
+   "scale": 2,
+   "animations": [
+    "attack",
+    "dies",
+    "get_hit",
+    "idle",
+    "walk"
+   ]
+  }
+ },
+ "npcs": {
+  "andren": {
+   "skin": 4,
+   "face": 0,
+   "hair": 2,
+   "hair_color": 4,
+   "outfit": [
+    "m/a1c4350515d50511.webp",
+    "m/a1c4350515d50511.webp",
+    "m/a1c4350515d50511.webp"
+   ],
+   "props": []
+  },
+  "lobbe": {
+   "skin": 1,
+   "face": 1,
+   "hair": 3,
+   "hair_color": 2,
+   "outfit": [
+    "m/92402064f6e54c3b.webp",
+    "m/92402064f6e54c3b.webp",
+    "m/92402064f6e54c3b.webp"
+   ],
+   "props": []
+  },
+  "nivo": {
+   "skin": 1,
+   "face": 0,
+   "hair": 1,
+   "hair_color": 0,
+   "outfit": [
+    "m/24cc987b7a0ab39a.webp",
+    "m/24cc987b7a0ab39a.webp",
+    "m/24cc987b7a0ab39a.webp"
+   ],
+   "props": [
+    {
+     "container": "hand_r_container",
+     "model": "m/56787ad38f6c0465.glb",
+     "transform": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ "character": {
+  "model": "m/7acceab34a365d97.glb",
+  "animations": [
+   "attack",
+   "attack_bow",
+   "attack_stab",
+   "attack_twohands",
+   "cast",
+   "get_hit",
+   "idle",
+   "idle_combat",
+   "idle_combat_bow",
+   "idle_combat_twohands",
+   "jump",
+   "runfront"
+  ],
+  "skin_shade": "m/824a671c14761174.webp",
+  "outfit_base": "m/3bd90dbe8d03ef86.webp",
+  "skin_tones": [
+   "#f6d4b6",
+   "#ecba8e",
+   "#fab460",
+   "#c88e60",
+   "#94603e",
+   "#603c28",
+   "#3e281e",
+   "#7a9654"
+  ],
+  "hair_colors": [
+   "#343c3f",
+   "#483c31",
+   "#5f3e2f",
+   "#70604a",
+   "#c49a6c",
+   "#f0e6c8",
+   "#e6e6e6",
+   "#4f6aa8"
+  ],
+  "hair_styles": [
+   "",
+   "m/6391729cf7b8faf2.glb",
+   "m/7405d570f6120641.glb",
+   "m/8ddaf7e1ab780e26.glb"
+  ],
+  "faces": [
+   {
+    "model": "m/2b99af3aa6ffd486.glb",
+    "shade": "m/090da51e2f8a5bae.webp",
+    "drawing": "m/a6aca69ec76649ce.webp"
+   },
+   {
+    "model": "m/cbc6c89b3183bb63.glb",
+    "shade": "m/b1d69528ddbba631.webp",
+    "drawing": "m/aa37d141e2efd448.webp"
+   }
+  ],
+  "default_skin": 2,
+  "default_hair_color": 1
+ }
+}

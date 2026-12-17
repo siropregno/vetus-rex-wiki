@@ -4,6 +4,8 @@
 //   generado/datos/*.json  -> public/datos/       los datos del juego, para quien los quiera usar
 //   imagenes/**            -> public/img/**.webp  capturas, achicadas a WebP (grande y mediana)
 //                             public/img/indice.json  qué imagen va en qué página
+//   modelos/m/*            -> public/modelos/m/*  los modelos 3D, si están (scripts/modelos.mjs);
+//                             el manifiesto no se publica (ver copyModels)
 //
 // Falla (sale con 1) si una captura no sigue la regla de imagenes/LEEME.md: así un nombre mal
 // escrito no se pierde en silencio. Las capturas ya convertidas y sin cambios no se rehacen.
@@ -50,6 +52,22 @@ function copyGenerated() {
     }
     cpSync(src, dst, { recursive: true, force: true })
   }
+}
+
+// Los modelos 3D son opcionales: sin modelos/ la wiki no muestra "Ver en 3D" (lib/modelos.ts).
+// Con MODELOS_URL se bajan de otro lado y no se copian (ver LEEME.md, "Modelos 3D").
+// Solo los archivos (m/*), nunca modelos/manifest.json: dice qué archivo es qué objeto y el
+// navegador no lo necesita (cada página trae sus direcciones). Publicarlo deshace la ventaja de
+// los nombres por hash.
+function copyModels() {
+  const src = path.join(ROOT, 'modelos', 'm')
+  const dst = path.join(PUB, 'modelos')
+  const wanted = new Set(existsSync(src) && !process.env.MODELOS_URL ? listFiles(src).map((f) => `m/${f}`) : [])
+  for (const file of listFiles(dst)) {
+    if (!wanted.has(file)) rmSync(path.join(dst, file), { force: true, maxRetries: 5, retryDelay: 100 })
+  }
+  if (wanted.size) cpSync(src, path.join(dst, 'm'), { recursive: true, force: true })
+  return wanted.size
 }
 
 function modelIds() {
@@ -117,9 +135,13 @@ async function images() {
 }
 
 copyGenerated()
+const models = copyModels()
 const r = await images()
 if (r.errors.length) {
   console.error(`assets: ${r.errors.length} problema(s) en imagenes/:\n` + r.errors.map((e) => `  - ${e}`).join('\n'))
   process.exit(1)
 }
-console.log(`assets: íconos y datos copiados; ${r.count} captura(s) (${r.converted} convertida(s) ahora)`)
+console.log(
+  `assets: íconos y datos copiados; ${r.count} captura(s) (${r.converted} convertida(s) ahora); ` +
+    (models ? `${models} archivo(s) de modelos 3D` : 'sin modelos 3D'),
+)
