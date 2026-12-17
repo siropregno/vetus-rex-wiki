@@ -16,6 +16,7 @@ const fixture: ModelManifest = {
     helmet: { slot: 'HEAD', weapon_type: 'none', two_handed: false, model: 'm/h.glb' },
     gloves: { slot: 'GLOVES', weapon_type: 'none', two_handed: false, texture: 'm/g.webp', surface: 1 },
     broken: { slot: 'CHEST', weapon_type: 'none', two_handed: false, texture: 'm/b.webp', surface: 7 },
+    craft_flower: { slot: '', two_handed: false, model: 'm/f.glb' },
   },
   creatures: { spider: { model: 'm/a.glb', scale: 0.55, animations: ['idle', 'walk', 'dies'] } },
   npcs: {
@@ -59,6 +60,10 @@ describe('visor 3D: qué arma cada página', () => {
     const h = v.item('helmet')
     expect(h?.kind === 'object' && h.look.head).toBe('https://cdn.test/m/h.glb')
     expect(h?.kind === 'object' && h.look.weapon).toBeUndefined()
+  })
+
+  it('lo que se recolecta (no se equipa) se ve solo, sin personaje', () => {
+    expect(v.item('craft_flower')).toEqual({ kind: 'prop', model: 'https://cdn.test/m/f.glb' })
   })
 
   it('una pieza pintada sobre el cuerpo: solo puesta, en su capa, con el aspecto de base', () => {

@@ -13,7 +13,8 @@ import path from 'node:path'
 /** Lo que escribe scripts/modelos.mjs en modelos/manifest.json. Direcciones relativas (m/<hash>). */
 export type ModelManifest = {
   version: number
-  items: Record<string, { slot: string; weapon_type: string; two_handed: boolean; model?: string; texture?: string; surface?: number; glow?: string }>
+  /** slot vacío: no se equipa (lo que se recolecta, como se ve en el mundo). */
+  items: Record<string, { slot: string; weapon_type?: string; two_handed: boolean; model?: string; texture?: string; surface?: number; glow?: string }>
   creatures: Record<string, { model: string; scale: number; animations: string[] }>
   npcs: Record<string, { skin: number; face: number; hair: number; hair_color: number; outfit: string[]; props: { container: string; model: string; transform: number[] }[] }>
   character: {
@@ -61,6 +62,8 @@ export type Look = {
 export type View3D =
   /** Un arma o un casco: solo, o puesto en un personaje. */
   | { kind: 'object'; model: string; glow?: string; character: CharacterData; look: Look }
+  /** Algo que no se equipa (una flor, un tronco): solo, girando. */
+  | { kind: 'prop'; model: string }
   /** Una pieza de armadura que se pinta sobre el cuerpo: solo puesta. */
   | { kind: 'worn'; character: CharacterData; look: Look }
   | { kind: 'creature'; model: string; animations: string[] }
@@ -84,6 +87,9 @@ export function modelBase(url: string | undefined, localFiles: boolean): string 
 }
 
 /** Las piezas son de la wiki: los ids de los datos del juego. Se puede probar con un manifiesto a mano. */
+/** Lo que tiene un modelo que se lleva puesto (arma, escudo, casco); lo demás se ve solo. */
+const EQUIP_SLOTS = ['MAIN_HAND', 'OFF_HAND', 'HEAD']
+
 export function viewsFrom(mf: ModelManifest, url: (rel: string) => string) {
   const ch = mf.character
   const character: CharacterData = {
@@ -111,8 +117,9 @@ export function viewsFrom(mf: ModelManifest, url: (rel: string) => string) {
         return { kind: 'worn', character, look }
       }
       if (!it.model) return null
+      if (!EQUIP_SLOTS.includes(it.slot)) return { kind: 'prop', model: url(it.model) }
       if (it.slot === 'HEAD') look.head = url(it.model)
-      else look.weapon = { model: url(it.model), glow: it.glow, type: it.weapon_type, twoHanded: it.two_handed, spear: id.includes('spear'), offHand: it.slot === 'OFF_HAND' }
+      else look.weapon = { model: url(it.model), glow: it.glow, type: it.weapon_type ?? 'none', twoHanded: it.two_handed, spear: id.includes('spear'), offHand: it.slot === 'OFF_HAND' }
       return { kind: 'object', model: url(it.model), glow: it.glow, character, look }
     },
     creature(id: string): View3D | null {

@@ -16,7 +16,7 @@ export function NpcPage({ w, id }: { w: W; id: string }) {
     <Infobox
       title={n.name}
       image={
-        <With3D w={w} section="npcs" id={id}>
+        <With3D w={w} section="npcs" id={id} noImage={!shots[0]}>
           <InfoboxImage w={w} shot={shots[0]} alt={n.name} fallback={SECTION_ICON.npcs} />
         </With3D>
       }

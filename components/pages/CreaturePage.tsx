@@ -22,7 +22,7 @@ export function CreaturePage({ w, id }: { w: W; id: string }) {
     <Infobox
       title={c.name}
       image={
-        <With3D w={w} section="creatures" id={id}>
+        <With3D w={w} section="creatures" id={id} noImage={!shots[0]}>
           <InfoboxImage w={w} shot={shots[0]} alt={c.name} fallback={SECTION_ICON.creatures} />
         </With3D>
       }

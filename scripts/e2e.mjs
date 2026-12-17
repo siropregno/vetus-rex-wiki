@@ -17,10 +17,14 @@ if (!existsSync(path.join(ROOT, 'out', 'index.html'))) {
   process.exit(1)
 }
 
-const server = await start(0)
+// En 4173 si está libre: es el que el bucket de los modelos (R2) deja cargar desde localhost, y
+// en CI las fichas sin imagen piden su modelo allá. Si está ocupado (npm run preview), cualquiera:
+// en local los modelos se sirven del mismo sitio.
+const server = await start(4173).catch(() => start(0))
 const BASE = `http://localhost:${server.address().port}`
 const channel = process.env.E2E_CHANNEL ?? (process.platform === 'win32' ? 'msedge' : undefined)
-const browser = await chromium.launch(channel ? { channel } : {})
+// sin placa de video (CI), WebGL por software para el visor 3D
+const browser = await chromium.launch(channel ? { channel } : { args: ['--enable-unsafe-swiftshader'] })
 
 const consoleErrors = []
 const failures = []
@@ -204,7 +208,27 @@ if (existsSync(path.join(ROOT, 'out', 'modelos', 'm'))) {
     const mf = await page.request.get(BASE + '/modelos/manifest.json')
     assert(mf.status() === 404, `/modelos/manifest.json respondió ${mf.status()}`)
   })
+
+  await check('ver en 3D: lo que se recolecta, solo y sin "Equipado"', async (page) => {
+    await page.goto(BASE + '/objetos/craft_flower')
+    await page.getByRole('button', { name: 'Ver en 3D' }).click()
+    await page.locator('.visor3d-status').waitFor({ state: 'detached' })
+    assert((await page.getByRole('button', { name: 'Equipado' }).count()) === 0, 'una flor no se equipa')
+  })
 }
+
+// Una ficha sin imagen muestra el modelo de entrada (con modelos locales o de R2: en CI, de R2).
+await check('ver en 3D: sin imagen, el modelo es la imagen (sin clic)', async (page) => {
+  const glb = []
+  page.on('request', (r) => r.url().endsWith('.glb') && glb.push(r.url()))
+  await page.goto(BASE + '/criaturas/forest_spider')
+  if (!(await page.locator('.visor3d').count())) return // sin modelos en esta compilación
+  await page.locator('.visor3d-status').waitFor({ state: 'detached', timeout: 30_000 })
+  assert(glb.length === 1, `bajó ${glb.length} modelos para la araña`)
+  assert((await page.getByRole('button', { name: 'Ver en 3D' }).count()) === 0, 'no hace falta el botón')
+  assert((await page.getByRole('button', { name: 'Ver la imagen' }).count()) === 0, 'no hay imagen a la cual volver')
+  assert(await page.getByRole('button', { name: 'Muerte' }).isVisible(), 'con sus animaciones')
+})
 
 await browser.close()
 server.close()

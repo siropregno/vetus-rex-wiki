@@ -1,7 +1,8 @@
 'use client'
 // "Ver en 3D" en la ficha de un objeto, una criatura o un personaje (como el visor de Wowhead).
 // Hasta que alguien aprieta el botón, la ficha muestra su imagen de siempre y la página no baja
-// nada de 3D: three.js (lib/visor3d.ts) y el modelo se piden recién con el clic.
+// nada de 3D: three.js (lib/visor3d.ts) y el modelo se piden recién con el clic. Si la ficha no
+// tiene imagen (start), el modelo es la imagen: arranca abierto y no hay "Ver la imagen".
 import { faCube, faImage } from '@fortawesome/free-solid-svg-icons'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import type { View3D } from '@/lib/modelos'
@@ -19,8 +20,8 @@ export type Labels3D = {
   anims: Record<string, string>
 }
 
-export default function Visor3D({ view, labels, children }: { view: View3D; labels: Labels3D; children: ReactNode }) {
-  const [open, setOpen] = useState(false)
+export default function Visor3D({ view, labels, start = false, children }: { view: View3D; labels: Labels3D; start?: boolean; children: ReactNode }) {
+  const [open, setOpen] = useState(start)
   if (!open) {
     return (
       <>
@@ -31,14 +32,14 @@ export default function Visor3D({ view, labels, children }: { view: View3D; labe
       </>
     )
   }
-  return <Stage view={view} labels={labels} onClose={() => setOpen(false)} />
+  return <Stage view={view} labels={labels} onClose={start ? undefined : () => setOpen(false)} />
 }
 
-function Stage({ view, labels, onClose }: { view: View3D; labels: Labels3D; onClose: () => void }) {
+function Stage({ view, labels, onClose }: { view: View3D; labels: Labels3D; onClose?: () => void }) {
   const box = useRef<HTMLDivElement>(null)
   const viewer = useRef<Promise<Viewer> | null>(null)
   const [state, setState] = useState<'loading' | 'ready' | 'error'>('loading')
-  const [mode, setMode] = useState<Mode>(view.kind === 'object' ? 'alone' : 'worn')
+  const [mode, setMode] = useState<Mode>(view.kind === 'object' || view.kind === 'prop' ? 'alone' : 'worn')
   const [anims, setAnims] = useState<string[]>([])
   const [anim, setAnim] = useState<string | null>(null)
 
@@ -113,9 +114,11 @@ function Stage({ view, labels, onClose }: { view: View3D; labels: Labels3D; onCl
       )}
       <div className="visor3d-foot">
         <span className="visor3d-hint">{labels.hint}</span>
-        <button type="button" className="visor3d-back" onClick={onClose}>
-          <Fa icon={faImage} /> {labels.back}
-        </button>
+        {onClose && (
+          <button type="button" className="visor3d-back" onClick={onClose}>
+            <Fa icon={faImage} /> {labels.back}
+          </button>
+        )}
       </div>
     </div>
   )

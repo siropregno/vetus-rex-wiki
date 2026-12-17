@@ -42,7 +42,10 @@ export function start(port = PORT) {
     res.writeHead(status, { 'content-type': TYPES[path.extname(served)] ?? 'application/octet-stream' })
     res.end(readFileSync(path.join(OUT, served)))
   })
-  return new Promise((resolve) => server.listen(port, () => resolve(server)))
+  return new Promise((resolve, reject) => {
+    server.once('error', reject)
+    server.listen(port, () => resolve(server))
+  })
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

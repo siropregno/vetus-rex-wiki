@@ -322,6 +322,31 @@
    "two_handed": false,
    "texture": "m/2c2864eab095dc5d.webp",
    "surface": 0
+  },
+  "craft_flower": {
+   "slot": "",
+   "two_handed": false,
+   "model": "m/1c648b8cb2ce9ac8.glb"
+  },
+  "craft_pumpkin": {
+   "slot": "",
+   "two_handed": false,
+   "model": "m/f0f2f5d4ee89055f.glb"
+  },
+  "log_walnut": {
+   "slot": "",
+   "two_handed": false,
+   "model": "m/f2379586aad11b80.glb"
+  },
+  "log_oak": {
+   "slot": "",
+   "two_handed": false,
+   "model": "m/7cfbc7a1cbfd58c7.glb"
+  },
+  "log_quebracho": {
+   "slot": "",
+   "two_handed": false,
+   "model": "m/2171ce3ea4b57b7a.glb"
   }
  },
  "creatures": {

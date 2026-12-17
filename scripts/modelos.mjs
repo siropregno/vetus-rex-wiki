@@ -100,6 +100,7 @@ function tex(rel) {
 // El manifiesto de la wiki: por id, sin nombres (la wiki ya los tiene en los dos idiomas).
 const out = { version: raw.version ?? 1, items: {}, creatures: {}, npcs: {}, character: null }
 for (const it of raw.items) {
+  // slot vacío: no se equipa (lo que se recolecta, como se ve en el mundo); la wiki lo muestra solo
   const e = { slot: it.slot, weapon_type: it.weapon_type, two_handed: !!it.two_handed }
   if (it.model) e.model = await glb(it.model)
   if (it.texture) Object.assign(e, { texture: tex(it.texture), surface: it.surface })
