@@ -26,7 +26,7 @@ export function ItemPage({ w, id }: { w: W; id: string }) {
       title={item.name}
       titleClass={`r-${rarity}`}
       image={
-        <With3D w={w} section="items" id={id}>
+        <With3D w={w} section="items" id={id} noImage={!shots[0] && !w.icon(id)}>
           <InfoboxImage w={w} shot={shots[0]} icon={w.icon(id)} alt={item.name} />
         </With3D>
       }

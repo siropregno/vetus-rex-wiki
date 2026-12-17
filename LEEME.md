@@ -106,8 +106,12 @@ antes del commit: ver "Modelos 3D".
 El botón **Ver en 3D** de una ficha cambia la imagen por el modelo del juego, que se puede girar
 y acercar. Las armas y los cascos se ven solos o puestos en un personaje (con reposo, guardia y
 ataque según el arma). Las pecheras, guantes y perneras son ropa pintada sobre el cuerpo y se ven
-puestas. Las criaturas tienen sus animaciones y los personajes, su ropa del juego. Nada de 3D se
-baja hasta el clic: ni three.js (`lib/visor3d.ts`) ni el modelo.
+puestas. Lo que se recolecta (la margarita, la calabaza, los troncos) se ve solo, como en el
+mundo. Las criaturas tienen sus animaciones y los personajes, su ropa del juego. Nada de 3D se
+baja hasta el clic: ni three.js (`lib/visor3d.ts`) ni el modelo. Salvo en las fichas sin imagen
+(hoy, criaturas y personajes: todavía no hay capturas en `imagenes/`): ahí el modelo ocupa el
+lugar de la imagen desde que se abre la página. Cuando una ficha tenga captura, vuelve a la imagen
+con el botón.
 
 ### Cómo se actualizan
 

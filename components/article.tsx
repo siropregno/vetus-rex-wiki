@@ -148,12 +148,15 @@ export function InfoboxImage({ w, shot, icon, alt, fallback }: { w: W; shot?: Sh
   return <NoImage w={w} icon={fallback} />
 }
 
-/** La imagen de la ficha con "Ver en 3D" debajo, si la página tiene modelo (lib/modelos.ts). */
-export function With3D({ w, section, id, children }: { w: W; section: 'items' | 'creatures' | 'npcs'; id: string; children: ReactNode }) {
+/**
+ * La imagen de la ficha con "Ver en 3D" debajo, si la página tiene modelo (lib/modelos.ts). Sin
+ * imagen (noImage: ni captura ni ícono), el modelo ocupa su lugar desde el principio.
+ */
+export function With3D({ w, section, id, noImage = false, children }: { w: W; section: 'items' | 'creatures' | 'npcs'; id: string; noImage?: boolean; children: ReactNode }) {
   const view = view3d(section, id)
   if (!view) return <>{children}</>
   return (
-    <Visor3D view={view} labels={w.t.view3d}>
+    <Visor3D view={view} labels={w.t.view3d} start={noImage}>
       {children}
     </Visor3D>
   )

@@ -272,9 +272,8 @@ export async function createViewer(canvas: HTMLCanvasElement, view: View3D): Pro
 
   function play(anim: string) {
     if (!built) return
-    const isChar = view.kind !== 'creature'
-    const look = isChar ? view.look : undefined
-    const name = isChar ? clipFor(anim, look?.weapon) : anim
+    const look = 'look' in view ? view.look : undefined
+    const name = view.kind === 'creature' ? anim : clipFor(anim, look?.weapon)
     const clip = THREE.AnimationClip.findByName(built.clips, name) ?? THREE.AnimationClip.findByName(built.clips, 'idle')
     if (built.weapon && look?.weapon) {
       // envainada en reposo, en la mano para lo demás
@@ -297,9 +296,9 @@ export async function createViewer(canvas: HTMLCanvasElement, view: View3D): Pro
   async function show(mode: Mode): Promise<Shown> {
     let shown: Shown
     let side = false
-    if (view.kind === 'object' && mode === 'alone') {
+    if (view.kind === 'prop' || (view.kind === 'object' && mode === 'alone')) {
       const o = await model(view.model)
-      if (view.glow) {
+      if (view.kind === 'object' && view.glow) {
         const l = new THREE.PointLight(view.glow, 0.25, 0.7)
         l.position.y = 0.5
         o.add(l)

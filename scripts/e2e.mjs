@@ -8,6 +8,8 @@
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { Document, NodeIO } from '@gltf-transform/core'
+import sharp from 'sharp'
 import { chromium } from 'playwright-core'
 import { start } from './serve.mjs'
 
@@ -20,7 +22,26 @@ if (!existsSync(path.join(ROOT, 'out', 'index.html'))) {
 const server = await start(0)
 const BASE = `http://localhost:${server.address().port}`
 const channel = process.env.E2E_CHANNEL ?? (process.platform === 'win32' ? 'msedge' : undefined)
-const browser = await chromium.launch(channel ? { channel } : {})
+// sin placa de video (CI), WebGL por software para el visor 3D
+const browser = await chromium.launch(channel ? { channel } : { args: ['--enable-unsafe-swiftshader'] })
+
+// Compilada contra R2 (MODELOS_URL, como en CI): las páginas piden los modelos allá. Las pruebas
+// no dependen de la red ni del bucket: esos pedidos los contesta un modelo mínimo de acá, con CORS.
+// Que R2 ande de verdad se ve en el sitio publicado.
+const remoteModels = !existsSync(path.join(ROOT, 'out', 'modelos', 'm'))
+const fake = remoteModels ? await fakeModels() : null
+
+async function fakeModels() {
+  const doc = new Document()
+  const buffer = doc.createBuffer()
+  const pos = doc.createAccessor().setType('VEC3').setBuffer(buffer).setArray(new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]))
+  const mesh = doc.createMesh().addPrimitive(doc.createPrimitive().setAttribute('POSITION', pos))
+  doc.createScene().addChild(doc.createNode('modelo').setMesh(mesh))
+  return {
+    glb: Buffer.from(await new NodeIO().writeBinary(doc)),
+    webp: await sharp({ create: { width: 2, height: 2, channels: 4, background: '#808080' } }).webp().toBuffer(),
+  }
+}
 
 const consoleErrors = []
 const failures = []
@@ -31,6 +52,15 @@ async function open(viewport = { width: 1440, height: 900 }) {
   const page = await browser.newPage({ viewport })
   page.setDefaultTimeout(10_000)
   page.on('pageerror', (e) => consoleErrors.push(`${page.url()}: ${e.message}`))
+  if (fake) {
+    await page.route(/\/m\/[0-9a-f]{16}\.(glb|webp)$/, (route) => {
+      const glb = route.request().url().endsWith('.glb')
+      return route.fulfill({
+        body: glb ? fake.glb : fake.webp,
+        headers: { 'content-type': glb ? 'model/gltf-binary' : 'image/webp', 'access-control-allow-origin': '*' },
+      })
+    })
+  }
   page.on('console', (m) => {
     if (m.type() !== 'error') return
     // el 404 de /no-existe es a propósito (lo prueba la última revisión)
@@ -204,7 +234,38 @@ if (existsSync(path.join(ROOT, 'out', 'modelos', 'm'))) {
     const mf = await page.request.get(BASE + '/modelos/manifest.json')
     assert(mf.status() === 404, `/modelos/manifest.json respondió ${mf.status()}`)
   })
+
+  await check('ver en 3D: lo que se recolecta, solo y sin "Equipado"', async (page) => {
+    await page.goto(BASE + '/objetos/craft_flower')
+    await page.getByRole('button', { name: 'Ver en 3D' }).click()
+    await page.locator('.visor3d-status').waitFor({ state: 'detached' })
+    assert((await page.getByRole('button', { name: 'Equipado' }).count()) === 0, 'una flor no se equipa')
+  })
 }
+
+// Una ficha sin imagen muestra el modelo de entrada (con modelos locales o de R2: en CI, de R2).
+await check('ver en 3D: sin imagen, el modelo es la imagen (sin clic)', async (page) => {
+  const glb = []
+  page.on('request', (r) => r.url().endsWith('.glb') && glb.push(r.url()))
+  await page.goto(BASE + '/criaturas/forest_spider')
+  if (!(await page.locator('.visor3d').count())) return // sin modelos en esta compilación
+  await page.locator('.visor3d-status').waitFor({ state: 'detached', timeout: 30_000 })
+  assert(glb.length === 1, `bajó ${glb.length} modelos para la araña`)
+  assert(remoteModels !== glb[0].startsWith(BASE), `lo pidió de ${glb[0]}`)
+  if (remoteModels) {
+    // Solo informa (no falla): qué le contesta el bucket de verdad a la wiki publicada, pedido con
+    // este navegador desde esta red.
+    const ua = await page.evaluate(() => navigator.userAgent)
+    const r = await page.request
+      .get(glb[0], { headers: { origin: 'https://wiki.vetusrex.online', 'user-agent': ua }, failOnStatusCode: false })
+      .catch((e) => e)
+    const h = r.headers?.() ?? {}
+    console.log(`  info R2 desde acá: ${r.status?.() ?? r.message}, CORS ${h['access-control-allow-origin'] ?? 'no'}${h['cf-mitigated'] ? `, cf-mitigated ${h['cf-mitigated']}` : ''}`)
+  }
+  assert((await page.getByRole('button', { name: 'Ver en 3D' }).count()) === 0, 'no hace falta el botón')
+  assert((await page.getByRole('button', { name: 'Ver la imagen' }).count()) === 0, 'no hay imagen a la cual volver')
+  assert(await page.getByRole('button', { name: 'Muerte' }).isVisible(), 'con sus animaciones')
+})
 
 await browser.close()
 server.close()
