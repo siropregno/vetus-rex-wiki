@@ -4,9 +4,11 @@ import type { ReactNode } from 'react'
 import type { IconDefinition } from '@fortawesome/free-solid-svg-icons'
 import { fold } from '@/lib/format'
 import { captionOf, type Shot } from '@/lib/images'
+import { view3d } from '@/lib/modelos'
 import type { W } from '@/lib/wiki'
 import { Fa } from './Fa'
 import { Icon } from './links'
+import Visor3D from './Visor3D'
 
 export type Crumb = { label: string; href?: string }
 export type ArticleSection = { title: string; body: ReactNode; id?: string }
@@ -144,6 +146,17 @@ export function InfoboxImage({ w, shot, icon, alt, fallback }: { w: W; shot?: Sh
     )
   }
   return <NoImage w={w} icon={fallback} />
+}
+
+/** La imagen de la ficha con "Ver en 3D" debajo, si la página tiene modelo (lib/modelos.ts). */
+export function With3D({ w, section, id, children }: { w: W; section: 'items' | 'creatures' | 'npcs'; id: string; children: ReactNode }) {
+  const view = view3d(section, id)
+  if (!view) return <>{children}</>
+  return (
+    <Visor3D view={view} labels={w.t.view3d}>
+      {children}
+    </Visor3D>
+  )
 }
 
 /** Sin captura: un medallón con el ícono de la sección, como los de la web. */

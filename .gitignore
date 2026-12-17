@@ -9,3 +9,11 @@ test-results/
 public/iconos/
 public/datos/
 public/img/
+public/modelos/
+
+# Los archivos de los modelos 3D van al bucket de R2 (scripts/r2.mjs), no a este repo público:
+# con un git clone se bajarían todos, y en el historial quedarían para siempre. El manifiesto
+# (modelos/manifest.json) sí va: el deploy lo usa para saber qué páginas tienen "Ver en 3D".
+modelos/m/
+# las claves de R2 de quien sube los modelos
+.env.r2

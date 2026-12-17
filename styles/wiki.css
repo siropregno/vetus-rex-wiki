@@ -910,6 +910,94 @@ hr {
   height: 26px;
 }
 
+/* "Ver en 3D" (components/Visor3D.tsx): el botón debajo de la imagen de la ficha y, al
+   apretarlo, el visor en su lugar, con el fondo de la casilla y luz cálida al centro */
+.visor3d-open {
+  width: 100%;
+  margin-top: 0.65rem;
+}
+.visor3d-stage {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: radial-gradient(ellipse at 50% 38%, #2a2118 0%, #120f0b 62%, #070605 100%);
+  box-shadow: inset 0 2px 6px #000;
+  cursor: grab;
+  touch-action: none;
+}
+.visor3d-stage:active {
+  cursor: grabbing;
+}
+.visor3d-wide .visor3d-stage {
+  aspect-ratio: 4 / 3;
+}
+.visor3d-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.visor3d-status {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  color: var(--light-grey);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  text-align: center;
+  pointer-events: none;
+}
+.visor3d-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.55rem;
+}
+.visor3d-chip {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.visor3d-chip:hover {
+  border-color: var(--bronze-dk);
+}
+.visor3d-chip[aria-pressed='true'] {
+  border-color: var(--bronze);
+  color: var(--bone);
+  box-shadow: inset 0 0 0 1px var(--bronze-dk);
+}
+.visor3d-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  color: var(--light-grey);
+  font-size: 0.78rem;
+  text-align: left;
+}
+.visor3d-back {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--bronze);
+  font: inherit;
+  cursor: pointer;
+}
+.visor3d-back:hover {
+  color: var(--bone);
+}
+
 /* "sin imagen todavía" */
 .noimg {
   display: flex;

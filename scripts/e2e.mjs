@@ -184,6 +184,28 @@ await check('direcciones: las de la wiki vieja andan y lo que no existe da 404',
   assert(await page.locator('.notfound').isVisible(), 'no es la página 404')
 })
 
+// Solo si la compilación tiene modelos (modelos/, ver LEEME.md): si no, la página no muestra el botón.
+if (existsSync(path.join(ROOT, 'out', 'modelos', 'm'))) {
+  await check('ver en 3D: el modelo recién con el clic, solo y equipado, sin publicar el manifiesto', async (page) => {
+    const glb = []
+    page.on('request', (r) => r.url().endsWith('.glb') && glb.push(r.url()))
+    await page.goto(BASE + '/objetos/redemption_sword')
+    await page.waitForLoadState('networkidle')
+    assert(glb.length === 0, 'bajó un modelo antes del clic')
+    await page.getByRole('button', { name: 'Ver en 3D' }).click()
+    await page.locator('.visor3d-canvas').waitFor()
+    await page.locator('.visor3d-status').waitFor({ state: 'detached' })
+    assert(glb.length === 1, `bajó ${glb.length} modelos para el arma sola`)
+    await page.getByRole('button', { name: 'Equipado' }).click()
+    await page.getByRole('button', { name: 'Ataque' }).waitFor()
+    await page.getByRole('button', { name: 'Ver la imagen' }).click()
+    assert(await page.getByRole('button', { name: 'Ver en 3D' }).isVisible(), 'no volvió a la imagen')
+    // el manifiesto (qué archivo es qué objeto) no se publica
+    const mf = await page.request.get(BASE + '/modelos/manifest.json')
+    assert(mf.status() === 404, `/modelos/manifest.json respondió ${mf.status()}`)
+  })
+}
+
 await browser.close()
 server.close()
 

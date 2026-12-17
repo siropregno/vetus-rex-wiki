@@ -3,7 +3,7 @@ import { int } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import type { W } from '@/lib/wiki'
 import { SECTION_ICON } from '../icons'
-import { Article, Infobox, InfoboxImage, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, InfoboxImage, With3D, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { EntryLink, Gold, ItemLink } from '../links'
 
@@ -15,7 +15,11 @@ export function NpcPage({ w, id }: { w: W; id: string }) {
   const infobox = (
     <Infobox
       title={n.name}
-      image={<InfoboxImage w={w} shot={shots[0]} alt={n.name} fallback={SECTION_ICON.npcs} />}
+      image={
+        <With3D w={w} section="npcs" id={id}>
+          <InfoboxImage w={w} shot={shots[0]} alt={n.name} fallback={SECTION_ICON.npcs} />
+        </With3D>
+      }
       groups={[
         {
           rows: [

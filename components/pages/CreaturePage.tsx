@@ -5,7 +5,7 @@ import { shotsOf } from '@/lib/images'
 import { hasElite, type Creature, type CreatureStats } from '@/lib/model'
 import { creatureSubtitle, hasChances, type W } from '@/lib/wiki'
 import { SECTION_ICON } from '../icons'
-import { Article, Infobox, InfoboxImage, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, InfoboxImage, With3D, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { EntryLink, Gold, ItemLink, Qty, joined } from '../links'
 
@@ -21,7 +21,11 @@ export function CreaturePage({ w, id }: { w: W; id: string }) {
   const infobox = (
     <Infobox
       title={c.name}
-      image={<InfoboxImage w={w} shot={shots[0]} alt={c.name} fallback={SECTION_ICON.creatures} />}
+      image={
+        <With3D w={w} section="creatures" id={id}>
+          <InfoboxImage w={w} shot={shots[0]} alt={c.name} fallback={SECTION_ICON.creatures} />
+        </With3D>
+      }
       groups={[
         {
           rows: [
