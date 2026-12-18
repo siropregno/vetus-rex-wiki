@@ -8,7 +8,7 @@ import { shotsOf } from './images'
 import { SECTIONS, type Lang } from './model'
 import type { Rarity } from './rarity'
 import type { SearchEntry } from './search'
-import { creatureOrder, creatureSubtitle, itemOrder, wiki } from './wiki'
+import { creatureOrder, creatureSubtitle, wiki } from './wiki'
 
 /** Un objeto: se dibuja como el tooltip del juego (lib/game-tooltip.ts). */
 export type ItemTip = {
@@ -35,7 +35,7 @@ export type ClientData = {
   search: SearchEntry[]
   /** "items/<id>" o "creatures/<id>" -> tooltip. */
   tips: Record<string, Tip>
-  /** Todas las páginas, para "Página al azar". */
+  /** Una página por artículo (de las variantes, la primera), para "Página al azar". */
   pages: string[]
 }
 
@@ -46,16 +46,26 @@ export function clientData(lang: Lang): ClientData {
   const tips: Record<string, Tip> = {}
   const group = (s: (typeof SECTIONS)[number]) => SECTIONS.indexOf(s)
 
-  for (const item of Object.values(m.items).sort(itemOrder)) {
-    const href = w.entry('items', item.id)
-    search.push({
-      name: item.name,
-      sub: item.level > 1 ? `${item.type} · ${t.level} ${item.level}` : item.type,
-      href,
-      icon: w.icon(item.id),
-      rarity: w.rarity(item.id),
-      group: group('items'),
-    })
+  const itemSub = (type: string, min: number, max: number) => (max > 1 ? `${type} · ${t.level} ${range(lang, min, max)}` : type)
+  for (const { name, variants } of w.items) {
+    const { item } = variants[0]
+    const top = variants[variants.length - 1].item.level
+    search.push({ name, sub: itemSub(item.type, item.level, top), href: w.entry('items', item.id), icon: w.icon(item.id), rarity: w.rarity(item.id), group: group('items') })
+    // cada variante, para cuando se la busca por su material ("arco nogal")
+    if (variants.length === 1) continue
+    for (const v of variants) {
+      search.push({
+        name: v.item.name,
+        sub: itemSub(v.item.type, v.item.level, v.item.level),
+        href: w.entry('items', v.item.id),
+        icon: w.icon(v.item.id),
+        rarity: w.rarity(v.item.id),
+        group: group('items'),
+        variantOf: name,
+      })
+    }
+  }
+  for (const item of Object.values(m.items)) {
     tips[`items/${item.id}`] = {
       kind: 'item',
       name: item.name,
@@ -89,6 +99,6 @@ export function clientData(lang: Lang): ClientData {
   for (const section of SECTIONS) search.push({ name: t.sections[section], sub: t.wiki, href: w.to({ kind: 'index', section }), group: SECTIONS.length })
   search.push({ name: t.controls, sub: t.wiki, href: w.to({ kind: 'controls' }), group: SECTIONS.length })
 
-  const pages = search.filter((e) => e.group < SECTIONS.length).map((e) => e.href)
+  const pages = search.filter((e) => e.group < SECTIONS.length && !e.variantOf).map((e) => e.href)
   return { lang, search, tips, pages }
 }

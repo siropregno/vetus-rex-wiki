@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { load } from '@/lib/data'
-import { modelBase, viewsFrom, type ModelManifest } from '@/lib/modelos'
+import { PUBLIC_MODELS, modelBase, viewsFrom, type ModelManifest } from '@/lib/modelos'
 
 const fixture: ModelManifest = {
   version: 1,
@@ -106,9 +106,9 @@ describe('visor 3D: de dónde se bajan', () => {
     expect(modelBase('', true)).toBe('/modelos/')
   })
 
-  it('sin MODELOS_URL ni archivos (el deploy antes de configurar R2), no hay botones', () => {
-    expect(modelBase(undefined, false)).toBeNull()
-    expect(modelBase('  ', false)).toBeNull()
+  it('sin MODELOS_URL ni archivos (un clon con npm run dev), del bucket público: el visor no se pierde', () => {
+    expect(modelBase(undefined, false)).toBe(PUBLIC_MODELS)
+    expect(modelBase('  ', false)).toBe(PUBLIC_MODELS)
   })
 })
 

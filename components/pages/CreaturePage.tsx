@@ -4,8 +4,7 @@ import { decimal, int, range } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import { hasElite, type Creature, type CreatureStats } from '@/lib/model'
 import { creatureSubtitle, hasChances, type W } from '@/lib/wiki'
-import { SECTION_ICON } from '../icons'
-import { Article, Infobox, InfoboxImage, With3D, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, infoboxImage, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { EntryLink, Gold, ItemLink, Qty, joined } from '../links'
 
@@ -21,11 +20,7 @@ export function CreaturePage({ w, id }: { w: W; id: string }) {
   const infobox = (
     <Infobox
       title={c.name}
-      image={
-        <With3D w={w} section="creatures" id={id} noImage={!shots[0]}>
-          <InfoboxImage w={w} shot={shots[0]} alt={c.name} fallback={SECTION_ICON.creatures} />
-        </With3D>
-      }
+      image={infoboxImage(w, { section: 'creatures', id, shot: shots[0], alt: c.name })}
       groups={[
         {
           rows: [
@@ -93,14 +88,6 @@ export function CreaturePage({ w, id }: { w: W; id: string }) {
       w={w}
       crumbs={[{ label: t.sections.creatures, href: w.to({ kind: 'index', section: 'creatures' }) }]}
       title={c.name}
-      tagline={
-        <>
-          <span className="chip">{creatureSubtitle(c)}</span>
-          <span className="chip">
-            {t.level} {range(lang, s.level, s.level_max)}
-          </span>
-        </>
-      }
       infobox={infobox}
       lead={
         <p>

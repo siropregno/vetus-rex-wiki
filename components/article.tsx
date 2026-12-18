@@ -1,12 +1,11 @@
 // El molde de un artículo, al estilo de Wikipedia y Fandom: migas, título, la ficha (infobox) a la
 // derecha, una entrada, el índice de contenidos y las secciones.
 import type { ReactNode } from 'react'
-import type { IconDefinition } from '@fortawesome/free-solid-svg-icons'
 import { fold } from '@/lib/format'
 import { captionOf, type Shot } from '@/lib/images'
+import type { Section } from '@/lib/model'
 import { view3d } from '@/lib/modelos'
 import type { W } from '@/lib/wiki'
-import { Fa } from './Fa'
 import { Icon } from './links'
 import Visor3D from './Visor3D'
 
@@ -23,7 +22,7 @@ export function Article({
   crumbs,
   title,
   titleClass,
-  tagline,
+  variants,
   infobox,
   lead,
   sections,
@@ -33,7 +32,8 @@ export function Article({
   crumbs: Crumb[]
   title: string
   titleClass?: string
-  tagline?: ReactNode
+  /** El desplegable de variantes, debajo del título. */
+  variants?: ReactNode
   infobox?: ReactNode
   lead?: ReactNode
   sections: ArticleSection[]
@@ -42,7 +42,8 @@ export function Article({
 }) {
   const shown = sections.filter((s) => s.body !== null && s.body !== undefined && s.body !== false)
   const ids = shown.map((s) => s.id ?? anchor(s.title))
-  const crumbsNav = (
+  // en las portadas de sección no hay camino que mostrar: solo quedaría "Wiki"
+  const crumbsNav = crumbs.length > 0 && (
     <nav className="crumbs" aria-label="breadcrumbs">
       <a href={w.to({ kind: 'home' })}>{w.t.wiki}</a>
       {crumbs.map((c, i) => (
@@ -66,8 +67,7 @@ export function Article({
       ) : (
         <>
           <h1 className={`title ${titleClass ?? ''}`}>{title}</h1>
-          <div className="title-ornament" aria-hidden />
-          {tagline && <div className="site-sub">{tagline}</div>}
+          {variants}
         </>
       )}
       <div className="article-body">
@@ -129,46 +129,27 @@ export function Infobox({ title, titleClass, image, caption, groups, children }:
   )
 }
 
-/** La imagen de la ficha: la captura principal; si no hay, el ícono grande o un "sin imagen todavía". */
-export function InfoboxImage({ w, shot, icon, alt, fallback }: { w: W; shot?: Shot; icon?: string; alt: string; fallback?: IconDefinition }) {
-  if (shot) {
-    return (
-      <a href={shot.src} data-lightbox className="shot">
-        <img src={shot.medium} alt={captionOf(shot, w.lang) ?? alt} width={shot.width} height={shot.height} decoding="async" />
-      </a>
-    )
-  }
-  if (icon) {
-    return (
-      <div className="infobox-icon">
-        <Icon src={icon} size="lg" alt={alt} />
-      </div>
-    )
-  }
-  return <NoImage w={w} icon={fallback} />
-}
-
 /**
- * La imagen de la ficha con "Ver en 3D" debajo, si la página tiene modelo (lib/modelos.ts). Sin
- * imagen (noImage: ni captura ni ícono), el modelo ocupa su lugar desde el principio.
+ * La imagen de la ficha: la captura principal o, si no hay, el ícono grande, con "Ver en 3D" debajo
+ * si la página tiene modelo (lib/modelos.ts). Sin captura ni ícono, el modelo ocupa su lugar desde
+ * el principio; y si tampoco hay modelo, null: la ficha va sin imagen, sin un cuadro vacío.
  */
-export function With3D({ w, section, id, noImage = false, children }: { w: W; section: 'items' | 'creatures' | 'npcs'; id: string; noImage?: boolean; children: ReactNode }) {
-  const view = view3d(section, id)
-  if (!view) return <>{children}</>
-  return (
-    <Visor3D view={view} labels={w.t.view3d} start={noImage}>
-      {children}
-    </Visor3D>
-  )
-}
-
-/** Sin captura: un medallón con el ícono de la sección, como los de la web. */
-export function NoImage({ w, icon }: { w: W; icon?: IconDefinition }) {
-  return (
-    <div className="noimg">
-      <span className="medal">{icon ? <Fa icon={icon} /> : <img src="/favicon.png" alt="" width={28} height={28} />}</span>
-      <span>{w.t.noImage}</span>
+export function infoboxImage(w: W, { section, id, shot, icon, alt }: { section: Section; id: string; shot?: Shot; icon?: string; alt: string }): ReactNode {
+  const image = shot ? (
+    <a href={shot.src} data-lightbox className="shot">
+      <img src={shot.medium} alt={captionOf(shot, w.lang) ?? alt} width={shot.width} height={shot.height} decoding="async" />
+    </a>
+  ) : icon ? (
+    <div className="infobox-icon">
+      <Icon src={icon} size="lg" alt={alt} />
     </div>
+  ) : null
+  const view = section === 'items' || section === 'creatures' || section === 'npcs' ? view3d(section, id) : null
+  if (!view) return image
+  return (
+    <Visor3D view={view} labels={w.t.view3d} start={!image}>
+      {image}
+    </Visor3D>
   )
 }
 

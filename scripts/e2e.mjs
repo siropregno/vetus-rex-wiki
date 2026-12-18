@@ -99,6 +99,31 @@ await check('portada: la barra propia de la wiki, sin la de la web', async (page
   assert((await page.locator('.wiki-header a[href="https://vetusrex.online/es"]').count()) === 1, 'falta el enlace al sitio oficial')
 })
 
+// Lo que el navegador termina dibujando (tests/estilo.test.tsx mira el HTML y el CSS por separado).
+await check('estilo: títulos de un color, piedra astillada, botones con aro e íconos nítidos', async (page) => {
+  const style = (sel, prop) => page.locator(sel).first().evaluate((el, p) => getComputedStyle(el).getPropertyValue(p), prop)
+  for (const [url, title, panel] of [
+    ['/', '.home-banner-title', '.home-box'],
+    ['/objetos/', '.content-header-title', '.article'],
+    ['/zonas/', '.content-header-title', '.card-link'],
+    ['/objetos/redemption_sword', '.title', '.infobox'],
+    ['/criaturas/spider_matriarch', '.title', '.infobox'],
+  ]) {
+    await page.goto(BASE + url)
+    assert((await style(title, 'background-image')) === 'none', `${url}: el título tiene degradado`)
+    assert((await style(title, '-webkit-text-fill-color')) === (await style(title, 'color')), `${url}: el título no va en su color`)
+    assert((await style(panel, 'clip-path')).startsWith('polygon('), `${url}: ${panel} perdió los bordes de piedra`)
+    assert((await page.locator('.sidebar svg').count()) === 0, `${url}: volvieron los íconos del menú`)
+    assert((await style('.header-official', 'border-radius')) === '999px', `${url}: el botón perdió la cápsula`)
+  }
+  // épico: el título va en el color de la rareza
+  await page.goto(BASE + '/objetos/redemption_sword')
+  assert((await style('.title', 'color')) === 'rgb(166, 107, 224)', 'el título de un épico no es violeta')
+  // el ícono de 56 px, al doble: estirado a todo el ancho se ve borroso
+  const box = await page.locator('.infobox-icon img').boundingBox()
+  assert(Math.round(box.width) === 112, `el ícono de la ficha mide ${box.width}`)
+})
+
 await check('búsqueda: "/" para escribir, flechas y Enter', async (page) => {
   await page.goto(BASE + '/', { waitUntil: 'networkidle' })
   await page.keyboard.press('/')
@@ -175,11 +200,50 @@ await check('tabla: pestañas, filtro y orden', async (page) => {
   assert(names.length > 0 && names.every((n) => fold(n).includes('hierro')), `el filtro deja: ${names.join(', ')}`)
   await page.locator('.table-filter').fill('')
   await page.locator('th button.th-sort').filter({ hasText: 'Nivel' }).click()
-  const levels = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map((l) => (l === '—' ? 1 : Number(l)))
+  // un objeto con variantes dice "1–4": se ordena por el menor
+  const level = (l) => (l === '—' ? 1 : Number(l.split('–')[0]))
+  const levels = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map(level)
   assert(levels.every((l, i) => i === 0 || l >= levels[i - 1]), 'no quedó ordenado por nivel')
   await page.locator('th button.th-sort').filter({ hasText: 'Nivel' }).click()
-  const desc = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map((l) => (l === '—' ? 1 : Number(l)))
+  const desc = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map(level)
   assert(desc.every((l, i) => i === 0 || l <= desc[i - 1]), 'el segundo clic no invierte el orden')
+})
+
+for (const at of ['', 'celular: ']) {
+  await check(`${at}variantes: un solo "Arco de caza", con un desplegable para elegir la madera`, async (page) => {
+    await page.goto(BASE + '/objetos/')
+    assert((await page.locator('.item-cell > a').filter({ hasText: /^Arco de caza/ }).count()) === 1, 'sigue repetido en la lista')
+    await page.locator('.item-cell > a').filter({ hasText: /^Arco de caza/ }).click()
+    await page.waitForURL('**/objetos/hunting_bow_walnut')
+    assert((await page.locator('h1').innerText()).toLowerCase() === 'arco de caza', 'el título no es el del artículo')
+    const menu = page.locator('.variants-menu')
+    assert(!(await menu.isVisible()), 'el desplegable arranca abierto')
+    await page.locator('.variants-toggle').click()
+    assert((await menu.innerText()).split(/\s+/).filter(Boolean).join() === 'Nogal,Roble,Quebracho', 'el desplegable dice más que el material')
+    const box = await menu.boundingBox()
+    assert(box.x >= 0 && box.x + box.width <= page.viewportSize().width, 'el desplegable se sale de la pantalla')
+    await page.keyboard.press('Escape')
+    assert(!(await menu.isVisible()), 'Escape no lo cierra')
+    await page.locator('.variants-toggle').click()
+    await page.locator('h1').click()
+    assert(!(await menu.isVisible()), 'un clic afuera no lo cierra')
+    await page.locator('.variants-toggle').click()
+    await menu.getByRole('link', { name: 'Roble' }).click()
+    await page.waitForURL('**/objetos/hunting_bow_oak')
+    assert((await page.locator('.variants-toggle').innerText()).includes('Roble'), 'no quedó elegido Roble')
+    assert((await page.locator('.infobox').innerText()).includes('14 - 18'), 'la ficha no es la del roble')
+  })
+}
+
+await check('búsqueda: un objeto con variantes sale una vez', async (page) => {
+  await page.goto(BASE + '/')
+  const names = async (q) => {
+    await page.locator('.search input').fill(q)
+    await page.locator('.search-results [role="option"]').first().waitFor()
+    return page.locator('.search-results .search-name').allInnerTexts()
+  }
+  assert((await names('arco de caza')).join() === 'Arco de caza', 'la búsqueda repite el objeto')
+  assert((await names('arco de caza roble')).join() === 'Arco de caza (roble)', 'no encuentra la variante')
 })
 
 await check('página al azar: lleva a otra página que existe', async (page) => {
@@ -214,7 +278,18 @@ await check('direcciones: las de la wiki vieja andan y lo que no existe da 404',
   assert(await page.locator('.notfound').isVisible(), 'no es la página 404')
 })
 
-// Solo si la compilación tiene modelos (modelos/, ver LEEME.md): si no, la página no muestra el botón.
+await check('ver en 3D: el botón está en la ficha, abre el visor y vuelve a la imagen', async (page) => {
+  for (const url of ['/objetos/redemption_sword', '/objetos/plate_helmet_iron', '/en/items/log_oak']) {
+    await page.goto(BASE + url)
+    await page.locator('.visor3d-open').click()
+    await page.locator('.visor3d-canvas').waitFor()
+    await page.locator('.visor3d-status').waitFor({ state: 'detached', timeout: 30_000 })
+    await page.locator('.visor3d-back').click()
+    assert(await page.locator('.visor3d-open').isVisible(), `${url}: no volvió a la imagen`)
+  }
+})
+
+// Con los archivos en la compilación (modelos/m/, ver LEEME.md): los modelos de verdad, con sus animaciones.
 if (existsSync(path.join(ROOT, 'out', 'modelos', 'm'))) {
   await check('ver en 3D: el modelo recién con el clic, solo y equipado, sin publicar el manifiesto', async (page) => {
     const glb = []
@@ -248,7 +323,7 @@ await check('ver en 3D: sin imagen, el modelo es la imagen (sin clic)', async (p
   const glb = []
   page.on('request', (r) => r.url().endsWith('.glb') && glb.push(r.url()))
   await page.goto(BASE + '/criaturas/forest_spider')
-  if (!(await page.locator('.visor3d').count())) return // sin modelos en esta compilación
+  assert((await page.locator('.visor3d').count()) === 1, 'la criatura perdió su modelo')
   await page.locator('.visor3d-status').waitFor({ state: 'detached', timeout: 30_000 })
   assert(glb.length === 1, `bajó ${glb.length} modelos para la araña`)
   assert(remoteModels !== glb[0].startsWith(BASE), `lo pidió de ${glb[0]}`)

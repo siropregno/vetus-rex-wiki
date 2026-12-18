@@ -14,6 +14,8 @@ export type SearchEntry = {
   rarity?: Rarity
   /** Orden de la sección (objetos primero), para desempatar. */
   group: number
+  /** En la variante de un objeto ("Arco de caza (nogal)"), el nombre de su artículo ("Arco de caza"). */
+  variantOf?: string
 }
 
 /** Qué tan bien coincide (menos es mejor); null si no coincide. */
@@ -35,6 +37,8 @@ export function score(name: string, query: string): number | null {
 export function search(entries: readonly SearchEntry[], query: string, limit = 8): SearchEntry[] {
   const hits: { e: SearchEntry; s: number }[] = []
   for (const e of entries) {
+    // "arco de caza" ya encuentra el artículo: sus variantes solo aparecen si se las busca por lo suyo
+    if (e.variantOf && score(e.variantOf, query) !== null) continue
     const s = score(e.name, query)
     if (s !== null) hits.push({ e, s })
   }

@@ -39,6 +39,16 @@ describe('search', () => {
     expect(search(entries, 'espada', 5)).toHaveLength(5)
   })
 
+  it('un objeto con variantes sale una vez; cada variante, si se la busca por su material', () => {
+    const v = (name: string): SearchEntry => ({ ...e(name), variantOf: 'Arco de caza' })
+    const entries = [e('Arco de caza'), v('Arco de caza (nogal)'), v('Arco de caza (roble)'), e('Tronco de roble')]
+    const names = (q: string) => search(entries, q).map((x) => x.name)
+    expect(names('arco')).toEqual(['Arco de caza'])
+    expect(names('arco de caza')).toEqual(['Arco de caza'])
+    expect(names('arco roble')).toEqual(['Arco de caza (roble)'])
+    expect(names('roble')).toEqual(['Tronco de roble', 'Arco de caza (roble)'])
+  })
+
   it('sin coincidencias, nada', () => {
     expect(search([e('Espada')], 'zzz')).toEqual([])
   })

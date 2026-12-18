@@ -1,12 +1,11 @@
 // Los modelos 3D de cada página (el botón "Ver en 3D" de la ficha). Los empaqueta
-// scripts/modelos.mjs en modelos/ y scripts/assets.mjs los copia a public/modelos/; si no hay
-// modelos/, ninguna página muestra el botón. Solo servidor: arma lo que recibe el visor
+// scripts/modelos.mjs en modelos/ y scripts/assets.mjs los copia a public/modelos/. El manifiesto
+// (en git) dice qué páginas tienen modelo. Solo servidor: arma lo que recibe el visor
 // (components/Visor3D.tsx), con las direcciones ya resueltas.
 //
-// De dónde los baja el navegador: MODELOS_URL al compilar (el bucket de R2, ver LEEME.md,
-// "Modelos 3D"); sin ella, de /modelos/ en el mismo sitio, solo si están los archivos
-// (modelos/m/). El manifiesto sí está en git y los archivos no: sin MODELOS_URL ni archivos, no
-// hay botones (si no, cada uno daría un 404).
+// De dónde los baja el navegador: MODELOS_URL al compilar (ver LEEME.md, "Modelos 3D"); sin ella,
+// de /modelos/ en el mismo sitio si están los archivos (modelos/m/); y si tampoco, del bucket
+// público de R2. Así el visor está siempre, también en un clon recién bajado con `npm run dev`.
 import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 
@@ -79,10 +78,12 @@ function manifest(): ModelManifest | null {
   return cache
 }
 
-/** La dirección base de los modelos, o null si no hay de dónde bajarlos. */
-export function modelBase(url: string | undefined, localFiles: boolean): string | null {
-  const b = url?.trim() || (localFiles ? '/modelos/' : '')
-  if (!b) return null
+/** El bucket de R2 de la wiki publicada (acepta pedidos desde localhost:3000 y :4173). */
+export const PUBLIC_MODELS = 'https://modelos.vetusrex.online/'
+
+/** La dirección base de los modelos. */
+export function modelBase(url: string | undefined, localFiles: boolean): string {
+  const b = url?.trim() || (localFiles ? '/modelos/' : PUBLIC_MODELS)
   return b.endsWith('/') ? b : `${b}/`
 }
 
@@ -145,12 +146,12 @@ export function viewsFrom(mf: ModelManifest, url: (rel: string) => string) {
 type Views = ReturnType<typeof viewsFrom>
 let views: Views | null | undefined
 
-/** El visor de un objeto, una criatura o un personaje; null si no tiene modelo (o no hay modelos/). */
+/** El visor de un objeto, una criatura o un personaje; null si no tiene modelo. */
 export function view3d(section: 'items' | 'creatures' | 'npcs', id: string): View3D | null {
   if (views === undefined) {
     const mf = manifest()
     const base = modelBase(process.env.MODELOS_URL, existsSync(path.join(process.cwd(), 'modelos', 'm')))
-    views = mf && base ? viewsFrom(mf, (rel) => base + rel) : null
+    views = mf ? viewsFrom(mf, (rel) => base + rel) : null
   }
   if (!views) return null
   return section === 'items' ? views.item(id) : section === 'creatures' ? views.creature(id) : views.npc(id)

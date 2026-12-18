@@ -1,8 +1,9 @@
 // Lo que necesita cada página para armarse: el modelo del idioma, los textos, las direcciones y
 // la rareza de cada objeto. Solo servidor (lee los JSON del juego).
+import { itemArticles, type ItemArticle } from './articulos'
 import { load } from './data'
 import { strings, type Strings } from './i18n'
-import type { Creature, CreatureStats, Item, Lang, Model, Section } from './model'
+import { SECTIONS, type Creature, type CreatureStats, type Item, type Lang, type Model, type Section } from './model'
 import { rarityKey, type Rarity } from './rarity'
 import { href, type Page } from './routes'
 
@@ -15,12 +16,20 @@ export type W = {
   entry: (section: Section, id: string) => string
   rarity: (itemId: string) => Rarity
   icon: (itemId: string) => string | undefined
+  /** Los objetos, uno por artículo (las variantes de material van juntas: lib/articulos.ts). */
+  items: ItemArticle[]
+  /** Cuántos artículos tiene una sección. */
+  count: (section: Section) => number
+  /** Cuántos artículos tiene la wiki. */
+  total: number
 }
 
 export function wiki(lang: Lang): W {
   const m = load(lang)
   const en = load('en')
   const to = (page: Page) => href(lang, m.sections, page)
+  const items = itemArticles(m)
+  const count = (s: Section) => (s === 'items' ? items.length : Object.keys(m[s]).length)
   return {
     lang,
     m,
@@ -29,6 +38,9 @@ export function wiki(lang: Lang): W {
     entry: (section, id) => to({ kind: 'entry', section, id }),
     rarity: (id) => rarityKey(en.items[id]?.rarity),
     icon: (id) => iconUrl(m.items[id]),
+    items,
+    count,
+    total: SECTIONS.reduce((n, s) => n + count(s), 0),
   }
 }
 
@@ -40,11 +52,6 @@ export function iconUrl(item: Item | undefined): string | undefined {
 export function creatureSubtitle(c: Creature): string {
   const rank = c.stats.rank
   return !c.subtitle || c.subtitle === rank ? rank : `${c.subtitle} · ${rank}`
-}
-
-/** Objetos en el orden del juego: por tipo (armas, armaduras...), nivel y nombre. */
-export function itemOrder(a: Item, b: Item): number {
-  return a.type_order - b.type_order || a.level - b.level || a.name.localeCompare(b.name)
 }
 
 export function creatureOrder(a: Creature, b: Creature): number {

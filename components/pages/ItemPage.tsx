@@ -1,13 +1,14 @@
-// Un objeto: ficha con sus stats (las líneas del tooltip del juego), de dónde sale (agrupado
+// Un objeto: el desplegable con sus variantes, si tiene (nogal, roble...), la ficha con sus stats (las líneas del tooltip del juego), de dónde sale (agrupado
 // como en Wowhead: botín, tiendas, fabricación...) y para qué sirve.
 import type { ReactNode } from 'react'
 import { range, statLine } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import type { Item, Source } from '@/lib/model'
 import type { W } from '@/lib/wiki'
-import { Article, Infobox, InfoboxImage, With3D, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, infoboxImage, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { CreatureLink, EntryLink, Gold, ItemLink, Qty, joined } from '../links'
+import Variantes from '../Variantes'
 
 type Kind = Source['kind']
 const SOURCE_ORDER: Kind[] = ['drop', 'equipment', 'quest', 'shop', 'craft', 'gather', 'salvage', 'start']
@@ -21,15 +22,12 @@ export function ItemPage({ w, id }: { w: W; id: string }) {
   const tags = lines.flatMap((l) => ('tag' in l ? [l.tag] : []))
   const rows = lines.flatMap((l) => ('label' in l ? [[l.label, l.value] as [string, string]] : []))
 
+  const article = w.items.find((a) => a.variants.some((v) => v.item.id === id))!
+
   const infobox = (
     <Infobox
       title={item.name}
-      titleClass={`r-${rarity}`}
-      image={
-        <With3D w={w} section="items" id={id} noImage={!shots[0] && !w.icon(id)}>
-          <InfoboxImage w={w} shot={shots[0]} icon={w.icon(id)} alt={item.name} />
-        </With3D>
-      }
+      image={infoboxImage(w, { section: 'items', id, shot: shots[0], icon: w.icon(id), alt: item.name })}
       groups={[
         {
           rows: [
@@ -53,18 +51,15 @@ export function ItemPage({ w, id }: { w: W; id: string }) {
     <Article
       w={w}
       crumbs={[{ label: t.sections.items, href: w.to({ kind: 'index', section: 'items' }) }, { label: item.type }]}
-      title={item.name}
+      title={article.name}
       titleClass={`r-${rarity}`}
-      tagline={
-        <>
-          <span className="chip">{item.type}</span>
-          <span className={`chip r-${rarity}`}>{item.rarity}</span>
-          {item.level > 1 && (
-            <span className="chip">
-              {t.level} {item.level}
-            </span>
-          )}
-        </>
+      variants={
+        article.variants.length > 1 && (
+          <Variantes
+            label={t.variant}
+            options={article.variants.map((v) => ({ href: w.entry('items', v.item.id), name: v.label, current: v.item.id === id }))}
+          />
+        )
       }
       infobox={infobox}
       lead={
@@ -205,7 +200,7 @@ function SourceGroup({ w, item, kind, list }: { w: W; item: Item; kind: Kind; li
             return (
               <li key={s.quest}>
                 <EntryLink w={w} section="quests" id={s.quest} name={s.quest_name} />
-                {s.choice && <span className="badge">{t.choiceReward}</span>}
+                {s.choice && <span className="muted"> ({t.choiceReward})</span>}
                 {q && (
                   <span className="muted">
                     {' '}

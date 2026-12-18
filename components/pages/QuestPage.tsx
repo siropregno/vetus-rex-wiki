@@ -4,8 +4,7 @@ import { int } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import type { Quest } from '@/lib/model'
 import type { W } from '@/lib/wiki'
-import { SECTION_ICON } from '../icons'
-import { Article, Infobox, InfoboxImage, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, infoboxImage, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { EntryLink, Gold, ItemLink } from '../links'
 
@@ -29,7 +28,7 @@ export function QuestPage({ w, id }: { w: W; id: string }) {
   const infobox = (
     <Infobox
       title={q.title}
-      image={shots[0] ? <InfoboxImage w={w} shot={shots[0]} alt={q.title} fallback={SECTION_ICON.quests} /> : undefined}
+      image={infoboxImage(w, { section: 'quests', id, shot: shots[0], alt: q.title })}
       groups={[
         {
           rows: [
@@ -140,14 +139,6 @@ export function QuestPage({ w, id }: { w: W; id: string }) {
       w={w}
       crumbs={[{ label: t.sections.quests, href: w.to({ kind: 'index', section: 'quests' }) }, { label: q.npc_name, href: w.entry('npcs', q.npc) }]}
       title={q.title}
-      tagline={
-        <>
-          <span className="chip">{t.quest}</span>
-          <span className="chip">
-            {t.level} {q.required_level}
-          </span>
-        </>
-      }
       infobox={infobox}
       lead={<p>{fill(t.leadQuest(q.required_level), { name: <b>{q.title}</b>, npc })}</p>}
       sections={sections}
