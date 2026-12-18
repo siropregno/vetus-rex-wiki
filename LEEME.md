@@ -63,6 +63,7 @@ Lo que no va:
   oración y en la ficha.
 - **Cuadros de "sin imagen todavía".** Sin captura ni modelo 3D, la ficha va sin imagen.
 - **Miniaturas en las tarjetas** de zonas y de recetas: van el nombre y las cantidades.
+- **Criatura destacada en la portada.** Van dos cajas: los objetos más raros y para empezar.
 
 `tests/estilo.test.tsx` lo revisa en todas las páginas, en los dos idiomas.
 

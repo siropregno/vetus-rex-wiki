@@ -66,6 +66,14 @@ describe('sin adornos de más', () => {
     for (const { name, out } of rendered) expect(out, name).not.toMatch(/class="(chip|badge|medal|site-sub|title-ornament)[ "]/)
   })
 
+  it('la portada tiene dos cajas: los objetos más raros y para empezar (sin criatura destacada)', () => {
+    for (const { lang, name, page, out } of rendered) {
+      if (page.kind !== 'home') continue
+      const { t } = wiki(lang)
+      expect([...out.matchAll(/class="home-box-title">([^<]*)</g)].map((m) => m[1]), name).toEqual([t.epicItems, t.newcomers])
+    }
+  })
+
   it('las cartas de zonas, recetas y personajes van sin miniaturas de objetos', () => {
     for (const { name, page, out } of rendered) {
       if (page.kind !== 'index' || !['zones', 'recipes', 'npcs'].includes(page.section)) continue

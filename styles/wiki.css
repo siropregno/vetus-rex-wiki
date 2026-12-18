@@ -1757,13 +1757,6 @@ kbd {
   grid-template-columns: minmax(0, 1fr) 320px;
   gap: 1.5rem;
 }
-.home-main,
-.home-side {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  min-width: 0;
-}
 .home-box {
   background: var(--carved);
   box-shadow: var(--panel-bevel);
@@ -1791,62 +1784,6 @@ kbd {
 }
 .home-box-body p {
   margin: 0 0 0.75rem;
-}
-.featured-with-image {
-  display: grid;
-  grid-template-columns: minmax(0, 260px) 1fr;
-  gap: 1.4rem;
-}
-.featured-image {
-  display: block;
-  align-self: start;
-  background: var(--slot-bg);
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring);
-}
-.featured-image img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.featured-text h3 {
-  margin: 0;
-  font-family: var(--font-ui);
-  font-weight: 400;
-  font-size: 1.28rem;
-  letter-spacing: 0.02em;
-}
-.featured-text h3 a {
-  color: var(--bone);
-}
-.featured-text h3 a:hover {
-  color: var(--ember-hot);
-}
-/* el nombre y, al lado si entran, sus números */
-.featured-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 0.8rem 2rem;
-  margin-bottom: 1rem;
-}
-.featured-stats {
-  display: flex;
-  gap: 1.6rem;
-  margin: 0;
-}
-.featured-stats dt {
-  font-family: var(--font-ui);
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  color: var(--light-grey);
-}
-.featured-stats dd {
-  margin: 0;
-  font-family: var(--font-ui);
-  font-size: 1.15rem;
-  color: var(--bone);
-  font-variant-numeric: tabular-nums;
 }
 .home-list {
   margin: 0;
@@ -2095,9 +2032,6 @@ kbd {
   .separator-inner {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     padding: 2rem 1rem;
-  }
-  .featured-with-image {
-    grid-template-columns: 1fr;
   }
   .recipe-card {
     grid-template-columns: 1fr;

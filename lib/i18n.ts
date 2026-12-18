@@ -140,13 +140,11 @@ const es = {
   welcome: 'Bienvenido a la wiki de {accent}',
   welcomeText:
     'La enciclopedia del juego, armada con los datos del juego mismo: cada objeto, criatura, zona, misión y receta sale de la versión que tienen los jugadores. Si cambia el juego, cambia la wiki.',
-  featuredCreature: 'Criatura destacada',
   epicItems: 'Los objetos más raros',
   newcomers: 'Para empezar',
   newcomersText: 'Las teclas, las primeras misiones y dónde conseguir el primer equipo.',
   firstQuests: 'Primeras misiones',
   explore: 'Explorar',
-  readMore: 'Ver más',
   // pie y 404
   footer: 'Generado desde los datos del juego.',
   notFoundTitle: 'No está acá',
@@ -302,13 +300,11 @@ const en: Strings = {
   welcome: 'Welcome to the {accent} wiki',
   welcomeText:
     'The game encyclopedia, built from the game data itself: every item, creature, zone, quest and recipe comes from the version players have. When the game changes, so does the wiki.',
-  featuredCreature: 'Featured creature',
   epicItems: 'The rarest items',
   newcomers: 'Getting started',
   newcomersText: 'The keys, the first quests and where to get your first gear.',
   firstQuests: 'First quests',
   explore: 'Explore',
-  readMore: 'See more',
   footer: 'Generated from the game data.',
   notFoundTitle: 'Not here',
   notFoundText: 'That page does not exist (yet).',

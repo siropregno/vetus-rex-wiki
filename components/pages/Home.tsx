@@ -1,14 +1,11 @@
 // La portada. Arriba, el banner con el arte del juego y la franja de piedra con las secciones.
-// Abajo, como Wikipedia: la criatura destacada (el jefe más alto), para empezar y los objetos más
-// raros.
+// Abajo, los objetos más raros y para empezar.
 import type { ReactNode } from 'react'
 import { faArrowRight } from '@fortawesome/free-solid-svg-icons'
 import { itemOrder } from '@/lib/articulos'
-import { int, range } from '@/lib/format'
-import { shotsOf } from '@/lib/images'
 import { SECTIONS } from '@/lib/model'
 import { RARITIES } from '@/lib/rarity'
-import { creatureSubtitle, type W } from '@/lib/wiki'
+import type { W } from '@/lib/wiki'
 import { Fa } from '../Fa'
 import { fill } from '../fill'
 import { EntryLink, ItemLink } from '../links'
@@ -62,12 +59,7 @@ export function HomeHero({ w }: { w: W }) {
 }
 
 export function Home({ w }: { w: W }) {
-  const { t, m, lang } = w
-
-  // la criatura destacada: la de más nivel con fases y ataques (un jefe); si no hay, la de más nivel
-  const creatures = Object.values(m.creatures).sort((a, b) => b.stats.level_max - a.stats.level_max || a.name.localeCompare(b.name))
-  const featured = creatures.find((c) => c.notes.length > 0) ?? creatures[0]
-  const featuredShot = featured ? shotsOf('creatures', featured.id)[0] : undefined
+  const { t, m } = w
 
   const rare = w.items
     .map((a) => a.variants[0].item)
@@ -80,90 +72,40 @@ export function Home({ w }: { w: W }) {
   return (
     <div className="home">
       <div className="home-grid">
-        <div className="home-main">
-          {featured && (
-            <Box title={t.featuredCreature}>
-              <div className={featuredShot ? 'featured featured-with-image' : 'featured'}>
-                {featuredShot && (
-                  <a className="featured-image" href={w.entry('creatures', featured.id)}>
-                    <img src={featuredShot.medium} alt={featured.name} width={featuredShot.width} height={featuredShot.height} />
-                  </a>
-                )}
-                <div className="featured-text">
-                  <div className="featured-head">
-                    <div>
-                      <h3>
-                        <a href={w.entry('creatures', featured.id)} data-tip={`creatures/${featured.id}`}>
-                          {featured.name}
-                        </a>
-                      </h3>
-                      <div className="muted">{creatureSubtitle(featured)}</div>
+        {rare.length > 0 && (
+          <Box title={t.epicItems}>
+            <ul className="item-grid">
+              {rare.map((it) => (
+                <li key={it.id}>
+                  <ItemLink w={w} id={it.id} icon="md" />
+                </li>
+              ))}
+            </ul>
+          </Box>
+        )}
+        <Box title={t.newcomers}>
+          <p>{t.newcomersText}</p>
+          <ul className="home-list">
+            <li>
+              <a href={w.to({ kind: 'controls' })}>{t.controls}</a>
+            </li>
+          </ul>
+          {firstQuests.length > 0 && (
+            <>
+              <h3>{t.firstQuests}</h3>
+              <ul className="home-list">
+                {firstQuests.map((q) => (
+                  <li key={q.id}>
+                    <EntryLink w={w} section="quests" id={q.id} name={q.title} />
+                    <div className="muted small">
+                      {q.npc_name} · {t.level} {q.required_level}
                     </div>
-                    <dl className="featured-stats">
-                      <div>
-                        <dt>{t.level}</dt>
-                        <dd>{range(lang, featured.stats.level, featured.stats.level_max)}</dd>
-                      </div>
-                      <div>
-                        <dt>{t.health}</dt>
-                        <dd>{int(lang, featured.stats.health)}</dd>
-                      </div>
-                      <div>
-                        <dt>{t.damage}</dt>
-                        <dd>{range(lang, featured.stats.damage, featured.stats.damage_max)}</dd>
-                      </div>
-                    </dl>
-                  </div>
-                  {featured.notes[0]?.rows[0] && (
-                    <p>
-                      <b>{featured.notes[0].rows[0].name}.</b> {featured.notes[0].rows[0].text}
-                    </p>
-                  )}
-                  <a className="button-b button-sm" href={w.entry('creatures', featured.id)}>
-                    {t.readMore} <Fa icon={faArrowRight} />
-                  </a>
-                </div>
-              </div>
-            </Box>
-          )}
-          {rare.length > 0 && (
-            <Box title={t.epicItems}>
-              <ul className="item-grid">
-                {rare.map((it) => (
-                  <li key={it.id}>
-                    <ItemLink w={w} id={it.id} icon="md" />
                   </li>
                 ))}
               </ul>
-            </Box>
+            </>
           )}
-        </div>
-
-        <div className="home-side">
-          <Box title={t.newcomers}>
-            <p>{t.newcomersText}</p>
-            <ul className="home-list">
-              <li>
-                <a href={w.to({ kind: 'controls' })}>{t.controls}</a>
-              </li>
-            </ul>
-            {firstQuests.length > 0 && (
-              <>
-                <h3>{t.firstQuests}</h3>
-                <ul className="home-list">
-                  {firstQuests.map((q) => (
-                    <li key={q.id}>
-                      <EntryLink w={w} section="quests" id={q.id} name={q.title} />
-                      <div className="muted small">
-                        {q.npc_name} · {t.level} {q.required_level}
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
-          </Box>
-        </div>
+        </Box>
       </div>
     </div>
   )
