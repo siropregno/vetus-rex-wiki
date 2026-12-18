@@ -1,17 +1,15 @@
-// La portada. Arriba, como la portada de la web: el banner con el arte del juego y la franja de
-// medallones (aquí, una por sección). Abajo, como Wikipedia: la criatura destacada (el jefe más
-// alto), para empezar y los objetos más raros.
+// La portada. Arriba, el banner con el arte del juego y la franja de piedra con las secciones.
+// Abajo, como Wikipedia: la criatura destacada (el jefe más alto), para empezar y los objetos más
+// raros.
 import type { ReactNode } from 'react'
 import { faArrowRight } from '@fortawesome/free-solid-svg-icons'
 import { int, range } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
-import { SECTIONS, type Section } from '@/lib/model'
+import { SECTIONS } from '@/lib/model'
 import { RARITIES } from '@/lib/rarity'
 import { creatureSubtitle, itemOrder, type W } from '@/lib/wiki'
-import { NoImage } from '../article'
 import { Fa } from '../Fa'
 import { fill } from '../fill'
-import { SECTION_ICON } from '../icons'
 import { EntryLink, ItemLink } from '../links'
 
 function Box({ title, children }: { title: string; children: ReactNode }) {
@@ -25,8 +23,7 @@ function Box({ title, children }: { title: string; children: ReactNode }) {
 
 /** El banner y la franja de secciones: van a lo ancho, arriba del menú lateral. */
 export function HomeHero({ w }: { w: W }) {
-  const { t, m } = w
-  const count = (s: Section) => Object.keys(m[s]).length
+  const { t } = w
   return (
     <>
       <section className="home-banner">
@@ -52,12 +49,7 @@ export function HomeHero({ w }: { w: W }) {
           {SECTIONS.map((s) => (
             <li key={s}>
               <a className="separator-item" href={w.to({ kind: 'index', section: s })}>
-                <span className="medal medal-lg">
-                  <Fa icon={SECTION_ICON[s]} />
-                </span>
-                <span className="separator-label">
-                  {t.sections[s]} <span className="separator-count">{count(s)}</span>
-                </span>
+                <span className="separator-label">{t.sections[s]}</span>
                 <span className="separator-desc">{t.sectionIntro[s]}</span>
               </a>
             </li>
@@ -89,35 +81,37 @@ export function Home({ w }: { w: W }) {
         <div className="home-main">
           {featured && (
             <Box title={t.featuredCreature}>
-              <div className="featured">
-                <a className="featured-image" href={w.entry('creatures', featured.id)}>
-                  {featuredShot ? (
+              <div className={featuredShot ? 'featured featured-with-image' : 'featured'}>
+                {featuredShot && (
+                  <a className="featured-image" href={w.entry('creatures', featured.id)}>
                     <img src={featuredShot.medium} alt={featured.name} width={featuredShot.width} height={featuredShot.height} />
-                  ) : (
-                    <NoImage w={w} icon={SECTION_ICON.creatures} />
-                  )}
-                </a>
+                  </a>
+                )}
                 <div className="featured-text">
-                  <h3>
-                    <a href={w.entry('creatures', featured.id)} data-tip={`creatures/${featured.id}`}>
-                      {featured.name}
-                    </a>
-                  </h3>
-                  <p className="muted">{creatureSubtitle(featured)}</p>
-                  <dl className="featured-stats">
+                  <div className="featured-head">
                     <div>
-                      <dt>{t.level}</dt>
-                      <dd>{range(lang, featured.stats.level, featured.stats.level_max)}</dd>
+                      <h3>
+                        <a href={w.entry('creatures', featured.id)} data-tip={`creatures/${featured.id}`}>
+                          {featured.name}
+                        </a>
+                      </h3>
+                      <div className="muted">{creatureSubtitle(featured)}</div>
                     </div>
-                    <div>
-                      <dt>{t.health}</dt>
-                      <dd>{int(lang, featured.stats.health)}</dd>
-                    </div>
-                    <div>
-                      <dt>{t.damage}</dt>
-                      <dd>{range(lang, featured.stats.damage, featured.stats.damage_max)}</dd>
-                    </div>
-                  </dl>
+                    <dl className="featured-stats">
+                      <div>
+                        <dt>{t.level}</dt>
+                        <dd>{range(lang, featured.stats.level, featured.stats.level_max)}</dd>
+                      </div>
+                      <div>
+                        <dt>{t.health}</dt>
+                        <dd>{int(lang, featured.stats.health)}</dd>
+                      </div>
+                      <div>
+                        <dt>{t.damage}</dt>
+                        <dd>{range(lang, featured.stats.damage, featured.stats.damage_max)}</dd>
+                      </div>
+                    </dl>
+                  </div>
                   {featured.notes[0]?.rows[0] && (
                     <p>
                       <b>{featured.notes[0].rows[0].name}.</b> {featured.notes[0].rows[0].text}
@@ -148,9 +142,7 @@ export function Home({ w }: { w: W }) {
             <p>{t.newcomersText}</p>
             <ul className="home-list">
               <li>
-                <a href={w.to({ kind: 'controls' })}>
-                  <Fa icon={SECTION_ICON.controls} className="list-icon" /> {t.controls}
-                </a>
+                <a href={w.to({ kind: 'controls' })}>{t.controls}</a>
               </li>
             </ul>
             {firstQuests.length > 0 && (

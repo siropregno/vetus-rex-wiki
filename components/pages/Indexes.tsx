@@ -6,9 +6,8 @@ import { shotsOf } from '@/lib/images'
 import type { Section } from '@/lib/model'
 import { RARITIES } from '@/lib/rarity'
 import { creatureOrder, creatureSubtitle, itemOrder, type W } from '@/lib/wiki'
-import { anchor, Article, NoImage } from '../article'
+import { anchor, Article } from '../article'
 import { CreatureLink, EntryLink, Gold, Icon, ItemLink, joined } from '../links'
-import { SECTION_ICON } from '../icons'
 import SortTable, { type Row } from '../SortTable'
 
 function IndexPage({ w, section, children }: { w: W; section: Section; children: ReactNode }) {
@@ -124,34 +123,33 @@ export function QuestIndex({ w }: { w: W }) {
   )
 }
 
-/** Una ficha de la cuadrícula: imagen (o íconos), nombre y una línea. */
-function Card({ href, title, sub, image }: { href: string; title: string; sub: ReactNode; image: ReactNode }) {
+/** Una ficha de la cuadrícula: la captura de la página, si hay, el nombre y una línea. Sin captura,
+ *  debajo van hasta seis íconos de lo que se consigue ahí (si se pasan). */
+function Card({ w, section, id, title, sub, icons = [] }: { w: W; section: Section; id: string; title: string; sub: ReactNode; icons?: (string | undefined)[] }) {
+  const shot = shotsOf(section, id)[0]
+  const shown = shot ? [] : icons.filter(Boolean).slice(0, 6)
   return (
     <li className="card">
-      <a href={href} className="card-link">
-        <div className="card-image">{image}</div>
+      <a href={w.entry(section, id)} className="card-link">
+        {shot && (
+          <div className="card-image">
+            <img src={shot.medium} alt="" loading="lazy" decoding="async" width={shot.width} height={shot.height} />
+          </div>
+        )}
         <div className="card-body">
           <div className="card-title">{title}</div>
           <div className="card-sub">{sub}</div>
+          {shown.length > 0 && (
+            <div className="card-icons">
+              {shown.map((src, i) => (
+                <Icon key={i} src={src} size="sm" />
+              ))}
+            </div>
+          )}
         </div>
       </a>
     </li>
   )
-}
-
-function CardImage({ w, section, id, icons }: { w: W; section: Section; id: string; icons?: string[] }) {
-  const shot = shotsOf(section, id)[0]
-  if (shot) return <img src={shot.medium} alt="" loading="lazy" decoding="async" width={shot.width} height={shot.height} />
-  if (icons && icons.length) {
-    return (
-      <div className="card-icons">
-        {icons.slice(0, 6).map((src, i) => (
-          <Icon key={i} src={src} size="md" />
-        ))}
-      </div>
-    )
-  }
-  return <NoImage w={w} icon={SECTION_ICON[section]} />
 }
 
 export function ZoneIndex({ w }: { w: W }) {
@@ -163,10 +161,12 @@ export function ZoneIndex({ w }: { w: W }) {
         {zones.map((z) => (
           <Card
             key={z.id}
-            href={w.entry('zones', z.id)}
+            w={w}
+            section="zones"
+            id={z.id}
             title={z.name}
             sub={[t.creaturesCount(z.creatures.length), z.materials.length ? t.itemsCount(z.materials.length) : null].filter(Boolean).join(' · ')}
-            image={<CardImage w={w} section="zones" id={z.id} icons={z.materials.map((x) => w.icon(x.id)).filter((x): x is string => !!x)} />}
+            icons={z.materials.map((x) => w.icon(x.id))}
           />
         ))}
       </ul>
@@ -183,10 +183,12 @@ export function StationIndex({ w }: { w: W }) {
         {stations.map((s) => (
           <Card
             key={s.id}
-            href={w.entry('recipes', s.id)}
+            w={w}
+            section="recipes"
+            id={s.id}
             title={s.name}
             sub={t.recipesCount(s.recipes.length)}
-            image={<CardImage w={w} section="recipes" id={s.id} icons={s.recipes.map((r) => w.icon(r.result)).filter((x): x is string => !!x).reverse()} />}
+            icons={s.recipes.map((r) => w.icon(r.result)).reverse()}
           />
         ))}
       </ul>
@@ -203,10 +205,11 @@ export function NpcIndex({ w }: { w: W }) {
         {npcs.map((n) => (
           <Card
             key={n.id}
-            href={w.entry('npcs', n.id)}
+            w={w}
+            section="npcs"
+            id={n.id}
             title={n.name}
             sub={[n.role, n.quests.length ? t.questsCount(n.quests.length) : null, n.shop.length ? `${t.shop}: ${t.itemsCount(n.shop.length)}` : null].filter(Boolean).join(' · ')}
-            image={<CardImage w={w} section="npcs" id={n.id} />}
           />
         ))}
       </ul>

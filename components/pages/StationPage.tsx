@@ -3,8 +3,7 @@
 import { shotsOf } from '@/lib/images'
 import type { Recipe } from '@/lib/model'
 import type { W } from '@/lib/wiki'
-import { SECTION_ICON } from '../icons'
-import { Article, Infobox, InfoboxImage, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, infoboxImage, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { ItemLink, Qty } from '../links'
 
@@ -27,7 +26,7 @@ export function StationPage({ w, id }: { w: W; id: string }) {
   const infobox = (
     <Infobox
       title={st.name}
-      image={<InfoboxImage w={w} shot={shots[0]} alt={st.name} fallback={SECTION_ICON.recipes} />}
+      image={infoboxImage(w, { section: 'recipes', id, shot: shots[0], alt: st.name })}
       groups={[{ rows: [[t.sections.recipes, String(st.recipes.length)], ...ordered.map((g) => [g.label, String(g.recipes.length)] as [string, string])] }]}
     />
   )
@@ -78,7 +77,6 @@ export function StationPage({ w, id }: { w: W; id: string }) {
       w={w}
       crumbs={[{ label: t.sections.recipes, href: w.to({ kind: 'index', section: 'recipes' }) }]}
       title={st.name}
-      tagline={<span className="chip">{t.station}</span>}
       infobox={infobox}
       lead={<p>{fill(t.leadStation(t.recipesCount(st.recipes.length)), { name: <b>{st.name}</b> })}</p>}
       sections={sections}

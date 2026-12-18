@@ -30,7 +30,7 @@ export function CreatureLink({ w, id, name, elite }: { w: W; id: string; name?: 
   return (
     <a href={w.entry('creatures', id)} data-tip={`creatures/${id}`}>
       {label}
-      {elite && <span className="badge badge-elite">{w.t.eliteShort}</span>}
+      {elite && ` (${w.t.eliteShort})`}
     </a>
   )
 }

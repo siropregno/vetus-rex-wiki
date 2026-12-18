@@ -1,17 +1,17 @@
 // El marco de todas las páginas. La wiki es un sitio aparte de la web (vetusrex.online), con su
-// propia barra y su propio pie, pero con la misma cara: el negro de la barra con el filo de
-// bronce, el logo, los botones de medallón, las ranuras talladas y el menú de idioma con bandera.
+// propia barra y su propio pie, pero de la misma familia: el negro de la barra con el filo de
+// bronce, el logo, los botones de medallón, la piedra tallada y el menú de idioma con bandera. El
+// menú lateral es solo texto.
 // Estructura de wiki: arriba la búsqueda (Fandom, Wowhead), a la izquierda el menú (Wikipedia).
 import type { ReactNode } from 'react'
 import { faInstagram, faXTwitter, faYoutube } from '@fortawesome/free-brands-svg-icons'
-import { faArrowUpRightFromSquare, faDatabase, faDice, faHouse } from '@fortawesome/free-solid-svg-icons'
+import { faArrowUpRightFromSquare, faDice } from '@fortawesome/free-solid-svg-icons'
 import { load } from '@/lib/data'
 import { SECTIONS, type Lang } from '@/lib/model'
 import { OFFICIAL, href, type Page } from '@/lib/routes'
 import type { W } from '@/lib/wiki'
 import { LangMenu, Lightbox, MenuButton, NavScrim, RandomPage } from './Chrome'
 import { Fa } from './Fa'
-import { SECTION_ICON } from './icons'
 import Search from './Search'
 import Tooltips from './Tooltips'
 
@@ -66,25 +66,18 @@ export default function Shell({ w, page, hero, children }: { w: W; page: Page; h
             <div className="nav-head">{t.wiki}</div>
             <ul>
               <li className={active === 'home' ? 'active' : undefined}>
-                <a href={home}>
-                  <Fa icon={faHouse} className="nav-icon" />
-                  <span className="nav-label">{t.home}</span>
-                </a>
+                <a href={home}>{t.home}</a>
               </li>
               {SECTIONS.map((s) => (
                 <li key={s} className={active === s ? 'active' : undefined}>
                   <a href={w.to({ kind: 'index', section: s })}>
-                    <Fa icon={SECTION_ICON[s]} className="nav-icon" />
-                    <span className="nav-label">{t.sections[s]}</span>
+                    {t.sections[s]}
                     <span className="nav-count">{count(s)}</span>
                   </a>
                 </li>
               ))}
               <li className={active === 'controls' ? 'active' : undefined}>
-                <a href={w.to({ kind: 'controls' })}>
-                  <Fa icon={SECTION_ICON.controls} className="nav-icon" />
-                  <span className="nav-label">{t.controls}</span>
-                </a>
+                <a href={w.to({ kind: 'controls' })}>{t.controls}</a>
               </li>
             </ul>
           </div>
@@ -92,22 +85,13 @@ export default function Shell({ w, page, hero, children }: { w: W; page: Page; h
             <div className="nav-head">{t.tools}</div>
             <ul>
               <li>
-                <RandomPage lang={lang}>
-                  <Fa icon={faDice} className="nav-icon" />
-                  <span className="nav-label">{t.random}</span>
-                </RandomPage>
+                <RandomPage lang={lang}>{t.random}</RandomPage>
               </li>
               <li>
-                <a href={`/datos/${lang}.json`}>
-                  <Fa icon={faDatabase} className="nav-icon" />
-                  <span className="nav-label">{t.rawData}</span>
-                </a>
+                <a href={`/datos/${lang}.json`}>{t.rawData}</a>
               </li>
               <li>
-                <a href={official}>
-                  <Fa icon={faArrowUpRightFromSquare} className="nav-icon" />
-                  <span className="nav-label">{t.official}</span>
-                </a>
+                <a href={official}>{t.official}</a>
               </li>
             </ul>
           </div>

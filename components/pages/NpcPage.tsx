@@ -2,8 +2,7 @@
 import { int } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import type { W } from '@/lib/wiki'
-import { SECTION_ICON } from '../icons'
-import { Article, Infobox, InfoboxImage, With3D, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, infoboxImage, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { EntryLink, Gold, ItemLink } from '../links'
 
@@ -15,11 +14,7 @@ export function NpcPage({ w, id }: { w: W; id: string }) {
   const infobox = (
     <Infobox
       title={n.name}
-      image={
-        <With3D w={w} section="npcs" id={id} noImage={!shots[0]}>
-          <InfoboxImage w={w} shot={shots[0]} alt={n.name} fallback={SECTION_ICON.npcs} />
-        </With3D>
-      }
+      image={infoboxImage(w, { section: 'npcs', id, shot: shots[0], alt: n.name })}
       groups={[
         {
           rows: [
@@ -104,7 +99,6 @@ export function NpcPage({ w, id }: { w: W; id: string }) {
       w={w}
       crumbs={[{ label: t.sections.npcs, href: w.to({ kind: 'index', section: 'npcs' }) }]}
       title={n.name}
-      tagline={<span className="chip">{n.role}</span>}
       infobox={infobox}
       lead={<p>{fill(t.leadNpc(n.role), { name: <b>{n.name}</b> })}</p>}
       sections={sections}

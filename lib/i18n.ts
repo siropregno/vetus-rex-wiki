@@ -42,7 +42,6 @@ const es = {
   all: 'Todos',
   contents: 'Contenidos',
   gallery: 'Galería',
-  noImage: 'Sin imagen todavía',
   view3d: {
     open: 'Ver en 3D',
     back: 'Ver la imagen',
@@ -210,7 +209,6 @@ const en: Strings = {
   all: 'All',
   contents: 'Contents',
   gallery: 'Gallery',
-  noImage: 'No image yet',
   view3d: {
     open: 'View in 3D',
     back: 'Show the picture',

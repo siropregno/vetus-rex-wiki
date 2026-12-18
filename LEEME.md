@@ -10,6 +10,7 @@ La wiki del juego para jugadores, en [wiki.vetusrex.online](https://wiki.vetusre
 - **La cara de la web:** los colores, las fuentes, los paneles tallados y los botones de
   medallón de [vetusrex.online](https://vetusrex.online) (repo `vetus-rex-web`, `src/index.css`).
   La wiki es un sitio aparte, con su propia barra y su propio pie, pero se ve de la misma familia.
+  Con menos adorno: ver "Estilo".
 - **El tooltip del juego:** el de los objetos es copia del que se ve adentro del juego
   (`scenes/ui/ItemTooltip.tscn`): mismos recuadros, colores, marco de rareza en el ícono y fuente.
 - **Ver en 3D:** las fichas de armas, armaduras, criaturas y personajes tienen el modelo del juego
@@ -44,6 +45,26 @@ del juego a `public/` y achican las capturas de `imagenes/` a WebP.
 | `tests/` | Pruebas de compuerta (vitest) | Sí |
 | `public/` | Logo y banner (los de la web), favicon, fuentes, `CNAME`, `robots.txt` | Sí |
 
+## Estilo
+
+Menos es más. Lo que hace que se vea Vetus Rex se queda:
+
+- la piedra: los paneles con bordes astillados (`--carved` + `--chipped`) y los recuadros tallados
+  de tablas, contenidos y pestañas (los objetos van sueltos: ya tienen el marco de su ícono);
+- los botones de medallón con su aro de bronce;
+- el logo, adorn-serif en los títulos, el arte del banner y los colores de rareza del juego.
+
+Lo que no va:
+
+- **Títulos en degradado ni enormes.** Un solo color (`--bone`), o el de la rareza en los objetos.
+- **Íconos de sección.** El menú y la franja de la portada son texto; un ícono dibujado solo va
+  adentro de un botón. Los dibujos de la wiki son los objetos del juego.
+- **Etiquetas con gema** debajo del título: tipo, rareza, nivel y rango ya están en la primera
+  oración y en la ficha.
+- **Cuadros de "sin imagen todavía".** Sin captura ni modelo 3D, la ficha va sin imagen.
+
+`tests/estilo.test.tsx` lo revisa en todas las páginas, en los dos idiomas.
+
 ## Las direcciones
 
 Las mismas que tenía la wiki con VitePress, para no romper enlaces de afuera:
@@ -71,11 +92,12 @@ de la wiki vieja ya no existe, si un enlace interno apunta a una página que no 
 - **`npm test`** (vitest, `tests/`): direcciones y paridad con la wiki vieja, búsqueda, formatos,
   la regla de las capturas, cómo GitHub Pages encuentra cada archivo, el contrato con los datos
   del juego (ninguna referencia colgada, mismos ids en los dos idiomas), los textos, el tooltip
-  del juego con los datos reales y el marco (que la barra sea la de la wiki y no la de la web).
+  del juego con los datos reales, el marco (que la barra sea la de la wiki y no la de la web) y el
+  estilo (ver "Estilo").
   Corre en cada commit: `npm install` configura `.githooks/pre-commit`.
 - **`npm run test:e2e`** (`scripts/e2e.mjs`): el sitio compilado en un navegador: búsqueda con
-  teclado, tooltips, cambio de idioma, tablas, página al azar, menú del celular, 404 y ningún
-  error en la consola. En Windows usa Edge; en Linux, `npx playwright-core install chromium`.
+  teclado, tooltips, cambio de idioma, tablas, página al azar, menú del celular, el estilo ya
+  dibujado, 404 y ningún error en la consola. En Windows usa Edge; en Linux, `npx playwright-core install chromium`.
 
 ## Cada vez que cambian los datos
 
@@ -154,7 +176,8 @@ modelo y limitar desde qué sitios se piden. A esta escala entra en el plan grat
 descargas sin costo).
 
 - **De dónde los bajan las páginas:** `MODELOS_URL` al compilar. En el deploy es una variable del
-  repo (paso 5 de abajo). Sin ella, la wiki se arma igual pero sin "Ver en 3D".
+  repo (paso 5 de abajo). Sin ella ni `modelos/m/`, del bucket público (`PUBLIC_MODELS` en
+  `lib/modelos.ts`): "Ver en 3D" está siempre, también en un clon recién bajado.
 - **En local:** con `modelos/m/` y sin `MODELOS_URL`, `npm run dev` y `npm run build` los sirven
   desde el mismo sitio (`public/modelos/m/`). Con `MODELOS_URL=https://modelos.vetusrex.online/`,
   desde R2.

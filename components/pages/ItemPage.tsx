@@ -5,7 +5,7 @@ import { range, statLine } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import type { Item, Source } from '@/lib/model'
 import type { W } from '@/lib/wiki'
-import { Article, Infobox, InfoboxImage, With3D, gallerySection, type ArticleSection } from '../article'
+import { Article, Infobox, infoboxImage, gallerySection, type ArticleSection } from '../article'
 import { fill } from '../fill'
 import { CreatureLink, EntryLink, Gold, ItemLink, Qty, joined } from '../links'
 
@@ -24,12 +24,7 @@ export function ItemPage({ w, id }: { w: W; id: string }) {
   const infobox = (
     <Infobox
       title={item.name}
-      titleClass={`r-${rarity}`}
-      image={
-        <With3D w={w} section="items" id={id} noImage={!shots[0] && !w.icon(id)}>
-          <InfoboxImage w={w} shot={shots[0]} icon={w.icon(id)} alt={item.name} />
-        </With3D>
-      }
+      image={infoboxImage(w, { section: 'items', id, shot: shots[0], icon: w.icon(id), alt: item.name })}
       groups={[
         {
           rows: [
@@ -55,17 +50,6 @@ export function ItemPage({ w, id }: { w: W; id: string }) {
       crumbs={[{ label: t.sections.items, href: w.to({ kind: 'index', section: 'items' }) }, { label: item.type }]}
       title={item.name}
       titleClass={`r-${rarity}`}
-      tagline={
-        <>
-          <span className="chip">{item.type}</span>
-          <span className={`chip r-${rarity}`}>{item.rarity}</span>
-          {item.level > 1 && (
-            <span className="chip">
-              {t.level} {item.level}
-            </span>
-          )}
-        </>
-      }
       infobox={infobox}
       lead={
         <>
@@ -205,7 +189,7 @@ function SourceGroup({ w, item, kind, list }: { w: W; item: Item; kind: Kind; li
             return (
               <li key={s.quest}>
                 <EntryLink w={w} section="quests" id={s.quest} name={s.quest_name} />
-                {s.choice && <span className="badge">{t.choiceReward}</span>}
+                {s.choice && <span className="muted"> ({t.choiceReward})</span>}
                 {q && (
                   <span className="muted">
                     {' '}
