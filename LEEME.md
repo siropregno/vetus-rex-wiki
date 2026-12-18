@@ -69,8 +69,8 @@ Lo que no va:
 ## Un artículo por objeto
 
 El juego tiene un objeto por material: "Arco de caza (nogal)", "(roble)" y "(quebracho)". En la wiki
-son un solo artículo, "Arco de caza", con un desplegable debajo del título para elegir la variante
-(nivel y daño o armadura de cada una). En la lista, en la búsqueda, en la página al azar y en las
+son un solo artículo, "Arco de caza", con un desplegable debajo del título para elegir la variante:
+solo el nombre del material, porque el nivel y los stats están en la ficha. En la lista, en la búsqueda, en la página al azar y en las
 cantidades del menú cuentan una vez.
 
 - Cada variante conserva su dirección (`/objetos/hunting_bow_oak`): los enlaces de afuera siguen

@@ -1,10 +1,11 @@
 'use client'
-// El desplegable de variantes debajo del título de un objeto ("Nogal · Nivel 1"). Es un <details>
-// con enlaces: anda sin JavaScript y cada variante es una página. Acá solo se suma lo que se espera
-// de un desplegable: un clic afuera o Escape lo cierran.
+// El desplegable de variantes debajo del título de un objeto: solo el material ("Nogal"); el nivel y
+// los stats de cada una están en su ficha. Es un <details> con enlaces: anda sin JavaScript y cada
+// variante es una página. Acá solo se suma lo que se espera de un desplegable: un clic afuera o
+// Escape lo cierran.
 import { useEffect, useRef } from 'react'
 
-export type VariantOption = { href: string; name: string; detail: string; icon?: string; current: boolean }
+export type VariantOption = { href: string; name: string; current: boolean }
 
 export default function Variantes({ label, options }: { label: string; options: VariantOption[] }) {
   const box = useRef<HTMLDetailsElement>(null)
@@ -29,8 +30,8 @@ export default function Variantes({ label, options }: { label: string; options: 
 
   return (
     <details className="variants" ref={box}>
-      <summary className="variants-toggle">
-        <span className="variants-label">{label}</span> <span className="variants-name">{current.name}</span> <span className="variants-detail">{current.detail}</span>
+      <summary className="variants-toggle" aria-label={`${label}: ${current.name}`}>
+        {current.name}
         <span className="variants-arrow" aria-hidden>
           ▼
         </span>
@@ -39,8 +40,7 @@ export default function Variantes({ label, options }: { label: string; options: 
         {options.map((o) => (
           <li key={o.href}>
             <a href={o.href} aria-current={o.current ? 'page' : undefined}>
-              {o.icon && <img className="ico ico-sm" src={o.icon} alt="" width={56} height={56} />}
-              <span className="variants-name">{o.name}</span> <span className="variants-detail">{o.detail}</span>
+              {o.name}
             </a>
           </li>
         ))}

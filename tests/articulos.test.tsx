@@ -84,6 +84,8 @@ describe.each(LANGS)('en el sitio (%s)', (lang) => {
         }
         for (const o of variants) expect(menu, v.item.id).toContain(`href="${w.entry('items', o.item.id)}"`)
         expect(menu.match(/aria-current/g), v.item.id).toHaveLength(1)
+        // solo el material: ni nivel, ni stats, ni miniaturas
+        expect([...menu.matchAll(/<a [^>]*>(.*?)<\/a>/g)].map((a) => a[1]), v.item.id).toEqual(variants.map((o) => o.label))
         expect(menu, v.item.id).toContain(`href="${w.entry('items', v.item.id)}" aria-current="page"`)
       }
     }

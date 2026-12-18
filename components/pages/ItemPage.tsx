@@ -57,13 +57,7 @@ export function ItemPage({ w, id }: { w: W; id: string }) {
         article.variants.length > 1 && (
           <Variantes
             label={t.variant}
-            options={article.variants.map((v) => ({
-              href: w.entry('items', v.item.id),
-              name: v.label,
-              detail: [`${t.level} ${v.item.level}`, mainStat(w, v.item)].filter(Boolean).join(' · '),
-              icon: w.icon(v.item.id),
-              current: v.item.id === id,
-            }))}
+            options={article.variants.map((v) => ({ href: w.entry('items', v.item.id), name: v.label, current: v.item.id === id }))}
           />
         )
       }
@@ -77,12 +71,6 @@ export function ItemPage({ w, id }: { w: W; id: string }) {
       sections={sections}
     />
   )
-}
-
-/** Lo que cambia de una variante a otra y se quiere comparar: "Daño 14 - 18" o "Armadura 8". */
-function mainStat(w: W, item: Item): string | null {
-  for (const l of item.stats.map(statLine)) if ('label' in l && (l.label === w.t.damage || l.label === w.t.armor)) return `${l.label} ${l.value}`
-  return null
 }
 
 function Sources({ w, item }: { w: W; item: Item }) {

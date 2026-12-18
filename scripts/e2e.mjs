@@ -219,6 +219,7 @@ for (const at of ['', 'celular: ']) {
     const menu = page.locator('.variants-menu')
     assert(!(await menu.isVisible()), 'el desplegable arranca abierto')
     await page.locator('.variants-toggle').click()
+    assert((await menu.innerText()).split(/\s+/).filter(Boolean).join() === 'Nogal,Roble,Quebracho', 'el desplegable dice más que el material')
     const box = await menu.boundingBox()
     assert(box.x >= 0 && box.x + box.width <= page.viewportSize().width, 'el desplegable se sale de la pantalla')
     await page.keyboard.press('Escape')
