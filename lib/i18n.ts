@@ -55,6 +55,7 @@ const es = {
   // el del juego (locale/es.po), debajo del efecto de un consumible en el tooltip
   useHint: 'Clic derecho para usar.',
   // fichas
+  variant: 'Variante',
   type: 'Tipo',
   rarity: 'Rareza',
   level: 'Nivel',
@@ -220,6 +221,7 @@ const en: Strings = {
     anims: { idle: 'Idle', combat: 'Combat stance', attack: 'Attack', run: 'Run', walk: 'Walk', get_hit: 'Hit', dies: 'Death' },
   },
   useHint: 'Right-click to use.',
+  variant: 'Variant',
   type: 'Type',
   rarity: 'Rarity',
   level: 'Level',

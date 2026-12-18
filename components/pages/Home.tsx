@@ -3,11 +3,12 @@
 // raros.
 import type { ReactNode } from 'react'
 import { faArrowRight } from '@fortawesome/free-solid-svg-icons'
+import { itemOrder } from '@/lib/articulos'
 import { int, range } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import { SECTIONS } from '@/lib/model'
 import { RARITIES } from '@/lib/rarity'
-import { creatureSubtitle, itemOrder, type W } from '@/lib/wiki'
+import { creatureSubtitle, type W } from '@/lib/wiki'
 import { Fa } from '../Fa'
 import { fill } from '../fill'
 import { EntryLink, ItemLink } from '../links'
@@ -68,7 +69,8 @@ export function Home({ w }: { w: W }) {
   const featured = creatures.find((c) => c.notes.length > 0) ?? creatures[0]
   const featuredShot = featured ? shotsOf('creatures', featured.id)[0] : undefined
 
-  const rare = Object.values(m.items)
+  const rare = w.items
+    .map((a) => a.variants[0].item)
     .filter((it) => RARITIES.indexOf(w.rarity(it.id)) >= RARITIES.indexOf('rare'))
     .sort((a, b) => RARITIES.indexOf(w.rarity(b.id)) - RARITIES.indexOf(w.rarity(a.id)) || itemOrder(a, b))
   const firstQuests = Object.values(m.quests)

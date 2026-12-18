@@ -5,7 +5,7 @@ import { int, range } from '@/lib/format'
 import { shotsOf } from '@/lib/images'
 import type { Section } from '@/lib/model'
 import { RARITIES } from '@/lib/rarity'
-import { creatureOrder, creatureSubtitle, itemOrder, type W } from '@/lib/wiki'
+import { creatureOrder, creatureSubtitle, type W } from '@/lib/wiki'
 import { anchor, Article } from '../article'
 import { CreatureLink, EntryLink, Gold, Icon, ItemLink, joined } from '../links'
 import SortTable, { type Row } from '../SortTable'
@@ -25,22 +25,47 @@ function IndexPage({ w, section, children }: { w: W; section: Section; children:
 }
 
 export function ItemIndex({ w }: { w: W }) {
-  const { t, m } = w
-  const items = Object.values(m.items).sort(itemOrder)
+  const { t, lang } = w
   const types = new Map<string, { id: string; label: string; count: number; order: number }>()
-  for (const it of items) {
+  for (const { variants } of w.items) {
+    const it = variants[0].item
     const id = anchor(it.type)
     const g = types.get(id) ?? { id, label: it.type, count: 0, order: it.type_order }
     g.count++
     types.set(id, g)
   }
-  const rows: Row[] = items.map((it, i) => ({
-    key: it.id,
-    text: it.name,
-    group: anchor(it.type),
-    sort: [it.name, it.type_order * 1000 + i, RARITIES.indexOf(w.rarity(it.id)), it.level],
-    cells: [<ItemLink key="n" w={w} id={it.id} icon="sm" />, it.type, <span className={`r-${w.rarity(it.id)}`}>{it.rarity}</span>, it.level > 1 ? it.level : '—'],
-  }))
+  // una fila por artículo; lo de la fila es lo de su primera variante, la de menor nivel
+  const rows: Row[] = w.items.map(({ name, variants }, i) => {
+    const it = variants[0].item
+    const top = variants[variants.length - 1].item.level
+    return {
+      key: it.id,
+      // el filtro también encuentra por material: "roble"
+      text: [name, ...variants.map((v) => v.label)].join(' '),
+      group: anchor(it.type),
+      sort: [name, it.type_order * 1000 + i, RARITIES.indexOf(w.rarity(it.id)), it.level],
+      cells: [
+        <div key="n" className="item-cell">
+          <ItemLink w={w} id={it.id} name={name} icon="sm" />
+          {variants.length > 1 && (
+            <span className="item-variants">
+              {joined(
+                variants.map((v) => (
+                  <a key={v.item.id} href={w.entry('items', v.item.id)} data-tip={`items/${v.item.id}`}>
+                    {v.label}
+                  </a>
+                )),
+                ' · ',
+              )}
+            </span>
+          )}
+        </div>,
+        it.type,
+        <span className={`r-${w.rarity(it.id)}`}>{it.rarity}</span>,
+        top > 1 ? range(lang, it.level, top) : '—',
+      ],
+    }
+  })
   return (
     <IndexPage w={w} section="items">
       <SortTable
@@ -123,11 +148,9 @@ export function QuestIndex({ w }: { w: W }) {
   )
 }
 
-/** Una ficha de la cuadrícula: la captura de la página, si hay, el nombre y una línea. Sin captura,
- *  debajo van hasta seis íconos de lo que se consigue ahí (si se pasan). */
-function Card({ w, section, id, title, sub, icons = [] }: { w: W; section: Section; id: string; title: string; sub: ReactNode; icons?: (string | undefined)[] }) {
+/** Una ficha de la cuadrícula: la captura de la página, si hay, el nombre y una línea. */
+function Card({ w, section, id, title, sub }: { w: W; section: Section; id: string; title: string; sub: ReactNode }) {
   const shot = shotsOf(section, id)[0]
-  const shown = shot ? [] : icons.filter(Boolean).slice(0, 6)
   return (
     <li className="card">
       <a href={w.entry(section, id)} className="card-link">
@@ -139,13 +162,6 @@ function Card({ w, section, id, title, sub, icons = [] }: { w: W; section: Secti
         <div className="card-body">
           <div className="card-title">{title}</div>
           <div className="card-sub">{sub}</div>
-          {shown.length > 0 && (
-            <div className="card-icons">
-              {shown.map((src, i) => (
-                <Icon key={i} src={src} size="sm" />
-              ))}
-            </div>
-          )}
         </div>
       </a>
     </li>
@@ -166,7 +182,6 @@ export function ZoneIndex({ w }: { w: W }) {
             id={z.id}
             title={z.name}
             sub={[t.creaturesCount(z.creatures.length), z.materials.length ? t.itemsCount(z.materials.length) : null].filter(Boolean).join(' · ')}
-            icons={z.materials.map((x) => w.icon(x.id))}
           />
         ))}
       </ul>
@@ -188,7 +203,6 @@ export function StationIndex({ w }: { w: W }) {
             id={s.id}
             title={s.name}
             sub={t.recipesCount(s.recipes.length)}
-            icons={s.recipes.map((r) => w.icon(r.result)).reverse()}
           />
         ))}
       </ul>

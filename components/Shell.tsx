@@ -27,8 +27,6 @@ export default function Shell({ w, page, hero, children }: { w: W; page: Page; h
   const other: Lang = lang === 'es' ? 'en' : 'es'
   const hrefs: Record<Lang, string> = { [lang]: href(lang, m.sections, page), [other]: href(other, load(other).sections, page) } as Record<Lang, string>
   const active = page.kind === 'index' || page.kind === 'entry' ? page.section : page.kind
-  const count = (s: (typeof SECTIONS)[number]) => Object.keys(m[s]).length
-  const total = SECTIONS.reduce((n, s) => n + count(s), 0)
   const home = w.to({ kind: 'home' })
   const official = `${OFFICIAL}/${lang}`
 
@@ -72,7 +70,7 @@ export default function Shell({ w, page, hero, children }: { w: W; page: Page; h
                 <li key={s} className={active === s ? 'active' : undefined}>
                   <a href={w.to({ kind: 'index', section: s })}>
                     {t.sections[s]}
-                    <span className="nav-count">{count(s)}</span>
+                    <span className="nav-count">{w.count(s)}</span>
                   </a>
                 </li>
               ))}
@@ -111,7 +109,7 @@ export default function Shell({ w, page, hero, children }: { w: W; page: Page; h
               <span className="brand-wiki">{t.wiki}</span>
             </a>
             <p>{t.tagline}</p>
-            <p className="footer-count">{t.articles(total)}</p>
+            <p className="footer-count">{t.articles(w.total)}</p>
           </div>
           <div className="footer-col">
             <h3 className="footer-heading">{t.wiki}</h3>

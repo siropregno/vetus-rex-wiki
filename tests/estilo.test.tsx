@@ -66,6 +66,14 @@ describe('sin adornos de más', () => {
     for (const { name, out } of rendered) expect(out, name).not.toMatch(/class="(chip|badge|medal|site-sub|title-ornament)[ "]/)
   })
 
+  it('las cartas de zonas, recetas y personajes van sin miniaturas de objetos', () => {
+    for (const { name, page, out } of rendered) {
+      if (page.kind !== 'index' || !['zones', 'recipes', 'npcs'].includes(page.section)) continue
+      expect(slice(out, 'ul', 'cards'), name).toContain('card-title')
+      expect(slice(out, 'ul', 'cards'), name).not.toContain('class="ico')
+    }
+  })
+
   it('una ficha sin imagen va sin cuadro vacío', () => {
     for (const { name, out } of rendered) expect(out, name).not.toMatch(/<figure class="infobox-image"><\/figure>|class="card-image"><\/div>|noimg/)
   })

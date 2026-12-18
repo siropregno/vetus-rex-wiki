@@ -627,6 +627,81 @@ hr {
 .title:not([class*='r-']) {
   color: var(--bone);
 }
+/* el desplegable de variantes de un objeto: una ranura tallada, el menú como el de la búsqueda */
+.variants {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 0.9rem;
+}
+.variants-toggle,
+.variants-menu a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text);
+}
+.variants-toggle {
+  padding: 0.5rem 0.9rem;
+  background: var(--slot-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--slot-shadow);
+  cursor: pointer;
+  list-style: none;
+}
+.variants-toggle::-webkit-details-marker {
+  display: none;
+}
+.variants-toggle:hover,
+.variants[open] .variants-toggle {
+  box-shadow: inset 0 2px 4px #000, 0 0 0 1px #000, 0 0 0 2px var(--bronze-dk);
+}
+.variants-label,
+.variants-detail {
+  color: var(--light-grey);
+  font-size: 0.9rem;
+}
+.variants-name {
+  color: var(--bone);
+  font-weight: 700;
+}
+.variants-arrow {
+  margin-left: auto;
+  color: var(--bronze);
+  font-size: 0.7rem;
+  transition: transform 0.2s ease;
+}
+.variants[open] .variants-arrow {
+  transform: rotate(180deg);
+}
+.variants-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 20;
+  min-width: 100%;
+  margin: 0;
+  padding: 0.35rem 0;
+  list-style: none;
+  background: var(--dropdown-bg);
+  border-radius: var(--radius);
+  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring), 0 16px 30px rgba(0, 0, 0, 0.7);
+}
+.variants-menu a {
+  padding: 0.45rem 0.9rem;
+  white-space: nowrap;
+}
+.variants-menu a:hover {
+  background: var(--wht-6);
+}
+.variants-menu a[aria-current] .variants-name {
+  color: var(--ember-hot);
+}
+.variants-menu .variants-detail {
+  margin-left: auto;
+  padding-left: 1rem;
+}
+
 /* encabezado centrado (portadas de sección) */
 .content-header {
   display: flex;
@@ -1179,6 +1254,24 @@ hr {
   color: var(--bone);
   font-weight: 700;
 }
+/* en la lista de objetos, las variantes al lado del nombre (abajo si no entran) */
+.item-cell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem 1rem;
+}
+.item-variants {
+  color: var(--light-grey);
+  font-size: 0.85rem;
+}
+.item-variants a {
+  color: inherit;
+}
+.item-variants a:hover {
+  color: var(--ember-hot);
+}
+
 .item-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -1367,12 +1460,6 @@ kbd {
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-.card-icons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.75rem;
 }
 .card-body {
   padding: 1rem 1.1rem 1.1rem;

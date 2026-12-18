@@ -22,6 +22,7 @@ export function Article({
   crumbs,
   title,
   titleClass,
+  variants,
   infobox,
   lead,
   sections,
@@ -31,6 +32,8 @@ export function Article({
   crumbs: Crumb[]
   title: string
   titleClass?: string
+  /** El desplegable de variantes, debajo del título. */
+  variants?: ReactNode
   infobox?: ReactNode
   lead?: ReactNode
   sections: ArticleSection[]
@@ -62,7 +65,10 @@ export function Article({
           {lead && <div className="content-header-subtitle">{lead}</div>}
         </header>
       ) : (
-        <h1 className={`title ${titleClass ?? ''}`}>{title}</h1>
+        <>
+          <h1 className={`title ${titleClass ?? ''}`}>{title}</h1>
+          {variants}
+        </>
       )}
       <div className="article-body">
         {infobox}

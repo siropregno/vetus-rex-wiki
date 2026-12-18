@@ -62,8 +62,24 @@ Lo que no va:
 - **Etiquetas con gema** debajo del título: tipo, rareza, nivel y rango ya están en la primera
   oración y en la ficha.
 - **Cuadros de "sin imagen todavía".** Sin captura ni modelo 3D, la ficha va sin imagen.
+- **Miniaturas en las tarjetas** de zonas y de recetas: van el nombre y las cantidades.
 
 `tests/estilo.test.tsx` lo revisa en todas las páginas, en los dos idiomas.
+
+## Un artículo por objeto
+
+El juego tiene un objeto por material: "Arco de caza (nogal)", "(roble)" y "(quebracho)". En la wiki
+son un solo artículo, "Arco de caza", con un desplegable debajo del título para elegir la variante
+(nivel y daño o armadura de cada una). En la lista, en la búsqueda, en la página al azar y en las
+cantidades del menú cuentan una vez.
+
+- Cada variante conserva su dirección (`/objetos/hunting_bow_oak`): los enlaces de afuera siguen
+  andando, y buscar "arco roble" lleva a la de roble.
+- Se agrupan solos (`lib/articulos.ts`): mismo tipo y mismo nombre antes del paréntesis, en los dos
+  idiomas. Un material nuevo exportado del juego aparece en el desplegable sin tocar nada.
+- Lingotes, troncos, tablas y trozos quedan separados: el juego no los nombra con paréntesis y son
+  materiales distintos.
+- El desplegable (`components/Variantes.tsx`) es un `<details>` con enlaces: anda sin JavaScript.
 
 ## Las direcciones
 
@@ -93,10 +109,10 @@ de la wiki vieja ya no existe, si un enlace interno apunta a una página que no 
   la regla de las capturas, cómo GitHub Pages encuentra cada archivo, el contrato con los datos
   del juego (ninguna referencia colgada, mismos ids en los dos idiomas), los textos, el tooltip
   del juego con los datos reales, el marco (que la barra sea la de la wiki y no la de la web) y el
-  estilo (ver "Estilo").
+  estilo (ver "Estilo") y las variantes (ver "Un artículo por objeto").
   Corre en cada commit: `npm install` configura `.githooks/pre-commit`.
 - **`npm run test:e2e`** (`scripts/e2e.mjs`): el sitio compilado en un navegador: búsqueda con
-  teclado, tooltips, cambio de idioma, tablas, página al azar, menú del celular, el estilo ya
+  teclado, tooltips, cambio de idioma, tablas, variantes, página al azar, menú del celular, el estilo ya
   dibujado, 404 y ningún error en la consola. En Windows usa Edge; en Linux, `npx playwright-core install chromium`.
 
 ## Cada vez que cambian los datos

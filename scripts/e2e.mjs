@@ -200,11 +200,49 @@ await check('tabla: pestañas, filtro y orden', async (page) => {
   assert(names.length > 0 && names.every((n) => fold(n).includes('hierro')), `el filtro deja: ${names.join(', ')}`)
   await page.locator('.table-filter').fill('')
   await page.locator('th button.th-sort').filter({ hasText: 'Nivel' }).click()
-  const levels = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map((l) => (l === '—' ? 1 : Number(l)))
+  // un objeto con variantes dice "1–4": se ordena por el menor
+  const level = (l) => (l === '—' ? 1 : Number(l.split('–')[0]))
+  const levels = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map(level)
   assert(levels.every((l, i) => i === 0 || l >= levels[i - 1]), 'no quedó ordenado por nivel')
   await page.locator('th button.th-sort').filter({ hasText: 'Nivel' }).click()
-  const desc = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map((l) => (l === '—' ? 1 : Number(l)))
+  const desc = (await page.locator('.sort-table tbody tr td:nth-child(4)').allInnerTexts()).map(level)
   assert(desc.every((l, i) => i === 0 || l <= desc[i - 1]), 'el segundo clic no invierte el orden')
+})
+
+for (const at of ['', 'celular: ']) {
+  await check(`${at}variantes: un solo "Arco de caza", con un desplegable para elegir la madera`, async (page) => {
+    await page.goto(BASE + '/objetos/')
+    assert((await page.locator('.item-cell > a').filter({ hasText: /^Arco de caza/ }).count()) === 1, 'sigue repetido en la lista')
+    await page.locator('.item-cell > a').filter({ hasText: /^Arco de caza/ }).click()
+    await page.waitForURL('**/objetos/hunting_bow_walnut')
+    assert((await page.locator('h1').innerText()).toLowerCase() === 'arco de caza', 'el título no es el del artículo')
+    const menu = page.locator('.variants-menu')
+    assert(!(await menu.isVisible()), 'el desplegable arranca abierto')
+    await page.locator('.variants-toggle').click()
+    const box = await menu.boundingBox()
+    assert(box.x >= 0 && box.x + box.width <= page.viewportSize().width, 'el desplegable se sale de la pantalla')
+    await page.keyboard.press('Escape')
+    assert(!(await menu.isVisible()), 'Escape no lo cierra')
+    await page.locator('.variants-toggle').click()
+    await page.locator('h1').click()
+    assert(!(await menu.isVisible()), 'un clic afuera no lo cierra')
+    await page.locator('.variants-toggle').click()
+    await menu.getByRole('link', { name: 'Roble' }).click()
+    await page.waitForURL('**/objetos/hunting_bow_oak')
+    assert((await page.locator('.variants-toggle').innerText()).includes('Roble'), 'no quedó elegido Roble')
+    assert((await page.locator('.infobox').innerText()).includes('14 - 18'), 'la ficha no es la del roble')
+  })
+}
+
+await check('búsqueda: un objeto con variantes sale una vez', async (page) => {
+  await page.goto(BASE + '/')
+  const names = async (q) => {
+    await page.locator('.search input').fill(q)
+    await page.locator('.search-results [role="option"]').first().waitFor()
+    return page.locator('.search-results .search-name').allInnerTexts()
+  }
+  assert((await names('arco de caza')).join() === 'Arco de caza', 'la búsqueda repite el objeto')
+  assert((await names('arco de caza roble')).join() === 'Arco de caza (roble)', 'no encuentra la variante')
 })
 
 await check('página al azar: lleva a otra página que existe', async (page) => {
