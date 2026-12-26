@@ -1,0 +1,173 @@
+name: Datos del juego
+
+# Pone la wiki al día con la build que tienen los jugadores: exporta los datos y los modelos 3D de
+# ese commit del juego, los sube a main y publica. Corre todos los días y a mano (Actions > Datos
+# del juego > Run workflow). Si ya está al día, termina en segundos.
+#
+# Secretos (Settings > Secrets and variables > Actions):
+# - GAME_REPO_TOKEN: token de GitHub que solo pueda LEER siropregno/Vetus-Rex (fine-grained,
+#   Contents: Read-only), como el de vetus-rex-web. Sin él, si la wiki está atrasada, falla y avisa.
+# - R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY y R2_BUCKET: las de .env.r2 (LEEME.md,
+#   "Modelos 3D"). Sin ellas se actualizan los datos y los modelos quedan como estaban.
+
+on:
+  schedule:
+    - cron: "45 7 * * *"
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Exportar aunque ya esté al día (por ejemplo, para subir los modelos)"
+        type: boolean
+        default: false
+      aceptar_menos:
+        description: "Aceptar que falten páginas que estaban (si el juego sacó algo a propósito)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write # subir los datos a main
+  actions: write # disparar el deploy (un push con GITHUB_TOKEN no lo dispara solo)
+
+concurrency:
+  group: datos-del-juego
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      exportar: ${{ steps.datos.outputs.atrasada == 'true' || inputs.forzar == true }}
+      commit: ${{ steps.datos.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      # 1 es "atrasada": lo arregla el job de abajo. 2 es que no se pudo saber: eso sí falla.
+      - name: ¿Está al día?
+        id: datos
+        run: node scripts/datos-al-dia.mjs || [ $? -eq 1 ]
+
+  actualizar:
+    needs: revisar
+    if: needs.revisar.outputs.exportar == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GODOT_VERSION: "4.8"
+      COMMIT: ${{ needs.revisar.outputs.commit }}
+    steps:
+      - name: El commit de la build publicada
+        id: juego
+        env:
+          GH_TOKEN: ${{ secrets.GAME_REPO_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::La wiki está atrasada y falta el secreto GAME_REPO_TOKEN (ver el comentario de arriba del workflow)."
+            exit 1
+          fi
+          # aparte del echo: si falla corta acá, y no sigue con un ref vacío (sería el main del juego)
+          sha="$(gh api "repos/siropregno/Vetus-Rex/commits/$COMMIT" -q .sha)"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: La wiki
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: wiki
+
+      - name: El juego
+        uses: actions/checkout@v4
+        with:
+          repository: siropregno/Vetus-Rex
+          ref: ${{ steps.juego.outputs.sha }}
+          path: juego
+          token: ${{ secrets.GAME_REPO_TOKEN }}
+          persist-credentials: false
+
+      # Lo mismo que hace tests.yml del juego para importar el proyecto.
+      - name: Blender (para importar los .blend)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends blender python3-numpy
+
+      - name: Godot ${{ env.GODOT_VERSION }}
+        run: |
+          curl -fsSL --retry 5 --retry-delay 10 --retry-all-errors -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          unzip -q godot.zip -d "$RUNNER_TEMP/godot"
+          rm godot.zip
+          echo "GODOT=$RUNNER_TEMP/godot/Godot_v${GODOT_VERSION}-stable_linux.x86_64" >> "$GITHUB_ENV"
+          mkdir -p ~/.config/godot
+          printf '[gd_resource type="EditorSettings" format=3]\n\n[resource]\nfilesystem/import/blender/blender_path = "%s"\n' "$(command -v blender)" > ~/.config/godot/editor_settings-${GODOT_VERSION}.tres
+
+      - name: Importar el juego
+        working-directory: juego
+        run: |
+          test -f secrets.cfg || cp secrets.cfg.example secrets.cfg
+          timeout 1200 "$GODOT" --headless --import --path . > "$RUNNER_TEMP/import.log" 2>&1 || true
+          tail -5 "$RUNNER_TEMP/import.log"
+
+      - name: Exportar los datos
+        working-directory: juego
+        run: |
+          cp ../wiki/generado/datos/es.json "$RUNNER_TEMP/antes.json"
+          "$GODOT" --headless --path . -s tools/wiki_export.gd -- --out="$GITHUB_WORKSPACE/wiki/generado" > "$RUNNER_TEMP/export.log" 2>&1
+          grep -A1 "wiki_export:" "$RUNNER_TEMP/export.log"
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: wiki/package-lock.json
+
+      - name: Dependencias
+        working-directory: wiki
+        run: npm ci
+
+      - name: No perder páginas sin querer
+        if: ${{ !inputs.aceptar_menos }}
+        working-directory: wiki
+        run: npm run -s eval:datos -- --perdidas "$RUNNER_TEMP/antes.json"
+
+      # Primero los archivos a R2 y después el manifiesto a main: al revés, las páginas piden
+      # modelos que todavía no están.
+      - name: Modelos 3D
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          if [ -z "$R2_ACCESS_KEY_ID" ]; then
+            echo "::warning::Faltan las claves de R2: los modelos 3D quedan como estaban."
+            exit 0
+          fi
+          (cd juego && "$GODOT" --headless --path . -s tools/wiki_models.gd -- --out="$RUNNER_TEMP/modelos" > "$RUNNER_TEMP/modelos.log" 2>&1)
+          cd wiki
+          npm run -s modelos -- "$RUNNER_TEMP/modelos"
+          npm run -s modelos:subir
+
+      - name: Pruebas
+        working-directory: wiki
+        run: |
+          npm run -s eval:datos -- --anotar "$COMMIT"
+          npm test
+          npm run build
+
+      - name: Subir y publicar
+        working-directory: wiki
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add generado modelos/manifest.json datos-juego.json
+          if git diff --cached --quiet; then
+            echo "No cambió nada."
+            exit 0
+          fi
+          git diff --cached --shortstat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Datos de la build $(node -p "require('./datos-juego.json').build") (juego $COMMIT)"
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main
