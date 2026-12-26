@@ -30,9 +30,11 @@
 | <img src="../../iconos/broad_sword_steel.png" width="32" alt=""> | [Espada ancha (acero)](broad_sword_steel.md) | 9 | Común |
 | <img src="../../iconos/long_spear_steel.png" width="32" alt=""> | [Lanza larga (acero)](long_spear_steel.md) | 9 | Común |
 | <img src="../../iconos/war_hammer_steel.png" width="32" alt=""> | [Martillo de guerra (acero)](war_hammer_steel.md) | 9 | Común |
+| <img src="../../iconos/fire_bow.png" width="32" alt=""> | [Arco de Fuego](fire_bow.md) | 10 | Épico |
 | <img src="../../iconos/redemption_bow.png" width="32" alt=""> | [Arco de Redención](redemption_bow.md) | 10 | Épico |
 | <img src="../../iconos/redemption_staff.png" width="32" alt=""> | [Báculo de Redención](redemption_staff.md) | 10 | Épico |
 | <img src="../../iconos/bastard_sword_bronze.png" width="32" alt=""> | [Espada bastarda (bronce)](bastard_sword_bronze.md) | 10 | Común |
+| <img src="../../iconos/fire_sword.png" width="32" alt=""> | [Espada de Fuego](fire_sword.md) | 10 | Épico |
 | <img src="../../iconos/redemption_sword.png" width="32" alt=""> | [Espada de Redención](redemption_sword.md) | 10 | Épico |
 | <img src="../../iconos/thrusting_sword_bronze.png" width="32" alt=""> | [Espada perforadora (bronce)](thrusting_sword_bronze.md) | 10 | Común |
 | <img src="../../iconos/redemption_spear.png" width="32" alt=""> | [Lanza de Redención](redemption_spear.md) | 10 | Épico |
@@ -77,6 +79,9 @@
 | <img src="../../iconos/ingot_bronze.png" width="32" alt=""> | [Lingote de bronce](ingot_bronze.md) | 1 | Común |
 | <img src="../../iconos/ingot_iron.png" width="32" alt=""> | [Lingote de hierro](ingot_iron.md) | 1 | Común |
 | <img src="../../iconos/craft_flower.png" width="32" alt=""> | [Margarita blanca](craft_flower.md) | 1 | Común |
+| <img src="../../iconos/ore_steel.png" width="32" alt=""> | [Mineral de acero](ore_steel.md) | 1 | Común |
+| <img src="../../iconos/ore_bronze.png" width="32" alt=""> | [Mineral de bronce](ore_bronze.md) | 1 | Común |
+| <img src="../../iconos/ore_iron.png" width="32" alt=""> | [Mineral de hierro](ore_iron.md) | 1 | Común |
 | <img src="../../iconos/spider_silk.png" width="32" alt=""> | [Seda de araña](spider_silk.md) | 1 | Común |
 | <img src="../../iconos/plank_walnut.png" width="32" alt=""> | [Tabla de nogal](plank_walnut.md) | 1 | Común |
 | <img src="../../iconos/plank_quebracho.png" width="32" alt=""> | [Tabla de quebracho](plank_quebracho.md) | 1 | Común |

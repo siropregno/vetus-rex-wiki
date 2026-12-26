@@ -16,6 +16,8 @@ _Elite_
 |---|---|
 | [Spider Silk](../items/spider_silk.md) | ×1–3 |
 | [Spider Fang](../items/spider_fang.md) | ×1–3 |
+| [Sword of Fire](../items/fire_sword.md) | ×1 |
+| [Bow of Fire](../items/fire_bow.md) | ×1 |
 | Random equipment of its level | ×1 |
 | Gold | 48–143 g |
 

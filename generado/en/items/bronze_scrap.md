@@ -12,7 +12,8 @@ _Material · Common_
 
 ## How to get it
 
-- Sold by [Nivo](../characters/nivo.md) for 10 g
+- Sold by [Nivo](../characters/nivo.md) for 20 g
+- Crafted at [Mining](../recipes/mining.md)
 - Salvaging bronze gear at the smithy
 
 ## Used in

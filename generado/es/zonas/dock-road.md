@@ -8,3 +8,4 @@
 
 - [Margarita blanca](../objetos/craft_flower.md)
 - [Tronco de nogal](../objetos/log_walnut.md)
+- [Mineral de bronce](../objetos/ore_bronze.md)

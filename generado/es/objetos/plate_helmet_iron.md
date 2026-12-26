@@ -16,6 +16,6 @@ _Armadura · Común_
 
 ## Cómo se consigue
 
-- Puede caer como equipo al azar de [Araña grande del bosque](../criaturas/forest_spider.md), [Araña de fuego](../criaturas/fire_spider.md)
+- Puede caer como equipo al azar de [Araña grande del bosque](../criaturas/forest_spider.md), [Pombero](../criaturas/pombero.md), [Pombero](../criaturas/pombero.md) (élite), [Araña de fuego](../criaturas/fire_spider.md), [Lobizón](../criaturas/lobizon.md)
 - Se compra a [Nivo](../personajes/nivo.md) por 50 o
 - Se fabrica en [Herrería](../recetas/smithing.md)

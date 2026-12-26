@@ -8,3 +8,4 @@
 ## Materiales para recolectar
 
 - [Tronco de quebracho](../objetos/log_quebracho.md)
+- [Mineral de acero](../objetos/ore_steel.md)

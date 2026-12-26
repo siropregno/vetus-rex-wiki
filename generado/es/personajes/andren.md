@@ -4,9 +4,9 @@ _Pescador_
 
 ## Misiones
 
-1. [Hierbas para el camino](../misiones/quest_flores_01.md)
-2. [Un brebaje para las heridas](../misiones/quest_pocion_01.md)
-3. [A lo barato](../misiones/quest_aranas_01.md)
+1. [A lo barato](../misiones/quest_aranas_01.md)
+2. [Hierbas para el camino](../misiones/quest_flores_01.md)
+3. [Un brebaje para las heridas](../misiones/quest_pocion_01.md)
 
 ## Vende
 

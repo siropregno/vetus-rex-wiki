@@ -8,3 +8,4 @@
 ## Materials to gather
 
 - [Quebracho Log](../items/log_quebracho.md)
+- [Steel Ore](../items/ore_steel.md)

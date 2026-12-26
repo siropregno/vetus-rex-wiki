@@ -21,7 +21,9 @@ _The default keys. Change them in Options > Keys._
 |---|---|
 | Combat stance (tap) | <kbd>Ctrl</kbd> |
 | Unstuck | <kbd>Ctrl+R</kbd> |
-| Ping (Shift: map marker) | <kbd>G</kbd> |
+| Ping (hold: signals; Shift: map marker) | <kbd>G</kbd> |
+| Next target (Shift: previous) | <kbd>Tab</kbd> |
+| Mark target (group signs) | <kbd>U</kbd> |
 
 ## Windows
 

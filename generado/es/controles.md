@@ -21,7 +21,9 @@ _Las teclas de fábrica. Se cambian en Opciones > Teclas._
 |---|---|
 | Modo combate (toque) | <kbd>Ctrl</kbd> |
 | Desatascar | <kbd>Ctrl+R</kbd> |
-| Ping (Shift: marcador de mapa) | <kbd>G</kbd> |
+| Ping (mantener: señales; Shift: marcador de mapa) | <kbd>G</kbd> |
+| Objetivo siguiente (Shift: el anterior) | <kbd>Tab</kbd> |
+| Marcar objetivo (señales de grupo) | <kbd>U</kbd> |
 
 ## Ventanas
 

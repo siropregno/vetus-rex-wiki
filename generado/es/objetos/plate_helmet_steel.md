@@ -16,5 +16,5 @@ _Armadura · Común_
 
 ## Cómo se consigue
 
-- Puede caer como equipo al azar de [Araña de fuego](../criaturas/fire_spider.md), [Araña matriarca](../criaturas/spider_matriarch.md)
+- Puede caer como equipo al azar de [Araña de fuego](../criaturas/fire_spider.md), [Lobizón](../criaturas/lobizon.md) (élite), [Araña matriarca](../criaturas/spider_matriarch.md)
 - Se fabrica en [Herrería](../recetas/smithing.md)

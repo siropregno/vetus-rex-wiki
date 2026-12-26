@@ -19,5 +19,5 @@ _Weapon · Common_
 
 ## How to get it
 
-- Can drop as random equipment from [Big Forest Spider](../creatures/forest_spider.md), [Fire Spider](../creatures/fire_spider.md)
+- Can drop as random equipment from [Big Forest Spider](../creatures/forest_spider.md), [Pombero](../creatures/pombero.md), [Pombero](../creatures/pombero.md) (elite), [Fire Spider](../creatures/fire_spider.md), [Lobizon](../creatures/lobizon.md)
 - Crafted at [Carpentry](../recipes/carpentry.md)

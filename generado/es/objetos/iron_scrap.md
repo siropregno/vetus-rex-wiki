@@ -12,7 +12,8 @@ _Material · Común_
 
 ## Cómo se consigue
 
-- Se compra a [Nivo](../personajes/nivo.md) por 18 o
+- Se compra a [Nivo](../personajes/nivo.md) por 36 o
+- Se fabrica en [Minería](../recetas/mining.md)
 - Desguazando equipo de hierro en la Herrería
 
 ## Se usa en

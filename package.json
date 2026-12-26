@@ -11,6 +11,7 @@
     "test:e2e": "node scripts/e2e.mjs",
     "modelos": "node scripts/modelos.mjs",
     "modelos:subir": "node scripts/r2.mjs",
+    "eval:datos": "node scripts/datos-al-dia.mjs",
     "typecheck": "tsc --noEmit",
     "prepare": "git config core.hooksPath .githooks || true"
   },

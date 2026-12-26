@@ -12,7 +12,8 @@ _Material · Común_
 
 ## Cómo se consigue
 
-- Se compra a [Nivo](../personajes/nivo.md) por 10 o
+- Se compra a [Nivo](../personajes/nivo.md) por 20 o
+- Se fabrica en [Minería](../recetas/mining.md)
 - Desguazando equipo de bronce en la Herrería
 
 ## Se usa en

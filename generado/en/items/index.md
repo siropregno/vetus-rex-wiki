@@ -31,9 +31,11 @@
 | <img src="../../iconos/recurve_bow_quebracho.png" width="32" alt=""> | [Recurve Bow (quebracho)](recurve_bow_quebracho.md) | 9 | Common |
 | <img src="../../iconos/war_hammer_steel.png" width="32" alt=""> | [War Hammer (steel)](war_hammer_steel.md) | 9 | Common |
 | <img src="../../iconos/bastard_sword_bronze.png" width="32" alt=""> | [Bastard Sword (bronze)](bastard_sword_bronze.md) | 10 | Common |
+| <img src="../../iconos/fire_bow.png" width="32" alt=""> | [Bow of Fire](fire_bow.md) | 10 | Epic |
 | <img src="../../iconos/redemption_bow.png" width="32" alt=""> | [Bow of Redemption](redemption_bow.md) | 10 | Epic |
 | <img src="../../iconos/redemption_spear.png" width="32" alt=""> | [Spear of Redemption](redemption_spear.md) | 10 | Epic |
 | <img src="../../iconos/redemption_staff.png" width="32" alt=""> | [Staff of Redemption](redemption_staff.md) | 10 | Epic |
+| <img src="../../iconos/fire_sword.png" width="32" alt=""> | [Sword of Fire](fire_sword.md) | 10 | Epic |
 | <img src="../../iconos/redemption_sword.png" width="32" alt=""> | [Sword of Redemption](redemption_sword.md) | 10 | Epic |
 | <img src="../../iconos/thrusting_sword_bronze.png" width="32" alt=""> | [Thrusting Sword (bronze)](thrusting_sword_bronze.md) | 10 | Common |
 | <img src="../../iconos/bastard_sword_iron.png" width="32" alt=""> | [Bastard Sword (iron)](bastard_sword_iron.md) | 12 | Common |
@@ -72,8 +74,10 @@
 | | Name | Level | Rarity |
 |---|---|---|---|
 | <img src="../../iconos/ingot_bronze.png" width="32" alt=""> | [Bronze Ingot](ingot_bronze.md) | 1 | Common |
+| <img src="../../iconos/ore_bronze.png" width="32" alt=""> | [Bronze Ore](ore_bronze.md) | 1 | Common |
 | <img src="../../iconos/bronze_scrap.png" width="32" alt=""> | [Bronze Scrap](bronze_scrap.md) | 1 | Common |
 | <img src="../../iconos/ingot_iron.png" width="32" alt=""> | [Iron Ingot](ingot_iron.md) | 1 | Common |
+| <img src="../../iconos/ore_iron.png" width="32" alt=""> | [Iron Ore](ore_iron.md) | 1 | Common |
 | <img src="../../iconos/iron_scrap.png" width="32" alt=""> | [Iron Scrap](iron_scrap.md) | 1 | Common |
 | <img src="../../iconos/log_oak.png" width="32" alt=""> | [Oak Log](log_oak.md) | 1 | Common |
 | <img src="../../iconos/plank_oak.png" width="32" alt=""> | [Oak Plank](plank_oak.md) | 1 | Common |
@@ -83,6 +87,7 @@
 | <img src="../../iconos/spider_fang.png" width="32" alt=""> | [Spider Fang](spider_fang.md) | 1 | Common |
 | <img src="../../iconos/spider_silk.png" width="32" alt=""> | [Spider Silk](spider_silk.md) | 1 | Common |
 | <img src="../../iconos/ingot_steel.png" width="32" alt=""> | [Steel Ingot](ingot_steel.md) | 1 | Common |
+| <img src="../../iconos/ore_steel.png" width="32" alt=""> | [Steel Ore](ore_steel.md) | 1 | Common |
 | <img src="../../iconos/steel_scrap.png" width="32" alt=""> | [Steel Scrap](steel_scrap.md) | 1 | Common |
 | <img src="../../iconos/log_walnut.png" width="32" alt=""> | [Walnut Log](log_walnut.md) | 1 | Common |
 | <img src="../../iconos/plank_walnut.png" width="32" alt=""> | [Walnut Plank](plank_walnut.md) | 1 | Common |

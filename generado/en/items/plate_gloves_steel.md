@@ -16,5 +16,5 @@ _Armor · Common_
 
 ## How to get it
 
-- Can drop as random equipment from [Fire Spider](../creatures/fire_spider.md), [Spider Matriarch](../creatures/spider_matriarch.md)
+- Can drop as random equipment from [Fire Spider](../creatures/fire_spider.md), [Lobizon](../creatures/lobizon.md) (elite), [Spider Matriarch](../creatures/spider_matriarch.md)
 - Crafted at [Smithing](../recipes/smithing.md)

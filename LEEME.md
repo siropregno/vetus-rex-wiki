@@ -41,7 +41,8 @@ del juego a `public/` y achican las capturas de `imagenes/` a WebP.
 | `app/` | Las rutas de Next: una por idioma (`(es)`, `(en)`), el 404, el sitemap y el JSON que usa el navegador (`datos/wiki-*.json`) | Rara vez |
 | `styles/wiki.css` | Todo el estilo: cómo se arman las piezas del juego, su tooltip, los cortes para celular | Sí |
 | `styles/game-ui.css`, `public/game-ui/` | La interfaz del juego (colores, marcos, texturas y fuentes). Los escribe la web: ver "Estilo" | No |
-| `scripts/` | `assets.mjs` (capturas e íconos), `postbuild.mjs` (revisa `out/`), `serve.mjs` (sirve como GitHub Pages), `e2e.mjs` (navegador) | Rara vez |
+| `scripts/` | `assets.mjs` (capturas e íconos), `postbuild.mjs` (revisa `out/`), `serve.mjs` (sirve como GitHub Pages), `e2e.mjs` (navegador), `datos-al-dia.mjs` (si la wiki quedó atrás del juego) | Rara vez |
+| `datos-juego.json` | De qué build del juego salió `generado/` | **No**: lo escribe `npm run eval:datos -- --anotar` |
 | `tests/` | Pruebas de compuerta (vitest) | Sí |
 | `public/` | Logo y banner (los de la web), favicon, `CNAME`, `robots.txt` | Sí |
 
@@ -123,6 +124,20 @@ licencia OFL al lado: **Fira Sans** para el texto y **Alegreya SC** para título
 
 ## Cada vez que cambian los datos
 
+Lo hace solo `.github/workflows/datos.yml`: todos los días mira qué build tienen los jugadores (el
+manifiesto del launcher) y, si la wiki es de otra, exporta ese commit, lo sube a `main` y publica.
+Si faltan páginas que estaban, no publica: para sacar algo a propósito se corre a mano con "Aceptar que
+falten páginas". Necesita estos secretos del repo:
+
+- `GAME_REPO_TOKEN`: lectura de `siropregno/Vetus-Rex`, como el de `vetus-rex-web`. Sin él, falla
+  cuando la wiki queda atrasada.
+- `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` y `R2_BUCKET`: las de `.env.r2`. Sin
+  ellas los datos se actualizan igual y los modelos 3D quedan como estaban.
+
+`npm run eval:datos` dice si la wiki está al día (`datos-juego.json` guarda de qué build salió).
+
+### A mano
+
 Desde el repo del juego, en el commit que tienen los jugadores (no en trabajo sin publicar) y con
 el proyecto ya importado en el editor:
 
@@ -135,8 +150,9 @@ si esta carpeta está en otro lado, se agrega `-- --out=<ruta a esta carpeta>/ge
 Y en esta carpeta:
 
 ```bash
+npm run eval:datos -- --anotar <commit del juego>   # falla si no es el que tienen los jugadores
 npm test && npm run build     # control: el contrato con los datos y los enlaces
-git add -A generado
+git add -A generado datos-juego.json
 git commit -m "Datos de la versión 0.x"
 git push                      # el workflow publica solo
 ```
@@ -258,7 +274,3 @@ Ya configurado: el repo público `siropregno/vetus-rex-wiki`, **Settings > Pages
 Actions** con el dominio `wiki.vetusrex.online` y HTTPS, y en Cloudflare un **CNAME** `wiki` hacia
 `siropregno.github.io` en **Solo DNS** (con la nube naranja GitHub no puede comprobar el dominio ni
 renovar el certificado). `public/CNAME` queda por si alguna vez se publica desde una rama.
-
-Más adelante: que el workflow de releases del juego corra los exportadores, suba los modelos a R2 y
-empuje `generado/` y el manifiesto a este repo solo (necesita un token con permiso de escritura en
-el repo de la wiki y las claves de R2 como secretos de ese repo).
