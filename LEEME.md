@@ -53,6 +53,8 @@ títulos en Alegreya SC. Los colores, marcos, texturas y fuentes son los tokens 
 interfaz del juego, correr `npm run game-ui` en `vetus-rex-web`, que lo escribe acá y en la web.
 
 - Ventana de cuero: el menú, la ficha, las tablas, las recetas y las cajas de la portada.
+- En la portada la imagen va de borde a borde y sin marco, y la ventana de las secciones se le mete encima
+  (`--home-overlap`), igual que en la web.
 - El texto del artículo va directo sobre la página, sin fondo ni borde, como las noticias de la web.
 - Tarjetas y capturas: el borde fino de la galería de la web, con la imagen hasta el borde.
 - El fondo de la página es casi negro (`--page`), bastante más oscuro que las ventanas.

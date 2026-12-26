@@ -22,6 +22,7 @@
 
   --container-xl: min(90vw, 1400px);
   --nav-h: 80px;
+  --home-overlap: 96px; /* portada: cuánto se mete la ventana sobre la imagen */
 
   color-scheme: dark;
 }
@@ -1607,32 +1608,31 @@ kbd {
 
 /* ---------------------------------------------------------------- portada */
 
-/* el cuadro de la entrada, con el marco de las ventanas (el mismo de la web) */
+/* la escena de la entrada, como en la web: de borde a borde y sin marco. Se apaga abajo, detrás de la ventana */
 .home-banner {
   position: relative;
   display: flex;
   align-items: center;
-  width: var(--container-xl);
-  min-height: 420px;
-  margin: 1.5rem auto 0;
-  border: var(--g-window-border);
-  border-image: var(--g-window-frame);
+  min-height: 540px;
 }
-.home-banner-bg {
-  position: absolute;
-  inset: 0;
-  background: url('/banner.webp') center / cover no-repeat;
-}
+.home-banner-bg,
 .home-banner-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(var(--dark), 0.92), rgba(var(--dark), 0.7) 25%, rgba(var(--dark), 0.15) 50%), linear-gradient(0deg, rgba(var(--dark), 0.6), transparent 30%);
+  mask-image: linear-gradient(#000 70%, transparent);
+}
+.home-banner-bg {
+  background: url('/banner.webp') center / cover no-repeat;
+}
+.home-banner-overlay {
+  background: linear-gradient(90deg, rgba(var(--dark), 0.92), rgba(var(--dark), 0.7) 25%, rgba(var(--dark), 0.15) 50%);
 }
 .home-banner-inner {
   position: relative;
   z-index: 1;
-  width: 100%;
-  padding: 0 clamp(1rem, 4vw, 4rem);
+  width: var(--container-xl);
+  margin: 0 auto;
+  padding-bottom: var(--home-overlap);
 }
 .home-banner-content {
   display: flex;
@@ -1663,10 +1663,12 @@ kbd {
   margin-top: 0.4rem;
 }
 
-/* las secciones: una ventana, solo texto */
+/* las secciones: una ventana, solo texto, metida sobre la imagen */
 .separator {
+  position: relative;
+  z-index: 1;
   width: var(--container-xl);
-  margin: 1.5rem auto 0;
+  margin: calc(-1 * var(--home-overlap)) auto 0;
   background: var(--g-window-bg);
   border: var(--g-window-border);
   border-image: var(--g-window-frame);
@@ -1910,7 +1912,7 @@ kbd {
   .separator-inner {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  .home-banner,
+  .home-banner-inner,
   .separator {
     width: calc(100% - 2rem); /* el mismo margen que .layout */
   }
@@ -1927,6 +1929,7 @@ kbd {
      tiene toda la pantalla */
   :root {
     --nav-h: 0px;
+    --home-overlap: 64px;
   }
   .wiki-header {
     position: relative;
@@ -1967,10 +1970,6 @@ kbd {
   }
   .home-banner {
     min-height: 0;
-    margin-top: 1rem;
-  }
-  .separator {
-    margin-top: 1rem;
   }
   .home-banner-overlay {
     background: linear-gradient(0deg, rgba(var(--dark), 0.92), rgba(var(--dark), 0.6) 60%, rgba(var(--dark), 0.3));
