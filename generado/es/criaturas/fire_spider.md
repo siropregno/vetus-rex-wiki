@@ -16,6 +16,8 @@ _Élite_
 |---|---|
 | [Seda de araña](../objetos/spider_silk.md) | ×1–3 |
 | [Colmillo de araña](../objetos/spider_fang.md) | ×1–3 |
+| [Espada de Fuego](../objetos/fire_sword.md) | ×1 |
+| [Arco de Fuego](../objetos/fire_bow.md) | ×1 |
 | Equipo al azar de su nivel | ×1 |
 | Oro | 48–143 o |
 

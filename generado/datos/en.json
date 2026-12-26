@@ -1,4 +1,302 @@
 {
+  "achievements": {
+    "entries": [
+      {
+        "c": [
+          "tiny_forest_spider"
+        ],
+        "group": "Exploration",
+        "id": "zone_dock_road",
+        "kind": "zone",
+        "m": [
+          "craft_flower",
+          "log_walnut",
+          "ore_bronze"
+        ],
+        "max": 4,
+        "name": "Explorer: Dock Road",
+        "of": "dock-road",
+        "points": 10,
+        "text": "Discover everything on the Dock Road.",
+        "title": ""
+      },
+      {
+        "c": [
+          "tiny_forest_spider",
+          "medium_forest_spider"
+        ],
+        "group": "Exploration",
+        "id": "zone_infested_forest",
+        "kind": "zone",
+        "m": [
+          "craft_flower",
+          "log_oak",
+          "ore_iron"
+        ],
+        "max": 5,
+        "name": "Explorer: Infested Forest",
+        "of": "infested-forest",
+        "points": 10,
+        "text": "Discover everything in the Infested Forest.",
+        "title": ""
+      },
+      {
+        "c": [
+          "forest_spider",
+          "spider_matriarch"
+        ],
+        "group": "Exploration",
+        "id": "zone_spider_nest",
+        "kind": "zone",
+        "m": [
+          "log_quebracho",
+          "ore_steel"
+        ],
+        "max": 4,
+        "name": "Explorer: Spider Nest",
+        "of": "spider-nest",
+        "points": 10,
+        "text": "Discover everything in the Spider Nest.",
+        "title": ""
+      },
+      {
+        "c": [
+          "fire_spider"
+        ],
+        "group": "Exploration",
+        "id": "zone_cave_ruins",
+        "kind": "zone",
+        "m": [],
+        "max": 1,
+        "name": "Explorer: Cave Ruins",
+        "of": "cave-ruins",
+        "points": 10,
+        "text": "Discover everything in the Cave Ruins.",
+        "title": ""
+      },
+      {
+        "c": [
+          "pombero",
+          "lobizon"
+        ],
+        "group": "Exploration",
+        "id": "zone_haunted_forest",
+        "kind": "zone",
+        "m": [],
+        "max": 2,
+        "name": "Explorer: Haunted Forest",
+        "of": "haunted-forest",
+        "points": 10,
+        "text": "Discover everything in the Haunted Forest.",
+        "title": ""
+      },
+      {
+        "c": [],
+        "group": "Exploration",
+        "id": "zone_golden_forest",
+        "kind": "zone",
+        "m": [
+          "craft_pumpkin"
+        ],
+        "max": 1,
+        "name": "Explorer: Golden Forest",
+        "of": "golden-forest",
+        "points": 10,
+        "text": "Discover everything in the Golden Forest.",
+        "title": ""
+      },
+      {
+        "group": "Adventure",
+        "id": "first_quest",
+        "kind": "quest",
+        "max": 1,
+        "name": "My First Quest",
+        "of": 1,
+        "points": 10,
+        "text": "Turn in your first quest.",
+        "title": "Adventurer"
+      },
+      {
+        "group": "Adventure",
+        "id": "level_5",
+        "kind": "level",
+        "max": 5,
+        "name": "Level 5",
+        "of": 5,
+        "points": 10,
+        "text": "Reach level 5.",
+        "title": ""
+      },
+      {
+        "group": "Adventure",
+        "id": "level_10",
+        "kind": "level",
+        "max": 10,
+        "name": "Level 10",
+        "of": 10,
+        "points": 25,
+        "text": "Reach level 10.",
+        "title": ""
+      },
+      {
+        "group": "Combat",
+        "id": "matriarch",
+        "kind": "creature",
+        "max": 1,
+        "name": "Slayer: Matriarch",
+        "of": "spider_matriarch",
+        "points": 25,
+        "text": "Defeat the Matriarch.",
+        "title": ""
+      },
+      {
+        "group": "Craftsmanship",
+        "id": "first_craft",
+        "kind": "craft",
+        "max": 1,
+        "name": "Hands at Work",
+        "points": 10,
+        "text": "Craft your first item.",
+        "title": "Craftsman"
+      },
+      {
+        "group": "Craftsmanship",
+        "id": "full_set",
+        "kind": "set",
+        "max": 4,
+        "metals": {
+          "crimson_oath_chestplate_bronze": "bronze",
+          "crimson_oath_chestplate_iron": "iron",
+          "crimson_oath_chestplate_master": "steel",
+          "crimson_oath_chestplate_steel": "steel",
+          "crimson_oath_gauntlets_bronze": "bronze",
+          "crimson_oath_gauntlets_iron": "iron",
+          "crimson_oath_gauntlets_master": "steel",
+          "crimson_oath_gauntlets_steel": "steel",
+          "crimson_oath_leggings_bronze": "bronze",
+          "crimson_oath_leggings_iron": "iron",
+          "crimson_oath_leggings_master": "steel",
+          "crimson_oath_leggings_steel": "steel",
+          "crusader_chestplate": "steel",
+          "crusader_gloves": "steel",
+          "crusader_leggings": "steel",
+          "old_king_chestplate": "steel",
+          "old_king_gauntlets": "steel",
+          "old_king_leggings": "steel",
+          "plate_chestplate_bronze": "bronze",
+          "plate_chestplate_iron": "iron",
+          "plate_chestplate_steel": "steel",
+          "plate_gloves_bronze": "bronze",
+          "plate_gloves_iron": "iron",
+          "plate_gloves_steel": "steel",
+          "plate_helmet_bronze": "bronze",
+          "plate_helmet_iron": "iron",
+          "plate_helmet_steel": "steel",
+          "plate_leggings_bronze": "bronze",
+          "plate_leggings_iron": "iron",
+          "plate_leggings_steel": "steel",
+          "silver_sun_chestplate": "steel",
+          "silver_sun_gloves": "steel",
+          "silver_sun_helmet": "steel",
+          "silver_sun_leggings": "steel"
+        },
+        "name": "Fully Equipped",
+        "points": 25,
+        "text": "Wear all four pieces of the same metal.",
+        "title": ""
+      },
+      {
+        "group": "Craftsmanship",
+        "id": "skill_max",
+        "kind": "skill",
+        "max": 3,
+        "name": "Master",
+        "points": 25,
+        "text": "Raise a skill to its last level.",
+        "title": ""
+      }
+    ],
+    "groups": [
+      {
+        "id": "Exploration",
+        "name": "Exploration"
+      },
+      {
+        "id": "Adventure",
+        "name": "Adventure"
+      },
+      {
+        "id": "Combat",
+        "name": "Combat"
+      },
+      {
+        "id": "Craftsmanship",
+        "name": "Craftsmanship"
+      }
+    ],
+    "tiers": [
+      {
+        "gold": 30,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 2
+          }
+        ],
+        "points": 25
+      },
+      {
+        "gold": 50,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 2
+          }
+        ],
+        "points": 50
+      },
+      {
+        "gold": 70,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 3
+          }
+        ],
+        "points": 75
+      },
+      {
+        "gold": 90,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 3
+          }
+        ],
+        "points": 100
+      },
+      {
+        "gold": 110,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 4
+          }
+        ],
+        "points": 125
+      },
+      {
+        "gold": 150,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 5
+          }
+        ],
+        "points": 150
+      }
+    ]
+  },
   "controls": [
     {
       "actions": [
@@ -60,7 +358,17 @@
         {
           "id": "ping",
           "key": "G",
-          "name": "Ping (Shift: map marker)"
+          "name": "Ping (hold: signals; Shift: map marker)"
+        },
+        {
+          "id": "target_next",
+          "key": "Tab",
+          "name": "Next target (Shift: previous)"
+        },
+        {
+          "id": "mark_target",
+          "key": "U",
+          "name": "Mark target (group signs)"
         }
       ],
       "title": "Combat and camera"
@@ -223,6 +531,18 @@
             "max": 3,
             "min": 1,
             "name": "Spider Fang"
+          },
+          {
+            "item": "fire_sword",
+            "max": 1,
+            "min": 1,
+            "name": "Sword of Fire"
+          },
+          {
+            "item": "fire_bow",
+            "max": 1,
+            "min": 1,
+            "name": "Bow of Fire"
           }
         ],
         "equipment_chance": 1.0,
@@ -300,6 +620,50 @@
         {
           "id": "spider-nest",
           "name": "Spider Nest"
+        }
+      ]
+    },
+    "lobizon": {
+      "elite": {
+        "armor": 0,
+        "damage": 105,
+        "damage_max": 105,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 173,
+        "gold_min": 58,
+        "health": 650,
+        "health_max": 650,
+        "level": 10,
+        "level_max": 10,
+        "powers": [],
+        "rank": "Elite",
+        "speed": 3.0
+      },
+      "id": "lobizon",
+      "name": "Lobizon",
+      "notes": [],
+      "stats": {
+        "armor": 0,
+        "damage": 70,
+        "damage_max": 70,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 32,
+        "gold_min": 11,
+        "health": 130,
+        "health_max": 130,
+        "level": 9,
+        "level_max": 9,
+        "powers": [],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monster",
+      "zones": [
+        {
+          "id": "haunted-forest",
+          "name": "Haunted Forest"
         }
       ]
     },
@@ -382,6 +746,50 @@
         {
           "id": "infested-forest",
           "name": "Infested Forest"
+        }
+      ]
+    },
+    "pombero": {
+      "elite": {
+        "armor": 0,
+        "damage": 143,
+        "damage_max": 143,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 143,
+        "gold_min": 48,
+        "health": 500,
+        "health_max": 500,
+        "level": 8,
+        "level_max": 8,
+        "powers": [],
+        "rank": "Elite",
+        "speed": 3.0
+      },
+      "id": "pombero",
+      "name": "Pombero",
+      "notes": [],
+      "stats": {
+        "armor": 0,
+        "damage": 95,
+        "damage_max": 95,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 26,
+        "gold_min": 9,
+        "health": 100,
+        "health_max": 100,
+        "level": 7,
+        "level_max": 7,
+        "powers": [],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monster",
+      "zones": [
+        {
+          "id": "haunted-forest",
+          "name": "Haunted Forest"
         }
       ]
     },
@@ -570,6 +978,25 @@
       ]
     }
   },
+  "events": [
+    {
+      "every": [
+        8,
+        12
+      ],
+      "from": [
+        12,
+        1
+      ],
+      "id": "santa",
+      "name": "Santa Claus",
+      "text": "Santa Claus crosses the sky on his sleigh every 8 to 12 minutes and drops a gift near you.",
+      "to": [
+        1,
+        6
+      ]
+    }
+  ],
   "items": {
     "bastard_sword_bronze": {
       "description": "A hand-and-a-half sword: a long grip and a longer reach.",
@@ -583,6 +1010,12 @@
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -685,8 +1118,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         },
@@ -720,9 +1171,33 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -764,6 +1239,18 @@
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -860,7 +1347,13 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 10
+          "price": 20
+        },
+        {
+          "kind": "craft",
+          "recipe": "mine_bronze_scrap",
+          "station": "mining",
+          "station_name": "Mining"
         },
         {
           "kind": "salvage",
@@ -944,6 +1437,66 @@
       "type_order": 4,
       "uses": []
     },
+    "fire_bow": {
+      "description": "Taken from the fire spiders of the cave. Its limbs still glow like embers. Shoots from 10 m.",
+      "icon": "iconos/fire_bow.png",
+      "id": "fire_bow",
+      "level": 10,
+      "name": "Bow of Fire",
+      "rarity": "Epic",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        }
+      ],
+      "stats": [
+        "Bow · Two-Handed",
+        "Main Hand",
+        "Damage: 26 - 36",
+        "Attack Speed: Medium",
+        "Range: 10 m",
+        "Level Required: 10",
+        "Dexterity +5",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "fire_sword": {
+      "description": "Taken from the fire spiders of the cave. Its blade still glows like an ember.",
+      "icon": "iconos/fire_sword.png",
+      "id": "fire_sword",
+      "level": 10,
+      "name": "Sword of Fire",
+      "rarity": "Epic",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        }
+      ],
+      "stats": [
+        "One-Handed",
+        "Main Hand",
+        "Damage: 26 - 36",
+        "Attack Speed: Medium",
+        "Range: 1 m",
+        "Level Required: 10",
+        "Strength +5",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
     "hunting_bow_oak": {
       "description": "A plain wooden bow, the kind hunters carry into the woods. Shoots from 10 m.",
       "icon": "iconos/hunting_bow_oak.png",
@@ -967,6 +1520,12 @@
         {
           "creature": "forest_spider",
           "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
           "elite": false,
           "kind": "equipment"
         },
@@ -1009,6 +1568,18 @@
           "creature": "forest_spider",
           "creature_name": "Big Forest Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1448,7 +2019,13 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 18
+          "price": 36
+        },
+        {
+          "kind": "craft",
+          "recipe": "mine_iron_scrap",
+          "station": "mining",
+          "station_name": "Mining"
         },
         {
           "kind": "salvage",
@@ -1557,6 +2134,12 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "smith_light_axe_iron",
           "station": "smithing",
@@ -1595,6 +2178,18 @@
           "creature": "forest_spider",
           "creature_name": "Big Forest Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1729,8 +2324,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         },
@@ -1764,9 +2377,33 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1808,6 +2445,18 @@
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1935,6 +2584,12 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "smith_long_sword_iron",
           "station": "smithing",
@@ -1973,6 +2628,18 @@
           "creature": "forest_spider",
           "creature_name": "Big Forest Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2029,6 +2696,96 @@
           "kind": "quest",
           "quest": "quest_lobbe_matriarch",
           "quest_name": "Matriarch"
+        }
+      ]
+    },
+    "ore_bronze": {
+      "description": "A lump of bronze ore broken off a rock. Mining smelts it into bronze scrap.",
+      "icon": "iconos/ore_bronze.png",
+      "id": "ore_bronze",
+      "level": 1,
+      "name": "Bronze Ore",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "dock-road",
+          "zone_name": "Dock Road"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "mine_bronze_scrap",
+          "result": "bronze_scrap",
+          "result_name": "Bronze Scrap",
+          "station": "mining",
+          "station_name": "Mining"
+        }
+      ]
+    },
+    "ore_iron": {
+      "description": "A lump of iron ore broken off a rock. Mining smelts it into iron scrap.",
+      "icon": "iconos/ore_iron.png",
+      "id": "ore_iron",
+      "level": 1,
+      "name": "Iron Ore",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "infested-forest",
+          "zone_name": "Infested Forest"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "mine_iron_scrap",
+          "result": "iron_scrap",
+          "result_name": "Iron Scrap",
+          "station": "mining",
+          "station_name": "Mining"
+        }
+      ]
+    },
+    "ore_steel": {
+      "description": "A lump of steel ore broken off a rock. Mining smelts it into steel scrap.",
+      "icon": "iconos/ore_steel.png",
+      "id": "ore_steel",
+      "level": 1,
+      "name": "Steel Ore",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "spider-nest",
+          "zone_name": "Spider Nest"
+        }
+      ],
+      "stats": [
+        "Weight: 0.5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "mine_steel_scrap",
+          "result": "steel_scrap",
+          "result_name": "Steel Scrap",
+          "station": "mining",
+          "station_name": "Mining"
         }
       ]
     },
@@ -2215,7 +2972,7 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 70
+          "price": 80
         },
         {
           "kind": "craft",
@@ -2250,8 +3007,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         },
@@ -2291,6 +3066,12 @@
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2359,7 +3140,7 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 25
+          "price": 40
         },
         {
           "kind": "craft",
@@ -2394,8 +3175,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         },
@@ -2435,6 +3234,12 @@
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2503,7 +3308,7 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 30
+          "price": 40
         },
         {
           "kind": "craft",
@@ -2538,8 +3343,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         },
@@ -2579,6 +3402,12 @@
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2647,7 +3476,7 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 55
+          "price": 60
         },
         {
           "kind": "craft",
@@ -2682,8 +3511,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         },
@@ -2726,6 +3573,12 @@
           "kind": "equipment"
         },
         {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
@@ -2758,9 +3611,33 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2805,6 +3682,18 @@
           "kind": "equipment"
         },
         {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
@@ -2846,8 +3735,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         },
@@ -3196,6 +4103,12 @@
           "quest": ""
         },
         {
+          "kind": "craft",
+          "recipe": "mine_steel_scrap",
+          "station": "mining",
+          "station_name": "Mining"
+        },
+        {
           "kind": "salvage",
           "material": "Steel"
         }
@@ -3228,6 +4141,12 @@
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3380,6 +4299,18 @@
           "kind": "equipment"
         },
         {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
@@ -3412,8 +4343,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         }
@@ -3444,8 +4393,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
           "elite": false,
           "kind": "equipment"
         },
@@ -3479,9 +4446,33 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3523,6 +4514,18 @@
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3632,6 +4635,12 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "carp_wooden_staff_quebracho",
           "station": "carpentry",
@@ -3725,16 +4734,16 @@
       "name": "Andren",
       "quests": [
         {
+          "id": "quest_aranas_01",
+          "title": "Going cheap"
+        },
+        {
           "id": "quest_flores_01",
           "title": "Herbs for the road"
         },
         {
           "id": "quest_pocion_01",
           "title": "A brew for the wounds"
-        },
-        {
-          "id": "quest_aranas_01",
-          "title": "Going cheap"
         }
       ],
       "role": "Fisherman",
@@ -3767,22 +4776,22 @@
         {
           "id": "plate_helmet_bronze",
           "name": "Plate Helmet (bronze)",
-          "price": 30
+          "price": 40
         },
         {
           "id": "plate_chestplate_bronze",
           "name": "Plate Chestplate (bronze)",
-          "price": 70
+          "price": 80
         },
         {
           "id": "plate_gloves_bronze",
           "name": "Plate Gloves (bronze)",
-          "price": 25
+          "price": 40
         },
         {
           "id": "plate_leggings_bronze",
           "name": "Plate Leggings (bronze)",
-          "price": 55
+          "price": 60
         },
         {
           "id": "plate_helmet_iron",
@@ -3817,12 +4826,12 @@
         {
           "id": "bronze_scrap",
           "name": "Bronze Scrap",
-          "price": 10
+          "price": 20
         },
         {
           "id": "iron_scrap",
           "name": "Iron Scrap",
-          "price": 18
+          "price": 36
         }
       ]
     }
@@ -3855,14 +4864,14 @@
           "text": "Kill tiny spiders to get their fangs"
         }
       ],
-      "order": 3,
+      "order": 1,
       "required_level": 1,
       "title": "Going cheap",
       "xp": 110
     },
     "quest_flores_01": {
       "choices": [],
-      "description": "Before you go anywhere, listen to an old man: out here nobody heals you for free. White daisies grow along the road by the dock. Pick five of them and come back to me. Keep them, though... you'll need them.",
+      "description": "Before you go any further, listen to an old man: out here nobody heals you for free. White daisies grow along the road by the dock. Pick five of them and come back to me. Keep them, though... you'll need them.",
       "gold": 0,
       "id": "quest_flores_01",
       "items": [],
@@ -3874,7 +4883,7 @@
           "text": "Pick white daisies along the dock road"
         }
       ],
-      "order": 1,
+      "order": 2,
       "required_level": 1,
       "title": "Herbs for the road",
       "xp": 30
@@ -3898,7 +4907,7 @@
           "name": "Bow of Redemption"
         }
       ],
-      "description": "Welcome, warrior. If you want to prove your strength and skill, you must defeat the Spider Matriarch and bring me the trophy of her fall.",
+      "description": "Welcome, warrior. If you want to prove your strength and skill, you must defeat the Spider Matriarch and bring me the trophy of her fall. Listen well: when she marks a circle around her, get out of it, because a moment later she slams the ground. Right after, she is stuck in her web for a few seconds: that is when to hit her hardest, and stunning her while she winds up stops the slam. Twice in the fight she lays egg sacs: break them before they hatch, fire works best. Once she is badly hurt she spits webs: step out of the mark or you won't be able to move. Don't go alone.",
       "gold": 150,
       "id": "quest_lobbe_matriarch",
       "items": [],
@@ -3929,7 +4938,7 @@
           "text": "Brew a Regeneration Potion"
         }
       ],
-      "order": 2,
+      "order": 3,
       "required_level": 1,
       "title": "A brew for the wounds",
       "xp": 40
@@ -4127,6 +5136,54 @@
           "result_name": "Recurve Bow (quebracho)",
           "result_quantity": 1,
           "seconds": 60
+        }
+      ]
+    },
+    "mining": {
+      "id": "mining",
+      "name": "Mining",
+      "recipes": [
+        {
+          "id": "mine_bronze_scrap",
+          "ingredients": [
+            {
+              "id": "ore_bronze",
+              "name": "Bronze Ore",
+              "quantity": 1
+            }
+          ],
+          "result": "bronze_scrap",
+          "result_name": "Bronze Scrap",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "mine_iron_scrap",
+          "ingredients": [
+            {
+              "id": "ore_iron",
+              "name": "Iron Ore",
+              "quantity": 1
+            }
+          ],
+          "result": "iron_scrap",
+          "result_name": "Iron Scrap",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "mine_steel_scrap",
+          "ingredients": [
+            {
+              "id": "ore_steel",
+              "name": "Steel Ore",
+              "quantity": 1
+            }
+          ],
+          "result": "steel_scrap",
+          "result_name": "Steel Scrap",
+          "result_quantity": 1,
+          "seconds": 30
         }
       ]
     },
@@ -4678,6 +5735,10 @@
         {
           "id": "log_walnut",
           "name": "Walnut Log"
+        },
+        {
+          "id": "ore_bronze",
+          "name": "Bronze Ore"
         }
       ],
       "name": "Dock Road"
@@ -4692,6 +5753,21 @@
         }
       ],
       "name": "Golden Forest"
+    },
+    "haunted-forest": {
+      "creatures": [
+        {
+          "id": "pombero",
+          "name": "Pombero"
+        },
+        {
+          "id": "lobizon",
+          "name": "Lobizon"
+        }
+      ],
+      "id": "haunted-forest",
+      "materials": [],
+      "name": "Haunted Forest"
     },
     "infested-forest": {
       "creatures": [
@@ -4713,6 +5789,10 @@
         {
           "id": "log_oak",
           "name": "Oak Log"
+        },
+        {
+          "id": "ore_iron",
+          "name": "Iron Ore"
         }
       ],
       "name": "Infested Forest"
@@ -4733,6 +5813,10 @@
         {
           "id": "log_quebracho",
           "name": "Quebracho Log"
+        },
+        {
+          "id": "ore_steel",
+          "name": "Steel Ore"
         }
       ],
       "name": "Spider Nest"

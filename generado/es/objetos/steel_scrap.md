@@ -13,6 +13,7 @@ _Material · Común_
 ## Cómo se consigue
 
 - Cae de [Araña matriarca](../criaturas/spider_matriarch.md)
+- Se fabrica en [Minería](../recetas/mining.md)
 - Desguazando equipo de acero en la Herrería
 
 ## Se usa en

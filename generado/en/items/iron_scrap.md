@@ -12,7 +12,8 @@ _Material · Common_
 
 ## How to get it
 
-- Sold by [Nivo](../characters/nivo.md) for 18 g
+- Sold by [Nivo](../characters/nivo.md) for 36 g
+- Crafted at [Mining](../recipes/mining.md)
 - Salvaging iron gear at the smithy
 
 ## Used in

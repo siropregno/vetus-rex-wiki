@@ -2,7 +2,7 @@
 
 **Given by:** [Andren](../characters/andren.md) · **Required level:** 1
 
-> Before you go anywhere, listen to an old man: out here nobody heals you for free. White daisies grow along the road by the dock. Pick five of them and come back to me. Keep them, though... you'll need them.
+> Before you go any further, listen to an old man: out here nobody heals you for free. White daisies grow along the road by the dock. Pick five of them and come back to me. Keep them, though... you'll need them.
 
 ## Objectives
 

@@ -9,3 +9,4 @@
 
 - [White Daisy](../items/craft_flower.md)
 - [Oak Log](../items/log_oak.md)
+- [Iron Ore](../items/ore_iron.md)

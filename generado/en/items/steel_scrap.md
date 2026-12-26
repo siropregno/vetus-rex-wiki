@@ -13,6 +13,7 @@ _Material · Common_
 ## How to get it
 
 - Drops from [Spider Matriarch](../creatures/spider_matriarch.md)
+- Crafted at [Mining](../recipes/mining.md)
 - Salvaging steel gear at the smithy
 
 ## Used in

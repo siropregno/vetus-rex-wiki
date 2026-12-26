@@ -1,4 +1,302 @@
 {
+  "achievements": {
+    "entries": [
+      {
+        "c": [
+          "tiny_forest_spider"
+        ],
+        "group": "Exploration",
+        "id": "zone_dock_road",
+        "kind": "zone",
+        "m": [
+          "craft_flower",
+          "log_walnut",
+          "ore_bronze"
+        ],
+        "max": 4,
+        "name": "Explorador: Camino del muelle",
+        "of": "dock-road",
+        "points": 10,
+        "text": "Descubrir todo en el Camino del muelle.",
+        "title": ""
+      },
+      {
+        "c": [
+          "tiny_forest_spider",
+          "medium_forest_spider"
+        ],
+        "group": "Exploration",
+        "id": "zone_infested_forest",
+        "kind": "zone",
+        "m": [
+          "craft_flower",
+          "log_oak",
+          "ore_iron"
+        ],
+        "max": 5,
+        "name": "Explorador: Bosque infestado",
+        "of": "infested-forest",
+        "points": 10,
+        "text": "Descubrir todo en el Bosque infestado.",
+        "title": ""
+      },
+      {
+        "c": [
+          "forest_spider",
+          "spider_matriarch"
+        ],
+        "group": "Exploration",
+        "id": "zone_spider_nest",
+        "kind": "zone",
+        "m": [
+          "log_quebracho",
+          "ore_steel"
+        ],
+        "max": 4,
+        "name": "Explorador: Nido de arañas",
+        "of": "spider-nest",
+        "points": 10,
+        "text": "Descubrir todo en el Nido de arañas.",
+        "title": ""
+      },
+      {
+        "c": [
+          "fire_spider"
+        ],
+        "group": "Exploration",
+        "id": "zone_cave_ruins",
+        "kind": "zone",
+        "m": [],
+        "max": 1,
+        "name": "Explorador: Ruinas de la Cueva",
+        "of": "cave-ruins",
+        "points": 10,
+        "text": "Descubrir todo en las Ruinas de la Cueva.",
+        "title": ""
+      },
+      {
+        "c": [
+          "pombero",
+          "lobizon"
+        ],
+        "group": "Exploration",
+        "id": "zone_haunted_forest",
+        "kind": "zone",
+        "m": [],
+        "max": 2,
+        "name": "Explorador: Bosque embrujado",
+        "of": "haunted-forest",
+        "points": 10,
+        "text": "Descubrir todo en el Bosque embrujado.",
+        "title": ""
+      },
+      {
+        "c": [],
+        "group": "Exploration",
+        "id": "zone_golden_forest",
+        "kind": "zone",
+        "m": [
+          "craft_pumpkin"
+        ],
+        "max": 1,
+        "name": "Explorador: Bosque Dorado",
+        "of": "golden-forest",
+        "points": 10,
+        "text": "Descubrir todo en el Bosque Dorado.",
+        "title": ""
+      },
+      {
+        "group": "Adventure",
+        "id": "first_quest",
+        "kind": "quest",
+        "max": 1,
+        "name": "Mi primera misión",
+        "of": 1,
+        "points": 10,
+        "text": "Entregar la primera misión.",
+        "title": "Aventurero"
+      },
+      {
+        "group": "Adventure",
+        "id": "level_5",
+        "kind": "level",
+        "max": 5,
+        "name": "Nivel 5",
+        "of": 5,
+        "points": 10,
+        "text": "Llegar a nivel 5.",
+        "title": ""
+      },
+      {
+        "group": "Adventure",
+        "id": "level_10",
+        "kind": "level",
+        "max": 10,
+        "name": "Nivel 10",
+        "of": 10,
+        "points": 25,
+        "text": "Llegar a nivel 10.",
+        "title": ""
+      },
+      {
+        "group": "Combat",
+        "id": "matriarch",
+        "kind": "creature",
+        "max": 1,
+        "name": "Asesino: Matriarca",
+        "of": "spider_matriarch",
+        "points": 25,
+        "text": "Vencer a la Matriarca.",
+        "title": ""
+      },
+      {
+        "group": "Craftsmanship",
+        "id": "first_craft",
+        "kind": "craft",
+        "max": 1,
+        "name": "Manos a la obra",
+        "points": 10,
+        "text": "Fabricar el primer objeto.",
+        "title": "Artesano"
+      },
+      {
+        "group": "Craftsmanship",
+        "id": "full_set",
+        "kind": "set",
+        "max": 4,
+        "metals": {
+          "crimson_oath_chestplate_bronze": "bronze",
+          "crimson_oath_chestplate_iron": "iron",
+          "crimson_oath_chestplate_master": "steel",
+          "crimson_oath_chestplate_steel": "steel",
+          "crimson_oath_gauntlets_bronze": "bronze",
+          "crimson_oath_gauntlets_iron": "iron",
+          "crimson_oath_gauntlets_master": "steel",
+          "crimson_oath_gauntlets_steel": "steel",
+          "crimson_oath_leggings_bronze": "bronze",
+          "crimson_oath_leggings_iron": "iron",
+          "crimson_oath_leggings_master": "steel",
+          "crimson_oath_leggings_steel": "steel",
+          "crusader_chestplate": "steel",
+          "crusader_gloves": "steel",
+          "crusader_leggings": "steel",
+          "old_king_chestplate": "steel",
+          "old_king_gauntlets": "steel",
+          "old_king_leggings": "steel",
+          "plate_chestplate_bronze": "bronze",
+          "plate_chestplate_iron": "iron",
+          "plate_chestplate_steel": "steel",
+          "plate_gloves_bronze": "bronze",
+          "plate_gloves_iron": "iron",
+          "plate_gloves_steel": "steel",
+          "plate_helmet_bronze": "bronze",
+          "plate_helmet_iron": "iron",
+          "plate_helmet_steel": "steel",
+          "plate_leggings_bronze": "bronze",
+          "plate_leggings_iron": "iron",
+          "plate_leggings_steel": "steel",
+          "silver_sun_chestplate": "steel",
+          "silver_sun_gloves": "steel",
+          "silver_sun_helmet": "steel",
+          "silver_sun_leggings": "steel"
+        },
+        "name": "Equipado",
+        "points": 25,
+        "text": "Vestir las cuatro piezas del mismo metal.",
+        "title": ""
+      },
+      {
+        "group": "Craftsmanship",
+        "id": "skill_max",
+        "kind": "skill",
+        "max": 3,
+        "name": "Maestro",
+        "points": 25,
+        "text": "Llevar una habilidad a su último nivel.",
+        "title": ""
+      }
+    ],
+    "groups": [
+      {
+        "id": "Exploration",
+        "name": "Exploración"
+      },
+      {
+        "id": "Adventure",
+        "name": "Aventura"
+      },
+      {
+        "id": "Combat",
+        "name": "Combate"
+      },
+      {
+        "id": "Craftsmanship",
+        "name": "Oficio"
+      }
+    ],
+    "tiers": [
+      {
+        "gold": 30,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 2
+          }
+        ],
+        "points": 25
+      },
+      {
+        "gold": 50,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 2
+          }
+        ],
+        "points": 50
+      },
+      {
+        "gold": 70,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 3
+          }
+        ],
+        "points": 75
+      },
+      {
+        "gold": 90,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 3
+          }
+        ],
+        "points": 100
+      },
+      {
+        "gold": 110,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 4
+          }
+        ],
+        "points": 125
+      },
+      {
+        "gold": 150,
+        "items": [
+          {
+            "id": "regeneration_potion",
+            "q": 5
+          }
+        ],
+        "points": 150
+      }
+    ]
+  },
   "controls": [
     {
       "actions": [
@@ -60,7 +358,17 @@
         {
           "id": "ping",
           "key": "G",
-          "name": "Ping (Shift: marcador de mapa)"
+          "name": "Ping (mantener: señales; Shift: marcador de mapa)"
+        },
+        {
+          "id": "target_next",
+          "key": "Tab",
+          "name": "Objetivo siguiente (Shift: el anterior)"
+        },
+        {
+          "id": "mark_target",
+          "key": "U",
+          "name": "Marcar objetivo (señales de grupo)"
         }
       ],
       "title": "Combate y cámara"
@@ -223,6 +531,18 @@
             "max": 3,
             "min": 1,
             "name": "Colmillo de araña"
+          },
+          {
+            "item": "fire_sword",
+            "max": 1,
+            "min": 1,
+            "name": "Espada de Fuego"
+          },
+          {
+            "item": "fire_bow",
+            "max": 1,
+            "min": 1,
+            "name": "Arco de Fuego"
           }
         ],
         "equipment_chance": 1.0,
@@ -300,6 +620,50 @@
         {
           "id": "spider-nest",
           "name": "Nido de arañas"
+        }
+      ]
+    },
+    "lobizon": {
+      "elite": {
+        "armor": 0,
+        "damage": 105,
+        "damage_max": 105,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 173,
+        "gold_min": 58,
+        "health": 650,
+        "health_max": 650,
+        "level": 10,
+        "level_max": 10,
+        "powers": [],
+        "rank": "Élite",
+        "speed": 3.0
+      },
+      "id": "lobizon",
+      "name": "Lobizón",
+      "notes": [],
+      "stats": {
+        "armor": 0,
+        "damage": 70,
+        "damage_max": 70,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 32,
+        "gold_min": 11,
+        "health": 130,
+        "health_max": 130,
+        "level": 9,
+        "level_max": 9,
+        "powers": [],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monstruo",
+      "zones": [
+        {
+          "id": "haunted-forest",
+          "name": "Bosque embrujado"
         }
       ]
     },
@@ -382,6 +746,50 @@
         {
           "id": "infested-forest",
           "name": "Bosque infestado"
+        }
+      ]
+    },
+    "pombero": {
+      "elite": {
+        "armor": 0,
+        "damage": 143,
+        "damage_max": 143,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 143,
+        "gold_min": 48,
+        "health": 500,
+        "health_max": 500,
+        "level": 8,
+        "level_max": 8,
+        "powers": [],
+        "rank": "Élite",
+        "speed": 3.0
+      },
+      "id": "pombero",
+      "name": "Pombero",
+      "notes": [],
+      "stats": {
+        "armor": 0,
+        "damage": 95,
+        "damage_max": 95,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 26,
+        "gold_min": 9,
+        "health": 100,
+        "health_max": 100,
+        "level": 7,
+        "level_max": 7,
+        "powers": [],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monstruo",
+      "zones": [
+        {
+          "id": "haunted-forest",
+          "name": "Bosque embrujado"
         }
       ]
     },
@@ -570,6 +978,25 @@
       ]
     }
   },
+  "events": [
+    {
+      "every": [
+        8,
+        12
+      ],
+      "from": [
+        12,
+        1
+      ],
+      "id": "santa",
+      "name": "Papá Noel",
+      "text": "Papá Noel cruza el cielo en su trineo cada 8 a 12 minutos y deja caer un regalo cerca de ti.",
+      "to": [
+        1,
+        6
+      ]
+    }
+  ],
   "items": {
     "bastard_sword_bronze": {
       "description": "Una espada de mano y media: empuñadura larga y rango más largo.",
@@ -583,6 +1010,12 @@
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -685,8 +1118,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         },
@@ -720,9 +1171,33 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -764,6 +1239,18 @@
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -860,7 +1347,13 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 10
+          "price": 20
+        },
+        {
+          "kind": "craft",
+          "recipe": "mine_bronze_scrap",
+          "station": "mining",
+          "station_name": "Minería"
         },
         {
           "kind": "salvage",
@@ -944,6 +1437,66 @@
       "type_order": 4,
       "uses": []
     },
+    "fire_bow": {
+      "description": "Arrancado a las arañas de fuego de la cueva. Sus palas todavía brillan como brasas. Tira desde 10 m.",
+      "icon": "iconos/fire_bow.png",
+      "id": "fire_bow",
+      "level": 10,
+      "name": "Arco de Fuego",
+      "rarity": "Épico",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        }
+      ],
+      "stats": [
+        "Arco · Dos manos",
+        "Mano principal",
+        "Daño: 26 - 36",
+        "Velocidad de ataque: Media",
+        "Rango: 10 m",
+        "Nivel requerido: 10",
+        "Destreza +5",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "fire_sword": {
+      "description": "Arrancada a las arañas de fuego de la cueva. Su hoja todavía brilla como una brasa.",
+      "icon": "iconos/fire_sword.png",
+      "id": "fire_sword",
+      "level": 10,
+      "name": "Espada de Fuego",
+      "rarity": "Épico",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "drop",
+          "quest": ""
+        }
+      ],
+      "stats": [
+        "Una mano",
+        "Mano principal",
+        "Daño: 26 - 36",
+        "Velocidad de ataque: Media",
+        "Rango: 1 m",
+        "Nivel requerido: 10",
+        "Fuerza +5",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
     "hunting_bow_oak": {
       "description": "Un arco simple de madera, de los que llevan los cazadores al bosque. Tira desde 10 m.",
       "icon": "iconos/hunting_bow_oak.png",
@@ -967,6 +1520,12 @@
         {
           "creature": "forest_spider",
           "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
           "elite": false,
           "kind": "equipment"
         },
@@ -1009,6 +1568,18 @@
           "creature": "forest_spider",
           "creature_name": "Araña grande del bosque",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1448,7 +2019,13 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 18
+          "price": 36
+        },
+        {
+          "kind": "craft",
+          "recipe": "mine_iron_scrap",
+          "station": "mining",
+          "station_name": "Minería"
         },
         {
           "kind": "salvage",
@@ -1557,6 +2134,12 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "smith_light_axe_iron",
           "station": "smithing",
@@ -1595,6 +2178,18 @@
           "creature": "forest_spider",
           "creature_name": "Araña grande del bosque",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1729,8 +2324,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         },
@@ -1764,9 +2377,33 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1808,6 +2445,18 @@
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1935,6 +2584,12 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "smith_long_sword_iron",
           "station": "smithing",
@@ -1973,6 +2628,18 @@
           "creature": "forest_spider",
           "creature_name": "Araña grande del bosque",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2029,6 +2696,96 @@
           "kind": "quest",
           "quest": "quest_lobbe_matriarch",
           "quest_name": "Matriarca"
+        }
+      ]
+    },
+    "ore_bronze": {
+      "description": "Un trozo de mineral de bronce sacado de una roca. En la Minería se funde en trozos de bronce.",
+      "icon": "iconos/ore_bronze.png",
+      "id": "ore_bronze",
+      "level": 1,
+      "name": "Mineral de bronce",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "dock-road",
+          "zone_name": "Camino del muelle"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "mine_bronze_scrap",
+          "result": "bronze_scrap",
+          "result_name": "Trozo de bronce",
+          "station": "mining",
+          "station_name": "Minería"
+        }
+      ]
+    },
+    "ore_iron": {
+      "description": "Un trozo de mineral de hierro sacado de una roca. En la Minería se funde en trozos de hierro.",
+      "icon": "iconos/ore_iron.png",
+      "id": "ore_iron",
+      "level": 1,
+      "name": "Mineral de hierro",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "infested-forest",
+          "zone_name": "Bosque infestado"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "mine_iron_scrap",
+          "result": "iron_scrap",
+          "result_name": "Trozo de hierro",
+          "station": "mining",
+          "station_name": "Minería"
+        }
+      ]
+    },
+    "ore_steel": {
+      "description": "Un trozo de mineral de acero sacado de una roca. En la Minería se funde en trozos de acero.",
+      "icon": "iconos/ore_steel.png",
+      "id": "ore_steel",
+      "level": 1,
+      "name": "Mineral de acero",
+      "rarity": "Común",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "spider-nest",
+          "zone_name": "Nido de arañas"
+        }
+      ],
+      "stats": [
+        "Peso: 0,5 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "mine_steel_scrap",
+          "result": "steel_scrap",
+          "result_name": "Trozo de acero",
+          "station": "mining",
+          "station_name": "Minería"
         }
       ]
     },
@@ -2215,7 +2972,7 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 70
+          "price": 80
         },
         {
           "kind": "craft",
@@ -2250,8 +3007,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         },
@@ -2291,6 +3066,12 @@
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2359,7 +3140,7 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 25
+          "price": 40
         },
         {
           "kind": "craft",
@@ -2394,8 +3175,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         },
@@ -2435,6 +3234,12 @@
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2503,7 +3308,7 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 30
+          "price": 40
         },
         {
           "kind": "craft",
@@ -2538,8 +3343,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         },
@@ -2579,6 +3402,12 @@
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2647,7 +3476,7 @@
           "kind": "shop",
           "npc": "nivo",
           "npc_name": "Nivo",
-          "price": 55
+          "price": 60
         },
         {
           "kind": "craft",
@@ -2682,8 +3511,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         },
@@ -2726,6 +3573,12 @@
           "kind": "equipment"
         },
         {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
@@ -2758,9 +3611,33 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2805,6 +3682,18 @@
           "kind": "equipment"
         },
         {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
@@ -2846,8 +3735,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         },
@@ -3196,6 +4103,12 @@
           "quest": ""
         },
         {
+          "kind": "craft",
+          "recipe": "mine_steel_scrap",
+          "station": "mining",
+          "station_name": "Minería"
+        },
+        {
           "kind": "salvage",
           "material": "Acero"
         }
@@ -3228,6 +4141,12 @@
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3380,6 +4299,18 @@
           "kind": "equipment"
         },
         {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
@@ -3412,8 +4343,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         }
@@ -3444,8 +4393,26 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
           "elite": false,
           "kind": "equipment"
         },
@@ -3479,9 +4446,33 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3523,6 +4514,18 @@
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3632,6 +4635,12 @@
           "kind": "equipment"
         },
         {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "carp_wooden_staff_quebracho",
           "station": "carpentry",
@@ -3725,16 +4734,16 @@
       "name": "Andren",
       "quests": [
         {
+          "id": "quest_aranas_01",
+          "title": "A lo barato"
+        },
+        {
           "id": "quest_flores_01",
           "title": "Hierbas para el camino"
         },
         {
           "id": "quest_pocion_01",
           "title": "Un brebaje para las heridas"
-        },
-        {
-          "id": "quest_aranas_01",
-          "title": "A lo barato"
         }
       ],
       "role": "Pescador",
@@ -3767,22 +4776,22 @@
         {
           "id": "plate_helmet_bronze",
           "name": "Yelmo de placas (bronce)",
-          "price": 30
+          "price": 40
         },
         {
           "id": "plate_chestplate_bronze",
           "name": "Peto de placas (bronce)",
-          "price": 70
+          "price": 80
         },
         {
           "id": "plate_gloves_bronze",
           "name": "Guantes de placas (bronce)",
-          "price": 25
+          "price": 40
         },
         {
           "id": "plate_leggings_bronze",
           "name": "Perneras de placas (bronce)",
-          "price": 55
+          "price": 60
         },
         {
           "id": "plate_helmet_iron",
@@ -3817,12 +4826,12 @@
         {
           "id": "bronze_scrap",
           "name": "Trozo de bronce",
-          "price": 10
+          "price": 20
         },
         {
           "id": "iron_scrap",
           "name": "Trozo de hierro",
-          "price": 18
+          "price": 36
         }
       ]
     }
@@ -3855,14 +4864,14 @@
           "text": "Matar arañas diminutas para obtener colmillos"
         }
       ],
-      "order": 3,
+      "order": 1,
       "required_level": 1,
       "title": "A lo barato",
       "xp": 110
     },
     "quest_flores_01": {
       "choices": [],
-      "description": "Antes de ir a cualquier lado, hazle caso a un viejo: aquí afuera nadie te cura gratis. Junto al camino del muelle crecen margaritas blancas. Recoge cinco y vuelve conmigo. Eso sí, guárdalas... las vas a necesitar.",
+      "description": "Antes de seguir, hazle caso a un viejo: aquí afuera nadie te cura gratis. Junto al camino del muelle crecen margaritas blancas. Recoge cinco y vuelve conmigo. Eso sí, guárdalas... las vas a necesitar.",
       "gold": 0,
       "id": "quest_flores_01",
       "items": [],
@@ -3874,7 +4883,7 @@
           "text": "Recoger margaritas blancas junto al camino del muelle"
         }
       ],
-      "order": 1,
+      "order": 2,
       "required_level": 1,
       "title": "Hierbas para el camino",
       "xp": 30
@@ -3898,7 +4907,7 @@
           "name": "Arco de Redención"
         }
       ],
-      "description": "Bienvenido, guerrero, si quieres demostrar tu fortaleza y destreza, deberás derrotar a la Araña Matriarca y traerme el trofeo de su caída.",
+      "description": "Bienvenido, guerrero, si quieres demostrar tu fortaleza y destreza, deberás derrotar a la Araña Matriarca y traerme el trofeo de su caída. Escucha bien: cuando marque un círculo a su alrededor, sal de él, porque un momento después golpea el suelo. Justo después queda atrapada en su tela unos segundos: ese es el momento de pegarle con todo, y aturdirla mientras se prepara corta el golpe. Dos veces en la pelea pone sacos de huevos: rómpelos antes de que eclosionen, el fuego es lo mejor. Cuando ya está muy herida escupe telarañas: sal de la marca o no podrás moverte. No vayas sin compañía.",
       "gold": 150,
       "id": "quest_lobbe_matriarch",
       "items": [],
@@ -3929,7 +4938,7 @@
           "text": "Preparar una Poción de regeneración"
         }
       ],
-      "order": 2,
+      "order": 3,
       "required_level": 1,
       "title": "Un brebaje para las heridas",
       "xp": 40
@@ -4127,6 +5136,54 @@
           "result_name": "Arco recurvado (quebracho)",
           "result_quantity": 1,
           "seconds": 60
+        }
+      ]
+    },
+    "mining": {
+      "id": "mining",
+      "name": "Minería",
+      "recipes": [
+        {
+          "id": "mine_bronze_scrap",
+          "ingredients": [
+            {
+              "id": "ore_bronze",
+              "name": "Mineral de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "bronze_scrap",
+          "result_name": "Trozo de bronce",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "mine_iron_scrap",
+          "ingredients": [
+            {
+              "id": "ore_iron",
+              "name": "Mineral de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "iron_scrap",
+          "result_name": "Trozo de hierro",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "mine_steel_scrap",
+          "ingredients": [
+            {
+              "id": "ore_steel",
+              "name": "Mineral de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "steel_scrap",
+          "result_name": "Trozo de acero",
+          "result_quantity": 1,
+          "seconds": 30
         }
       ]
     },
@@ -4678,6 +5735,10 @@
         {
           "id": "log_walnut",
           "name": "Tronco de nogal"
+        },
+        {
+          "id": "ore_bronze",
+          "name": "Mineral de bronce"
         }
       ],
       "name": "Camino del muelle"
@@ -4692,6 +5753,21 @@
         }
       ],
       "name": "Bosque Dorado"
+    },
+    "haunted-forest": {
+      "creatures": [
+        {
+          "id": "pombero",
+          "name": "Pombero"
+        },
+        {
+          "id": "lobizon",
+          "name": "Lobizón"
+        }
+      ],
+      "id": "haunted-forest",
+      "materials": [],
+      "name": "Bosque embrujado"
     },
     "infested-forest": {
       "creatures": [
@@ -4713,6 +5789,10 @@
         {
           "id": "log_oak",
           "name": "Tronco de roble"
+        },
+        {
+          "id": "ore_iron",
+          "name": "Mineral de hierro"
         }
       ],
       "name": "Bosque infestado"
@@ -4733,6 +5813,10 @@
         {
           "id": "log_quebracho",
           "name": "Tronco de quebracho"
+        },
+        {
+          "id": "ore_steel",
+          "name": "Mineral de acero"
         }
       ],
       "name": "Nido de arañas"
