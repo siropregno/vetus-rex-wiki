@@ -104,6 +104,12 @@ describe('la interfaz del juego', () => {
     }
   })
 
+  it('la portada: la imagen va sin marco y la ventana de las secciones se le mete encima', () => {
+    expect(rule('.home-banner')).not.toMatch(/border|box-shadow|width/)
+    expect(rule('.separator')).toContain('margin: calc(-1 * var(--home-overlap)) auto 0')
+    expect(rule('.home-banner-inner')).toContain('var(--home-overlap)') // para no tapar los botones
+  })
+
   it('el texto del artículo va directo sobre la página, sin fondo ni borde', () => {
     for (const s of ['.article', '.article-body', '.content']) expect(rule(s), s).not.toMatch(/background|border/)
   })
@@ -144,8 +150,8 @@ describe('la interfaz del juego', () => {
   })
 
   it('los colores salen del juego: en wiki.css no hay ninguno escrito a mano, salvo el fondo y sus sombras', () => {
-    const rules = css.replace(/:root \{[\s\S]*?\n\}/, '')
-    expect(rules.match(/#[0-9a-f]{3,8}\b|rgba?\((?!var)[^)]*\)/gi)).toEqual(['#000', '#bebebe']) // la máscara del fondo y el gris de Godot del tooltip
+    const rules = css.replace(/:root \{[\s\S]*?\n\}/, '').replace(/mask-image:[^;]*;/g, '') // en una máscara, el negro no es un color
+    expect(rules.match(/#[0-9a-f]{3,8}\b|rgba?\((?!var)[^)]*\)/gi)).toEqual(['#bebebe']) // el gris de Godot del tooltip
     expect(css + read('components/root.tsx')).not.toMatch(/Candara|adorn|typekit/i)
   })
 

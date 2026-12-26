@@ -99,6 +99,19 @@ await check('portada: la barra propia de la wiki, sin la de la web', async (page
   assert((await page.locator('.wiki-header a[href="https://vetusrex.online/es"]').count()) === 1, 'falta el enlace al sitio oficial')
 })
 
+await check('portada: la imagen de borde a borde y la ventana encima, sin tapar los botones', async (page) => {
+  for (const width of [1920, 1280, 1000, 390]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto(BASE + '/')
+    const [banner, panel, buttons, bar] = await Promise.all(['.home-banner', '.separator', '.home-banner-ctas', '.wiki-header'].map((s) => page.locator(s).boundingBox()))
+    const screen = await page.evaluate(() => document.documentElement.clientWidth)
+    assert(banner.x <= 0 && banner.x + banner.width >= screen, `${width}: la imagen no llega a los bordes`)
+    assert(Math.abs(banner.y - bar.y - bar.height) <= 1, `${width}: entre la barra y la imagen quedan ${banner.y - bar.y - bar.height}px`)
+    assert(banner.y + banner.height - panel.y >= 40, `${width}: la ventana no se mete sobre la imagen`)
+    assert(panel.y - buttons.y - buttons.height >= 16, `${width}: la ventana tapa los botones`)
+  }
+})
+
 // Lo que el navegador termina dibujando (tests/estilo.test.tsx mira el HTML y el CSS por separado).
 await check('estilo: títulos de un color, las piezas del juego, botones de un tamaño e íconos nítidos', async (page) => {
   const style = (sel, prop) => page.locator(sel).first().evaluate((el, p) => getComputedStyle(el).getPropertyValue(p), prop)
