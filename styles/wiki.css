@@ -1,95 +1,27 @@
-/* La wiki con la estructura de Wikipedia / Fandom / Wowhead y la paleta de la web del juego
-   (vetus-rex-web, src/index.css): negros cálidos, el bronce del logo y el naranja como única
-   fuente de calor. Mismas fuentes: Candara para el texto y adorn-serif (Adobe Fonts, se carga en
-   components/root.tsx) para títulos y menús.
+/* La wiki con la estructura de Wikipedia / Fandom / Wowhead y la interfaz del juego: ventanas de
+   cuero con marco de oro sobre un fondo casi negro, botones de piedra ceniza y de brasa, títulos en
+   Alegreya SC y texto en Fira Sans. Los colores, las texturas, los marcos y las letras son los tokens
+   --g-* de styles/game-ui.css, que sale del juego (assets/ui/Theme.tres) con scripts/game_ui.py de la
+   web (vetus-rex-web): no se escriben a mano. Acá van las medidas y cómo se arman las piezas, igual que
+   en src/index.css de la web.
 
-   Menos es más. Lo que dice "Vetus Rex" es la piedra (los paneles con bordes astillados: --carved +
-   --chipped), los recuadros tallados (tablas, contenidos, pestañas), los botones de medallón con
-   su aro de bronce, el logo, la fuente de los títulos y el arte del banner. Lo demás es plano:
-   títulos de un solo color, sin íconos de adorno (dibujos, solo los objetos del juego) y sin
-   etiquetas con gema. tests/estilo.test.tsx lo cuida.
-
-   Aparte, los colores de rareza del juego (ItemUIUtils.get_rarity_color) y su tooltip, que es
-   copia del que se ve adentro del juego. */
-
-/* la fuente de la UI del juego (assets/ui/fonts), solo para el tooltip de objetos; OFL */
-@font-face {
-  font-family: 'Fira Sans';
-  src: url('/fonts/FiraSans-Regular.woff2') format('woff2');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Candara';
-  src: url('/fonts/Candara.woff2') format('woff2');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
+   Menos es más: títulos de un solo color, sin íconos de adorno (dibujos, solo los objetos del juego) y
+   sin etiquetas con gema. tests/estilo.test.tsx lo cuida. */
 
 :root {
-  /* los de la web */
-  --blk: #050403;
-  --accent: #ff7221;
-  --accent-secondary: #b91c1c;
-  --light-grey: #8c8170;
-  --border-color: #2e2a22;
-  --bronze: #c9a063;
-  --bronze-dk: #6d5030;
-  --bone: #e8dbbd;
-  --text: #d8d4cb;
-  --ember-hot: #ffb15c;
-  --panel: #16130f;
-  --panel-2: #1b1914;
-  --slot-bg: #0a0907;
-  --slot-ring: #2e2a22;
-  --medal-ring: #463f34;
-  --groove: linear-gradient(180deg, #050403 50%, rgba(255, 255, 255, 0.06) 50%);
-  --wht-3: rgba(255, 245, 225, 0.03);
-  --wht-6: rgba(255, 245, 225, 0.06);
-  --wht-8: rgba(255, 245, 225, 0.08);
-  --dropdown-bg: #0c0a08;
-  --input-bg: #0a0907;
-  --input-bg-focus: #0c0a08;
-  --input-placeholder: #6f6656;
-  --input-selection: rgba(255, 114, 33, 0.3);
-  --radius: 2px;
-  --shadow-md: 0 10px 24px rgba(0, 0, 0, 0.6);
-  --panel-bevel: inset 0 1px 0 rgba(255, 255, 255, 0.09), inset 0 -2px 0 rgba(0, 0, 0, 0.55), inset 0 0 40px rgba(0, 0, 0, 0.45);
-  --panel-bevel-lit: inset 0 1px 0 rgba(255, 190, 120, 0.25), inset 0 -2px 0 rgba(0, 0, 0, 0.55), inset 0 0 40px rgba(0, 0, 0, 0.35);
-  --slot-shadow: inset 0 2px 4px #000, 0 0 0 1px #000, 0 0 0 2px var(--slot-ring);
-  --medal-shadow: 0 0 0 2px #090706, 0 0 0 4px var(--medal-ring), 0 0 0 5px #090706, inset 0 2px 0 rgba(255, 170, 100, 0.28), inset 0 -3px 6px rgba(0, 0, 0, 0.7);
-  --medal-shadow-lit: 0 0 0 2px #090706, 0 0 0 4px var(--bronze), 0 0 0 5px #090706, inset 0 2px 0 rgba(255, 200, 130, 0.45), inset 0 -3px 6px rgba(0, 0, 0, 0.7);
-  --chipped: polygon(0 7px, 6px 0, 31% 0, 33% 3px, 36% 0, 100% 0, 100% calc(100% - 9px), calc(100% - 7px) 100%, 71% 100%, 68% calc(100% - 4px), 65% 100%, 0 100%, 0 64%, 3px 61%, 0 57%);
-  --gold-ring: linear-gradient(180deg, #f1d58c 0%, #c9a063 35%, #8a6332 65%, #c9a063 100%);
-  --gold-ring-hover: linear-gradient(180deg, #fbe6ad 0%, #dcb57a 35%, #a07a42 65%, #dcb57a 100%);
-  --gold-lo: #6d5030;
-  --face-dark: radial-gradient(ellipse 120% 140% at 50% 0%, #3a3328 0%, #1c1914 55%, #0c0a08 100%);
-  --face-ember: radial-gradient(ellipse 120% 140% at 50% 0%, #ffa25a 0%, #e8601a 50%, #8f3209 100%);
-  --btn-rings: 0 0 0 2px #090706, 0 0 0 3px var(--gold-lo);
-  --btn-relief: inset 0 2px 0 rgba(255, 220, 170, 0.28), inset 0 -3px 6px rgba(0, 0, 0, 0.6);
-  --btn-shadow: var(--btn-rings), var(--btn-relief), 0 4px 10px rgba(0, 0, 0, 0.5);
-  --btn-shadow-pressed: var(--btn-rings), inset 0 3px 6px rgba(0, 0, 0, 0.65);
+  /* El fondo es casi negro y liso; el cuero queda para las ventanas y las barras, que van adelante */
+  --page: #050302;
+  --page-ember: 0.4; /* cuánto se ve la luz de la pantalla de carga arriba de todo */
+  --dark: 6, 4, 3;
+  --window-shadow: 0 10px 28px rgba(0, 0, 0, 0.8);
+  --bar-shadow: 0 6px 18px rgba(0, 0, 0, 0.8);
+  --bar-shade: linear-gradient(transparent, rgba(var(--dark), 0.45));
+  --overlay-bg: rgba(var(--dark), 0.82);
+  /* la línea fina entre filas y bajo los títulos */
+  --line: linear-gradient(var(--g-separator) 0 0);
+
   --container-xl: min(90vw, 1400px);
-  --font-body: 'Candara', system-ui, sans-serif;
-  --font-ui: 'adorn-serif', Georgia, serif;
   --nav-h: 80px;
-
-  /* tallado de los paneles (.panel de la web) */
-  --carved: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(0, 0, 0, 0.25)), var(--panel);
-  --carved-2: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(0, 0, 0, 0.25)), var(--panel-2);
-  /* surco grabado bajo títulos y entre filas */
-  --groove-line: linear-gradient(180deg, #050403 0 1px, rgba(255, 255, 255, 0.06) 1px 2px);
-
-  /* rarezas del juego (ItemUIUtils.get_rarity_color). Raro y épico, apenas más claros: los del
-     juego llegan a 4.5:1 sobre #0D0A07 y acá el fondo es el panel, un poco más claro. */
-  --r-common: var(--bone);
-  --r-uncommon: #47c752;
-  --r-rare: #3d8df5;
-  --r-epic: #a66be0;
-  --r-legendary: #ff7221;
 
   color-scheme: dark;
 }
@@ -101,67 +33,88 @@
 }
 
 html {
-  background: var(--blk);
+  background-color: var(--page);
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--nav-h) + 16px);
+  scrollbar-color: var(--g-scroll-grabber) var(--g-scroll-track);
   -webkit-text-size-adjust: 100%;
 }
 
 body {
+  position: relative;
   margin: 0;
   min-height: 100vh;
-  background: var(--blk);
-  color: var(--text);
-  font-family: var(--font-body);
-  font-size: 17px;
+  color: var(--g-text-soft);
+  font-family: var(--g-font);
+  font-size: 16px;
   line-height: 1.6;
   overflow-x: clip;
+  cursor: var(--g-cursor);
+}
+
+/* Arriba, la luz de la pantalla de carga, que se apaga hacia abajo */
+body::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: var(--nav-h) 0 auto;
+  height: 720px;
+  background: var(--g-backdrop) center / cover;
+  mix-blend-mode: screen;
+  opacity: var(--page-ember);
+  mask-image: linear-gradient(#000 30%, transparent);
+  pointer-events: none;
+}
+
+a,
+button,
+summary {
+  cursor: var(--g-pointer);
 }
 
 ::selection {
-  background: var(--input-selection);
+  background: var(--g-selection);
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
+  outline: var(--g-btn-focus);
+  outline-offset: var(--g-btn-focus-offset);
 }
 
 a {
-  color: var(--accent);
+  color: var(--g-gold-bright);
   text-decoration: none;
-  transition: color 0.15s ease;
 }
 a:hover {
-  color: var(--ember-hot);
+  color: var(--g-text);
 }
 
 b,
 strong {
-  color: var(--bone);
+  color: var(--g-text);
 }
 hr {
-  height: 2px;
+  height: 1px;
   border: 0;
   margin: 1.5rem 0;
-  background: var(--groove);
+  background: var(--g-separator);
 }
 .muted {
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .small {
   font-size: 0.85em;
 }
 .note {
-  color: var(--light-grey);
+  color: var(--g-muted);
   font-size: 0.92rem;
   font-style: italic;
 }
 .missing {
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .accent {
-  color: var(--accent);
+  color: var(--g-gold-bright);
 }
 
 .skip {
@@ -170,8 +123,10 @@ hr {
   top: 8px;
   z-index: 2000;
   padding: 6px 12px;
-  background: var(--accent);
-  color: var(--blk);
+  background: var(--g-thin-solid);
+  border: var(--g-thin-border);
+  border-radius: var(--g-thin-radius);
+  border-image: var(--g-thin-frame);
 }
 .skip:focus {
   left: 8px;
@@ -185,64 +140,63 @@ hr {
   overflow: visible;
 }
 
-/* ---------------------------------------------------------------- botones (cápsula de medallón) */
+/* ---------------------------------------------------------------- botones (las cápsulas del juego) */
+/* piedra ceniza (button-b) y brasa (button-a), todos del mismo alto */
 
 .button-a,
 .button-b {
-  --face: var(--face-dark);
+  --face: var(--g-btn-dark-normal);
+  --face-hover: var(--g-btn-dark-hover);
+  --face-pressed: var(--g-btn-dark-pressed);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  min-height: 40px;
-  padding: 0.5rem 1.6rem;
-  border: 2px solid transparent;
-  border-radius: 999px;
-  background: var(--face) padding-box, var(--gold-ring) border-box;
-  box-shadow: var(--btn-shadow);
-  color: var(--bone);
-  font-family: var(--font-ui);
-  font-size: 0.95rem;
-  letter-spacing: 0.1em;
-  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.75);
-  cursor: pointer;
-  transition: filter 0.15s ease, transform 80ms;
+  height: var(--g-btn-height);
+  padding: 0 4px;
+  border: solid transparent;
+  border-width: 0 calc(var(--g-btn-height) / 2);
+  border-image: var(--face);
+  background: none;
+  color: var(--g-btn-color);
+  font-family: var(--g-font);
+  font-size: var(--g-btn-size);
+  line-height: 1;
   white-space: nowrap;
+}
+.button-a {
+  --face: var(--g-btn-ember-normal);
+  --face-hover: var(--g-btn-ember-hover);
+  --face-pressed: var(--g-btn-ember-pressed);
 }
 .button-a:hover,
 .button-b:hover {
-  background: var(--face) padding-box, var(--gold-ring-hover) border-box;
-  filter: brightness(1.08);
-  color: var(--bone);
+  border-image: var(--face-hover);
+  color: var(--g-btn-color-hover);
 }
 .button-a:active,
-.button-b:active {
-  transform: translateY(1px);
-  box-shadow: var(--btn-shadow-pressed);
+.button-b:active,
+.button-b[aria-pressed='true'] {
+  border-image: var(--face-pressed);
+  color: var(--g-btn-color-pressed);
+  padding-top: 2px; /* el texto baja 1 px */
 }
-.button-a {
-  --face: var(--face-ember);
-  color: #fff7ea;
-}
-.button-a:hover {
-  color: #fff7ea;
-}
-.button-sm {
-  min-height: 34px;
-  padding: 0.35rem 1.2rem;
-  font-size: 0.85rem;
+.button-a:focus-visible,
+.button-b:focus-visible {
+  border-radius: 999px;
 }
 
 /* ---------------------------------------------------------------- barra de la wiki */
-/* La misma barra negra de la web, con el filo de bronce abajo; adentro, lo de una wiki: el logo
+/* La misma barra de cuero de la web, con el filo dorado abajo; adentro, lo de una wiki: el logo
    con su "Wiki", la búsqueda al medio y a la derecha el azar, el idioma y el sitio oficial. */
 
 .wiki-header {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: var(--blk);
-  border-bottom: 1px solid var(--bronze-dk);
+  background: var(--bar-shade), var(--g-leather);
+  border-bottom: 1px solid var(--g-gilt);
+  box-shadow: var(--bar-shadow);
 }
 .wiki-header-inner {
   max-width: var(--container-xl);
@@ -264,28 +218,17 @@ hr {
   height: 54px;
   width: auto;
 }
-/* "Wiki" junto al logo, separado por un surco vertical */
+/* "Wiki" junto al logo */
 .brand-wiki {
-  position: relative;
-  padding-left: 0.95rem;
-  font-family: var(--font-ui);
-  font-size: 1.45rem;
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: 1.5rem;
   line-height: 1;
-  letter-spacing: 0.06em;
-  color: var(--bronze);
-  transition: color 0.15s ease;
-}
-.brand-wiki::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: -6px;
-  bottom: -6px;
-  width: 2px;
-  background: linear-gradient(90deg, #050403 0 1px, rgba(255, 255, 255, 0.08) 1px 2px);
+  color: var(--g-title-color);
 }
 .brand:hover .brand-wiki {
-  color: var(--bone);
+  color: var(--g-gold-bright);
 }
 .header-actions {
   display: flex;
@@ -298,26 +241,33 @@ hr {
   left: auto;
   right: 0;
 }
-/* botón redondo de medallón (los íconos sociales de la web) */
+/* botones redondos de ícono */
 .medal-button,
-.footer-socials a {
+.footer-socials a,
+.lightbox-close {
   display: flex;
   align-items: center;
   justify-content: center;
   flex: none;
-  width: 40px;
-  height: 40px;
+  width: 36px;
+  height: 36px;
+  border: 0;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 30%, #2c271f, #13110e 62%, #070605);
-  box-shadow: var(--medal-shadow);
-  color: var(--light-grey);
-  font-size: 1rem;
-  transition: color 0.15s ease, box-shadow 0.15s ease;
+  background: var(--g-round-normal);
+  color: var(--g-btn-color);
+  font-size: 15px;
 }
 .medal-button:hover,
-.footer-socials a:hover {
-  color: var(--accent);
-  box-shadow: var(--medal-shadow-lit);
+.footer-socials a:hover,
+.lightbox-close:hover {
+  background: var(--g-round-hover);
+  color: var(--g-btn-color-hover);
+}
+.medal-button:active,
+.footer-socials a:active,
+.lightbox-close:active {
+  background: var(--g-round-pressed);
+  color: var(--g-btn-color-pressed);
 }
 
 .lang-dropdown {
@@ -330,11 +280,10 @@ hr {
   padding: 0.5rem;
   border: 0;
   background: none;
-  color: var(--light-grey);
-  cursor: pointer;
+  color: var(--g-gold-bright);
 }
 .lang-toggle:hover {
-  color: var(--accent);
+  color: var(--g-text);
 }
 .lang-flag {
   display: block;
@@ -344,7 +293,6 @@ hr {
 }
 .lang-arrow {
   font-size: 0.75rem;
-  color: #e3e3e3;
   transition: transform 0.2s ease;
 }
 .lang-dropdown.open .lang-arrow {
@@ -356,10 +304,11 @@ hr {
   left: 0;
   z-index: 1100;
   min-width: 160px;
-  padding-block: 0.5rem;
-  background: var(--dropdown-bg);
-  border-radius: var(--radius);
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring), 0 16px 30px rgba(0, 0, 0, 0.7);
+  padding: var(--g-list-padding);
+  background: var(--g-thin-solid);
+  border: var(--g-thin-border);
+  border-radius: var(--g-thin-radius);
+  border-image: var(--g-thin-frame);
   opacity: 0;
   visibility: hidden;
   transform: translateY(-10px);
@@ -375,16 +324,16 @@ hr {
   align-items: center;
   gap: 0.5rem;
   width: 100%;
-  padding: 0.75rem 1rem;
-  color: #e3e3e3;
-  font-size: 0.875rem;
+  padding: 0.55rem 0.75rem;
+  color: var(--g-gold-bright);
+  font-size: var(--g-field-size);
 }
 .lang-option:hover {
-  color: var(--accent);
-  background: var(--wht-6);
+  background: var(--g-row-hover);
+  color: var(--g-text);
 }
 .lang-option.active {
-  color: var(--accent);
+  color: var(--g-text);
 }
 .lang-option .lang-flag {
   width: 20px;
@@ -393,7 +342,7 @@ hr {
 .dropdown-divider {
   height: 1px;
   margin: 0.25rem 0;
-  background: var(--wht-8);
+  background: var(--g-separator);
 }
 
 .mobile-toggle {
@@ -403,17 +352,16 @@ hr {
   padding: 0.5rem;
   border: 0;
   background: none;
-  cursor: pointer;
 }
 .mobile-toggle span {
   width: 25px;
   height: 3px;
-  border-radius: 3px;
-  background: #e3e3e3;
+  border-radius: 2px;
+  background: var(--g-gold-bright);
   transition: all 0.3s ease;
 }
 .mobile-toggle:hover span {
-  background: var(--accent);
+  background: var(--g-text);
 }
 .mobile-toggle.active span:nth-child(1) {
   transform: rotate(45deg) translate(5px, 5px);
@@ -425,7 +373,7 @@ hr {
   transform: rotate(-45deg) translate(5px, -5px);
 }
 
-/* búsqueda: campo tallado, resultados en un desplegable como los de la web */
+/* búsqueda: el campo hundido del juego, resultados en un menú de línea fina */
 .search {
   position: relative;
   flex: 1;
@@ -433,25 +381,24 @@ hr {
 }
 .search input {
   width: 100%;
-  height: 44px;
+  height: 40px;
   padding: 0 2.6rem;
-  border: 0;
-  border-radius: var(--radius);
-  background: var(--input-bg);
-  box-shadow: var(--slot-shadow);
-  color: var(--text);
-  caret-color: var(--accent);
-  font-family: var(--font-body);
-  font-size: 1rem;
-  transition: box-shadow 0.2s ease;
+  background: var(--g-inset-bg);
+  border: var(--g-inset-border);
+  border-radius: var(--g-inset-radius);
+  border-image: var(--g-inset-frame);
+  color: var(--g-text);
+  caret-color: var(--g-text);
+  font-family: var(--g-font);
+  font-size: var(--g-field-size);
 }
 .search input::placeholder {
-  color: var(--input-placeholder);
+  color: var(--g-placeholder);
+  opacity: 1;
 }
 .search input:focus {
-  outline: none;
-  background: var(--input-bg-focus);
-  box-shadow: inset 0 2px 4px #000, 0 0 0 1px #000, 0 0 0 2px var(--bronze);
+  outline: var(--g-field-focus);
+  outline-offset: -1px;
 }
 .search input::-webkit-search-cancel-button {
   display: none;
@@ -459,16 +406,16 @@ hr {
 .search-icon {
   position: absolute;
   left: 13px;
-  top: 13px;
+  top: 11px;
   width: 18px;
   height: 18px;
-  color: var(--bronze-dk);
+  color: var(--g-gold);
   pointer-events: none;
 }
 .search-key {
   position: absolute;
   right: 11px;
-  top: 10px;
+  top: 8px;
   pointer-events: none;
 }
 .search input:focus ~ .search-key {
@@ -476,31 +423,33 @@ hr {
 }
 .search-results {
   position: absolute;
-  top: calc(100% + 8px);
+  top: calc(100% + 6px);
   left: 0;
   right: 0;
   z-index: 1100;
   margin: 0;
-  padding: 0.4rem 0;
+  padding: var(--g-list-padding);
   list-style: none;
   max-height: min(70vh, 560px);
   overflow: auto;
-  background: var(--dropdown-bg);
-  border-radius: var(--radius);
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring), 0 16px 30px rgba(0, 0, 0, 0.7);
+  background: var(--g-thin-solid);
+  border: var(--g-thin-border);
+  border-radius: var(--g-thin-radius);
+  border-image: var(--g-thin-frame);
+  box-shadow: var(--window-shadow);
 }
 .search-results li a {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  padding: 0.45rem 0.9rem;
-  color: var(--text);
+  padding: 0.45rem 0.7rem;
+  color: var(--g-text-soft);
 }
 .search-results li.active a {
-  background: var(--wht-6);
+  background: var(--g-row-hover);
 }
 .search-results li.active .search-name:not([class*='r-']) {
-  color: var(--accent);
+  color: var(--g-gold-bright);
 }
 .search-text {
   display: flex;
@@ -510,16 +459,16 @@ hr {
 }
 .search-name {
   font-weight: 700;
-  color: var(--bone);
+  color: var(--g-text);
 }
 .search-sub {
   font-size: 0.8rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .search-empty,
 .search-hint {
   padding: 0.75rem 1rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
   font-size: 0.92rem;
 }
 
@@ -540,19 +489,25 @@ hr {
   align-self: start;
   max-height: calc(100vh - var(--nav-h) - 3rem);
   overflow: auto;
-  scrollbar-width: thin;
+  padding: 1.1rem 0.6rem 1.25rem;
+  background: var(--g-window-bg);
+  border: var(--g-window-border);
+  border-image: var(--g-window-frame);
+  box-shadow: var(--window-shadow);
 }
 .nav-block + .nav-block {
   margin-top: 1.75rem;
 }
 .nav-head {
-  padding: 0 0.75rem 0.5rem;
   margin-bottom: 0.35rem;
-  background: var(--groove-line) bottom / 100% 2px no-repeat;
-  font-family: var(--font-ui);
-  font-size: 0.8rem;
-  letter-spacing: 0.14em;
-  color: var(--light-grey);
+  padding: 0 0.75rem 0.4rem;
+  background: var(--line) bottom / 100% 1px no-repeat;
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: var(--g-title-size);
+  line-height: 1.2;
+  color: var(--g-title-color);
 }
 .sidebar ul {
   list-style: none;
@@ -564,24 +519,22 @@ hr {
   align-items: center;
   justify-content: space-between;
   gap: 0.65rem;
-  padding: 0.38rem 0.75rem;
-  color: var(--light-grey);
-  font-size: 0.97rem;
-  box-shadow: inset 2px 0 0 transparent;
-  transition: color 0.2s ease, background 0.2s ease;
+  padding: 0.36rem 0.75rem 0.36rem 1.45rem;
+  color: var(--g-gold-bright);
+  font-size: var(--g-text-size);
 }
 .sidebar li a:hover {
-  color: var(--bone);
-  background: var(--wht-3);
+  color: var(--g-text);
+  background: var(--g-row-hover);
 }
+/* la sección abierta: el rombo dorado con el que el juego marca lo elegido */
 .sidebar li.active a {
-  color: var(--ember-hot);
-  background: var(--panel-2);
-  box-shadow: inset 2px 0 0 var(--accent);
+  color: var(--g-text);
+  background: var(--g-mark) 0.3rem center / 14px no-repeat, var(--g-row-hover);
 }
 .nav-count {
   font-size: 0.8rem;
-  color: var(--input-placeholder);
+  color: var(--g-dim);
 }
 .nav-scrim {
   display: none;
@@ -593,41 +546,41 @@ hr {
 
 /* ---------------------------------------------------------------- artículo */
 
+/* el texto va directo sobre la página, como las noticias de la web; las ventanas son la ficha y las tablas */
 .article {
-  padding: 1.6rem 2.25rem 2.5rem;
-  background: var(--carved);
-  box-shadow: var(--panel-bevel);
-  clip-path: var(--chipped);
+  padding: 0 0 1rem;
 }
 
 .crumbs {
   font-size: 0.85rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .crumbs a {
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .crumbs a:hover {
-  color: var(--accent);
+  color: var(--g-gold-bright);
 }
 .crumb-sep {
   margin: 0 0.5rem;
-  color: var(--bronze-dk);
+  color: var(--g-dim);
 }
 
 .title {
   margin: 0.4rem 0 0;
-  font-family: var(--font-ui);
-  font-weight: 400;
-  font-size: clamp(1.65rem, 2.6vw, 2.1rem);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-variant-numeric: lining-nums;
+  font-size: clamp(1.7rem, 2.8vw, 2.3rem);
   line-height: 1.12;
   text-wrap: balance;
 }
 /* un solo color, sin degradado; los objetos de rareza, en el suyo (.r-*), como en el juego */
 .title:not([class*='r-']) {
-  color: var(--bone);
+  color: var(--g-title-color);
 }
-/* el desplegable de variantes de un objeto: una ranura tallada, el menú como el de la búsqueda */
+/* el desplegable de variantes de un objeto: la lista desplegable del juego */
 .variants {
   position: relative;
   width: fit-content;
@@ -635,55 +588,71 @@ hr {
   min-width: 9rem;
   margin-top: 0.9rem;
 }
-.variants-toggle,
-.variants-menu a {
+.variants-toggle {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: 0.4rem 0.9rem;
-  color: var(--bone);
-}
-.variants-toggle {
-  background: var(--slot-bg);
-  border-radius: var(--radius);
-  box-shadow: var(--slot-shadow);
-  cursor: pointer;
+  height: var(--g-select-height);
+  border: solid transparent;
+  border-width: 0 calc(var(--g-select-height) / 2);
+  border-image: var(--g-btn-dark-normal);
+  color: var(--g-btn-color);
+  font-size: var(--g-select-size);
+  line-height: 1;
   list-style: none;
 }
 .variants-toggle::-webkit-details-marker {
   display: none;
 }
-.variants-toggle:hover,
+.variants-toggle:hover {
+  border-image: var(--g-btn-dark-hover);
+  color: var(--g-btn-color-hover);
+}
 .variants[open] .variants-toggle {
-  box-shadow: inset 0 2px 4px #000, 0 0 0 1px #000, 0 0 0 2px var(--bronze-dk);
+  border-image: var(--g-btn-dark-pressed);
+}
+.variants-toggle:focus-visible {
+  border-radius: 999px;
 }
 .variants-arrow {
+  width: var(--g-select-arrow-size);
+  height: var(--g-select-arrow-size);
   margin-left: auto;
-  color: var(--bronze);
-  font-size: 0.7rem;
-  transition: transform 0.2s ease;
+  background: var(--g-select-arrow) center / 100% no-repeat;
 }
 .variants[open] .variants-arrow {
   transform: rotate(180deg);
 }
 .variants-menu {
   position: absolute;
-  top: calc(100% + 6px);
+  top: calc(100% + 4px);
   left: 0;
   z-index: 20;
   min-width: 100%;
   margin: 0;
-  padding: 0.35rem 0;
+  padding: var(--g-list-padding);
   list-style: none;
-  background: var(--dropdown-bg);
-  border-radius: var(--radius);
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring), 0 16px 30px rgba(0, 0, 0, 0.7);
+  background: var(--g-thin-solid);
+  border: var(--g-thin-border);
+  border-radius: var(--g-thin-radius);
+  border-image: var(--g-thin-frame);
+  box-shadow: var(--window-shadow);
+}
+.variants-menu li {
+  margin: 0;
+}
+.variants-menu a {
+  display: block;
+  padding: 0.35rem 0.75rem 0.35rem 1.6rem;
+  color: var(--g-btn-color);
+  font-size: var(--g-select-size);
 }
 .variants-menu a:hover {
-  background: var(--wht-6);
+  background: var(--g-row-hover);
+  color: var(--g-btn-color-hover);
 }
 .variants-menu a[aria-current] {
-  color: var(--ember-hot);
+  background: var(--g-mark) 0.35rem center / 14px no-repeat;
 }
 
 /* encabezado centrado (portadas de sección) */
@@ -697,16 +666,17 @@ hr {
 }
 .content-header-title {
   margin: 0;
-  font-family: var(--font-ui);
-  font-weight: 400;
-  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
   line-height: 1.1;
   text-wrap: balance;
-  color: var(--bone);
+  color: var(--g-title-color);
 }
 .content-header-subtitle {
   max-width: 520px;
-  color: var(--light-grey);
+  color: var(--g-muted);
   font-size: 1rem;
 }
 
@@ -725,31 +695,29 @@ hr {
 }
 .flavor {
   margin: 1rem 0 1.25rem;
-  padding: 0.1rem 0 0.1rem 1rem;
-  border-left: 2px solid var(--bronze-dk);
-  color: var(--bronze);
+  color: var(--g-subtitle);
   font-style: italic;
 }
 
 .section > h2 {
   display: flow-root;
   margin: 2rem 0 0.9rem;
-  padding-bottom: 0.4rem;
-  background: var(--groove-line) bottom / 100% 2px no-repeat;
-  font-family: var(--font-ui);
-  font-weight: 400;
-  font-size: 1.28rem;
-  letter-spacing: 0.02em;
+  padding-bottom: 0.35rem;
+  background: var(--line) bottom / 100% 1px no-repeat;
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: 1.4rem;
   line-height: 1.2;
-  color: var(--bone);
+  color: var(--g-title-color);
 }
 .subsection > h3,
 .article-body h3 {
   margin: 1.25rem 0 0.6rem;
-  font-family: var(--font-body);
-  font-size: 1.1rem;
+  font-family: var(--g-font);
+  font-size: 1.05rem;
   font-weight: 700;
-  color: var(--bone);
+  color: var(--g-text);
 }
 .section ul,
 .section ol {
@@ -760,26 +728,28 @@ hr {
   margin: 0.2rem 0;
 }
 .section li::marker {
-  color: var(--bronze-dk);
+  color: var(--g-gold);
 }
 
-/* índice de contenidos: una ranura tallada */
+/* índice de contenidos: una ficha de línea fina */
 .toc {
   display: inline-block;
   min-width: 240px;
   margin: 0.4rem 0 1rem;
   padding: 0.8rem 1.4rem 0.9rem 1.1rem;
-  background: var(--slot-bg);
-  border-radius: var(--radius);
-  box-shadow: var(--slot-shadow);
-  font-size: 0.95rem;
+  background: var(--g-thin-solid);
+  border: var(--g-thin-border);
+  border-radius: var(--g-thin-radius);
+  border-image: var(--g-thin-frame);
+  font-size: var(--g-text-size);
 }
 .toc-title {
   margin-bottom: 0.35rem;
-  font-family: var(--font-ui);
-  font-size: 0.85rem;
-  letter-spacing: 0.14em;
-  color: var(--light-grey);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: var(--g-section-size);
+  color: var(--g-title-color);
 }
 .toc ol {
   list-style: none;
@@ -791,34 +761,36 @@ hr {
 }
 .toc-n {
   margin-right: 0.35rem;
-  color: var(--bronze-dk);
+  color: var(--g-dim);
 }
 
-/* ficha (portable infobox de Fandom): panel tallado con bordes astillados */
+/* ficha (portable infobox de Fandom): una ventana del juego */
 .infobox {
   float: right;
   clear: right;
   width: 320px;
   margin: 0 0 1.25rem 1.75rem;
-  background: var(--carved-2);
-  box-shadow: var(--panel-bevel);
-  clip-path: var(--chipped);
-  font-size: 0.95rem;
+  background: var(--g-window-bg);
+  border: var(--g-window-border);
+  border-image: var(--g-window-frame);
+  box-shadow: var(--window-shadow);
+  font-size: var(--g-text-size);
+  padding-bottom: 0.6rem;
 }
 .infobox-title {
-  padding: 0.9rem 1rem 0.75rem;
-  background: var(--groove-line) bottom / 100% 2px no-repeat;
+  padding: 0.9rem 1rem 0.7rem;
+  background: var(--line) bottom / 100% 1px no-repeat;
   text-align: center;
-  font-family: var(--font-ui);
-  font-size: 1.1rem;
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: 1.25rem;
   line-height: 1.2;
-  color: var(--bone);
+  color: var(--g-title-color);
 }
 .infobox-image {
   margin: 0;
   padding: 0.75rem;
-  background: var(--slot-bg);
-  box-shadow: inset 0 2px 6px #000;
   text-align: center;
 }
 .infobox-image img {
@@ -829,7 +801,7 @@ hr {
 .infobox-image figcaption {
   margin-top: 0.4rem;
   font-size: 0.82rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .infobox-icon {
   display: grid;
@@ -843,12 +815,13 @@ hr {
 }
 .infobox-head {
   padding: 0.55rem 0.75rem 0.45rem;
-  background: var(--groove-line) top / 100% 2px no-repeat, var(--groove-line) bottom / 100% 2px no-repeat;
+  background: var(--line) top / 100% 1px no-repeat, var(--line) bottom / 100% 1px no-repeat;
   text-align: center;
-  font-family: var(--font-ui);
-  font-size: 0.78rem;
-  letter-spacing: 0.14em;
-  color: var(--light-grey);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: var(--g-section-size);
+  color: var(--g-title-color);
 }
 .infobox dl {
   margin: 0;
@@ -860,30 +833,27 @@ hr {
   padding: 0.5rem 1rem;
 }
 .infobox-row + .infobox-row {
-  background: var(--groove-line) top / calc(100% - 1.5rem) 2px no-repeat;
-  background-position: 0.75rem 0;
+  background: var(--line) 0.75rem 0 / calc(100% - 1.5rem) 1px no-repeat;
 }
 .infobox-row dt {
-  color: var(--light-grey);
+  color: var(--g-muted);
   font-size: 0.9rem;
 }
 .infobox-row dd {
   margin: 0;
-  color: var(--text);
+  color: var(--g-text-soft);
   overflow-wrap: anywhere;
 }
 
 /* "Ver en 3D" (components/Visor3D.tsx): el botón debajo de la imagen de la ficha y, al
    apretarlo, el visor en su lugar, con el fondo de la casilla y luz cálida al centro */
 .visor3d-open {
-  width: 100%;
   margin-top: 0.65rem;
 }
 .visor3d-stage {
   position: relative;
   aspect-ratio: 4 / 5;
-  background: radial-gradient(ellipse at 50% 38%, #2a2118 0%, #120f0b 62%, #070605 100%);
-  box-shadow: inset 0 2px 6px #000;
+  background: radial-gradient(ellipse at 50% 38%, var(--g-iron), var(--g-panel) 62%, var(--page));
   cursor: grab;
   touch-action: none;
 }
@@ -904,9 +874,8 @@ hr {
   display: grid;
   place-items: center;
   padding: 1rem;
-  color: var(--light-grey);
-  font-family: var(--font-ui);
-  font-size: 0.85rem;
+  color: var(--g-muted);
+  font-size: var(--g-field-size);
   text-align: center;
   pointer-events: none;
 }
@@ -918,22 +887,22 @@ hr {
   margin-top: 0.55rem;
 }
 .visor3d-chip {
-  padding: 0.25rem 0.7rem;
-  border: 1px solid var(--border-color);
-  border-radius: 999px;
-  background: var(--panel);
-  color: var(--text);
+  padding: 0.3rem 0.7rem;
+  background: none;
+  border: 1px solid var(--g-separator);
+  border-radius: var(--g-thin-radius);
+  color: var(--g-gold-bright);
   font: inherit;
   font-size: 0.8rem;
-  cursor: pointer;
 }
 .visor3d-chip:hover {
-  border-color: var(--bronze-dk);
+  background: var(--g-row-hover);
+  color: var(--g-text);
 }
 .visor3d-chip[aria-pressed='true'] {
-  border-color: var(--bronze);
-  color: var(--bone);
-  box-shadow: inset 0 0 0 1px var(--bronze-dk);
+  border-color: var(--g-gilt);
+  background: var(--g-row-hover);
+  color: var(--g-text);
 }
 .visor3d-foot {
   display: flex;
@@ -941,7 +910,7 @@ hr {
   justify-content: space-between;
   gap: 0.5rem;
   margin-top: 0.5rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
   font-size: 0.78rem;
   text-align: left;
 }
@@ -953,15 +922,14 @@ hr {
   padding: 0;
   border: 0;
   background: none;
-  color: var(--bronze);
+  color: var(--g-gold);
   font: inherit;
-  cursor: pointer;
 }
 .visor3d-back:hover {
-  color: var(--bone);
+  color: var(--g-text);
 }
 
-/* ---------------------------------------------------------------- tablas (como la del foro) */
+/* ---------------------------------------------------------------- tablas (una ventana, como el ranking de la web) */
 
 .table-wrap {
   display: flow-root;
@@ -972,9 +940,12 @@ hr {
   min-width: min(100%, 440px);
   border-collapse: separate;
   border-spacing: 0;
-  background: var(--carved);
-  box-shadow: var(--panel-bevel);
-  font-size: 0.97rem;
+  padding: 0.35rem 0.5rem;
+  background: var(--g-window-low-bg);
+  border: var(--g-window-border);
+  border-image: var(--g-window-frame);
+  box-shadow: var(--window-shadow);
+  font-size: var(--g-text-size);
 }
 .wikitable th,
 .wikitable td {
@@ -984,28 +955,21 @@ hr {
 }
 .wikitable thead th {
   padding-block: 0.7rem 0.6rem;
-  background: var(--groove-line) bottom / 100% 2px no-repeat;
-  font-family: var(--font-ui);
+  background: var(--line) bottom / 100% 1px no-repeat;
   font-weight: 400;
-  font-size: 0.78rem;
-  letter-spacing: 0.14em;
-  color: var(--light-grey);
+  font-size: var(--g-field-size);
+  color: var(--g-muted);
   white-space: nowrap;
 }
 .wikitable tbody tr + tr > * {
-  background-image: var(--groove-line);
-  background-size: 100% 2px;
-  background-repeat: no-repeat;
+  background: var(--line) top / 100% 1px no-repeat;
 }
 .wikitable tbody tr:hover > * {
-  background-color: var(--wht-3);
+  background-color: var(--g-row-hover);
 }
 .wikitable tbody th {
-  font-family: var(--font-ui);
   font-weight: 400;
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  color: var(--light-grey);
+  color: var(--g-gold);
 }
 /* las listas ocupan todo el ancho del artículo, como en la web */
 .sort-table .wikitable {
@@ -1018,7 +982,7 @@ hr {
 }
 .wikitable .empty {
   text-align: center;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .wikitable caption {
   caption-side: top;
@@ -1027,11 +991,11 @@ hr {
   font-weight: 700;
 }
 .elite-col {
-  color: var(--ember-hot);
+  color: var(--g-gold-bright);
 }
 .cell-note {
   font-size: 0.82rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .th-sort {
   display: inline-flex;
@@ -1042,11 +1006,9 @@ hr {
   background: none;
   color: inherit;
   font: inherit;
-  letter-spacing: inherit;
-  cursor: pointer;
 }
 .th-sort:hover {
-  color: var(--bone);
+  color: var(--g-text);
 }
 /* en las columnas de números la flecha va antes: el título queda alineado con los números */
 .num .th-sort {
@@ -1057,10 +1019,10 @@ hr {
 }
 .sort-mark {
   font-size: 0.65rem;
-  color: var(--bronze-dk);
+  color: var(--g-dim);
 }
 .sort-mark.on {
-  color: var(--accent);
+  color: var(--g-gold-bright);
 }
 /* con mouse, la flecha de "se puede ordenar" aparece al pasar por la columna */
 @media (hover: hover) {
@@ -1079,60 +1041,63 @@ hr {
   gap: 0.9rem;
   margin-bottom: 1.1rem;
 }
-/* pestañas talladas (.bar-options de la web) */
+/* las pestañas del juego (.bar-options de la web): la abierta de cuero, las otras de piedra */
 .tabs {
   display: flex;
   flex-wrap: wrap;
-  background: var(--input-bg);
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring);
+  gap: 2px;
 }
 .tab {
-  flex: 1 1 auto;
-  padding: 0.7rem 1.1rem;
-  border: 0;
-  background: none;
-  color: var(--light-grey);
-  font-family: var(--font-ui);
-  font-size: 0.85rem;
-  letter-spacing: 0.1em;
+  --tab: var(--g-tab-closed);
+  flex: 0 1 auto;
+  padding: 4px 12px;
+  background: var(--tab) center / 100% 100% no-repeat padding-box;
+  border: 5px solid transparent;
+  border-bottom-width: 0;
+  border-image: var(--g-tab-frame);
+  color: var(--g-muted);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: var(--g-plaque-size);
+  line-height: 1.4;
   white-space: nowrap;
-  cursor: pointer;
-  transition: color 0.2s ease, background 0.2s ease;
-}
-.tab + .tab {
-  box-shadow: inset 2px 0 0 #050403, inset 3px 0 0 rgba(255, 255, 255, 0.05);
 }
 .tab:hover {
-  color: var(--bone);
+  --tab: var(--g-tab-closed-hover);
+  color: var(--g-text);
 }
 .tab.active {
-  color: var(--ember-hot);
-  background: var(--panel-2);
+  --tab: var(--g-tab-open);
+  color: var(--g-gold);
 }
 .tab-count {
   margin-left: 0.3rem;
-  font-family: var(--font-body);
-  letter-spacing: 0;
-  color: var(--input-placeholder);
+  font-family: var(--g-font);
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: var(--g-muted);
 }
 .table-filter {
   width: min(100%, 340px);
-  padding: 0.65rem 1rem;
-  border: 0;
-  border-radius: var(--radius);
-  background: var(--input-bg);
-  box-shadow: var(--slot-shadow);
-  color: var(--text);
-  caret-color: var(--accent);
-  font-family: var(--font-body);
-  font-size: 0.95rem;
+  height: 40px;
+  padding: 0 1rem;
+  background: var(--g-inset-bg);
+  border: var(--g-inset-border);
+  border-radius: var(--g-inset-radius);
+  border-image: var(--g-inset-frame);
+  color: var(--g-text);
+  caret-color: var(--g-text);
+  font-family: var(--g-font);
+  font-size: var(--g-field-size);
 }
 .table-filter::placeholder {
-  color: var(--input-placeholder);
+  color: var(--g-placeholder);
+  opacity: 1;
 }
 .table-filter:focus {
-  outline: none;
-  box-shadow: inset 0 2px 4px #000, 0 0 0 1px #000, 0 0 0 2px var(--bronze);
+  outline: var(--g-field-focus);
+  outline-offset: -1px;
 }
 
 /* ---------------------------------------------------------------- objetos e íconos (ranuras) */
@@ -1142,9 +1107,9 @@ hr {
   flex: none;
   margin: 2px;
   object-fit: cover;
-  border-radius: var(--radius);
-  background: var(--slot-bg);
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring);
+  border-radius: 3px;
+  background: var(--g-panel);
+  box-shadow: 0 0 0 1px var(--g-iron-dark), 0 0 0 2px var(--g-bronze);
   vertical-align: middle;
 }
 .ico-xs {
@@ -1162,32 +1127,31 @@ hr {
 .ico-lg {
   width: 112px;
   height: 112px;
-  box-shadow: 0 0 0 1px #000, 0 0 0 3px var(--slot-ring), 0 10px 24px rgba(0, 0, 0, 0.6);
-}
-.ico-empty {
-  box-shadow: inset 0 2px 4px #000, 0 0 0 1px #000, 0 0 0 2px var(--slot-ring);
+  box-shadow: 0 0 0 1px var(--g-iron-dark), 0 0 0 3px var(--g-bronze), var(--window-shadow);
 }
 .ico-letter {
   display: inline-grid;
   place-items: center;
-  font-family: var(--font-ui);
-  color: var(--bronze);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  color: var(--g-gold);
 }
 
 .r-common {
-  color: var(--r-common);
+  color: var(--g-rarity-common);
 }
 .r-uncommon {
-  color: var(--r-uncommon);
+  color: var(--g-rarity-uncommon);
 }
 .r-rare {
-  color: var(--r-rare);
+  color: var(--g-rarity-rare);
 }
 .r-epic {
-  color: var(--r-epic);
+  color: var(--g-rarity-epic);
 }
 .r-legendary {
-  color: var(--r-legendary);
+  color: var(--g-rarity-legendary);
 }
 
 .item-link {
@@ -1208,16 +1172,16 @@ hr {
 .item-link.r-rare .ico,
 .item-link.r-epic .ico,
 .item-link.r-legendary .ico {
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px currentColor;
+  box-shadow: 0 0 0 1px var(--g-iron-dark), 0 0 0 2px currentColor;
 }
 
 .qty {
-  color: var(--light-grey);
+  color: var(--g-muted);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 .gold {
-  color: var(--ember-hot);
+  color: var(--g-gold-bright);
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
@@ -1227,15 +1191,15 @@ hr {
   width: 1.15em;
   height: 1.15em;
   border-radius: 50%;
-  background: var(--bronze);
-  color: #2a1c08;
+  background: var(--g-gold);
+  color: var(--g-panel);
   font-size: 0.7em;
   font-weight: 700;
   line-height: 1;
   vertical-align: 0.1em;
 }
 .xp {
-  color: var(--bone);
+  color: var(--g-text);
   font-weight: 700;
 }
 /* en la lista de objetos, las variantes al lado del nombre (abajo si no entran) */
@@ -1246,14 +1210,14 @@ hr {
   gap: 0.15rem 1rem;
 }
 .item-variants {
-  color: var(--light-grey);
+  color: var(--g-muted);
   font-size: 0.85rem;
 }
 .item-variants a {
   color: inherit;
 }
 .item-variants a:hover {
-  color: var(--ember-hot);
+  color: var(--g-gold-bright);
 }
 
 .item-grid {
@@ -1281,9 +1245,10 @@ hr {
   max-width: 640px;
   margin: 0 0 0.75rem;
   padding: 1rem 1.25rem;
-  background: var(--carved-2);
-  box-shadow: var(--panel-bevel);
-  clip-path: var(--chipped);
+  background: var(--g-window-low-bg);
+  border: var(--g-window-border);
+  border-image: var(--g-window-frame);
+  box-shadow: var(--window-shadow);
 }
 .recipe-ingredients {
   display: flex;
@@ -1291,15 +1256,15 @@ hr {
   gap: 0.45rem;
 }
 .recipe-arrow {
-  color: var(--bronze);
+  color: var(--g-gold);
   font-size: 1.5rem;
 }
 .recipe-meta {
   grid-column: 1 / -1;
   padding-top: 0.6rem;
-  background: var(--groove-line) top / 100% 2px no-repeat;
+  background: var(--line) top / 100% 1px no-repeat;
   font-size: 0.9rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .ingredients {
   display: flex;
@@ -1309,17 +1274,18 @@ hr {
 
 /* criaturas */
 .notes {
+  display: flow-root;
   margin: 0 0 1rem;
 }
 .note-row {
   padding: 0.65rem 0;
 }
 .note-row + .note-row {
-  background: var(--groove-line) top / 100% 2px no-repeat;
+  background: var(--line) top / 100% 1px no-repeat;
 }
 .note-row dt {
   font-weight: 700;
-  color: var(--bone);
+  color: var(--g-text);
 }
 .note-row dd {
   margin: 0.15rem 0 0;
@@ -1334,10 +1300,11 @@ hr {
   display: flow-root; /* al lado de la ficha, no por debajo */
   margin: 0 0 1rem;
   padding: 1rem 1.25rem;
-  background: var(--slot-bg);
-  border-radius: var(--radius);
-  box-shadow: var(--slot-shadow);
-  color: var(--bone);
+  background: var(--g-thin-solid);
+  border: var(--g-thin-border);
+  border-radius: var(--g-thin-radius);
+  border-image: var(--g-thin-frame);
+  color: var(--g-text);
   font-style: italic;
 }
 .rewards {
@@ -1348,26 +1315,25 @@ hr {
   font-size: 1.05rem;
 }
 .chain li.current {
-  color: var(--bone);
+  color: var(--g-text);
 }
 
 kbd {
   display: inline-block;
   min-width: 2em;
   padding: 0.1rem 0.5rem;
-  border-radius: var(--radius);
-  background: var(--input-bg);
-  box-shadow: inset 0 -2px 0 #000, 0 0 0 1px #000, 0 0 0 2px var(--slot-ring);
-  color: var(--bone);
-  font-family: var(--font-ui);
+  background: var(--g-iron-dark);
+  border: 1px solid var(--g-bronze);
+  border-radius: var(--g-thin-radius);
+  color: var(--g-gold-bright);
+  font-family: var(--g-font);
   font-size: 0.82rem;
-  letter-spacing: 0.06em;
   line-height: 1.5;
   text-align: center;
 }
 .kbd-plus {
   margin: 0 0.45rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 
 /* galería */
@@ -1385,22 +1351,24 @@ kbd {
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring);
+  background: var(--g-thin-solid);
+  border: var(--g-thin-border);
+  border-image: var(--g-chat-frame);
 }
 .gallery figcaption {
   margin-top: 0.4rem;
   font-size: 0.85rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .shot {
   display: block;
-  cursor: zoom-in;
 }
 .shot:hover img {
-  filter: brightness(1.08);
+  border-image: var(--g-thin-frame);
 }
 
-/* fichas en cuadrícula (zonas, estaciones, personajes) */
+/* fichas en cuadrícula (zonas, estaciones, personajes): el borde fino de las noticias y la galería de la
+   web; la imagen llega hasta el borde */
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
@@ -1416,29 +1384,25 @@ kbd {
   display: flex;
   flex-direction: column;
   height: 100%;
-  background: var(--carved-2);
-  box-shadow: var(--panel-bevel);
-  clip-path: var(--chipped);
+  overflow: hidden;
+  background: var(--g-thin-solid);
+  border: var(--g-thin-border);
+  border-image: var(--g-chat-frame);
   color: inherit;
-  transition: box-shadow 0.2s ease;
-}
-/* el recorte también corta el contorno del foco: va por adentro */
-.card-link:focus-visible {
-  outline-offset: -4px;
 }
 .card-link:hover {
-  box-shadow: var(--panel-bevel-lit);
+  border-image: var(--g-thin-frame);
   color: inherit;
 }
 .card-link:hover .card-title {
-  color: var(--ember-hot);
+  color: var(--g-gold-bright);
 }
 .card-image {
   display: grid;
   place-items: center;
   height: 170px;
   overflow: hidden;
-  background: var(--slot-bg);
+  background: var(--g-panel);
 }
 .card-image > img {
   width: 100%;
@@ -1452,18 +1416,17 @@ kbd {
   font-weight: 700;
   font-size: 1.06rem;
   line-height: 1.3;
-  color: var(--bone);
+  color: var(--g-text);
 }
 .card-sub {
   margin-top: 0.2rem;
   font-size: 0.9rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 
 /* ---------------------------------------------------------------- tooltip (el del juego) */
-/* Copia del tooltip de objetos del juego: scenes/ui/ItemTooltip.tscn y el TooltipPanel de
-   assets/ui/Theme.tres (fondo, borde, esquinas, sombra y márgenes), Fira Sans de 14 px como la
-   UI del juego, y los colores de scripts/ui/UiPalette.gd e ItemUIUtils.gd. */
+/* Copia del tooltip de objetos del juego: scenes/ui/ItemTooltip.tscn (medidas) con la ficha del Theme
+   (TooltipPanel), Fira Sans de 14 px y los colores de UiPalette.gd e ItemUIUtils.gd. */
 
 .tooltip {
   position: fixed;
@@ -1473,32 +1436,26 @@ kbd {
   pointer-events: none;
 }
 .gtip {
-  --g-text: #f7ebd1; /* UiPalette.TEXT */
-  --g-sub: #c7c2b8; /* WeaponType en ItemTooltip.tscn (UiPalette.SUBTITLE) */
-  --g-ally: #61c7d1; /* UiPalette.ALLY: atributos */
-  --g-good: #4cdb42; /* UiPalette.GOOD y el color de fábrica de SpecialEffects */
-  --g-gray: #bebebe; /* el [color=gray] de Godot: descripción y ayudas */
+  --gtip-gray: #bebebe; /* el [color=gray] de Godot: descripción y ayudas */
   display: flex;
   flex-direction: column;
   gap: 8px; /* separation del VBoxContainer */
   width: max-content;
   min-width: 276px; /* el tooltip del juego mide 300 de ancho, con 12 de margen a cada lado */
   max-width: 320px;
-  font-family: 'Fira Sans', var(--font-body);
+  font-family: var(--g-font);
   font-size: 14px;
   line-height: 1.3;
   color: var(--g-text);
 }
-/* TooltipPanel: Color(0.0588, 0.0431, 0.0314, 0.92), borde 1 px Color(0.541, 0.388, 0.196, 0.9),
-   esquinas de 4 y sombra de 3 */
 .gtip-panel {
-  background: rgba(15, 11, 8, 0.92);
+  background: var(--g-thin-bg);
   /* en el juego atrás está el mundo; acá hay texto, que se leería a través: se desenfoca */
   -webkit-backdrop-filter: blur(4px);
   backdrop-filter: blur(4px);
-  border: 1px solid rgba(138, 99, 50, 0.9);
-  border-radius: 4px;
-  box-shadow: 0 0 3px 1px rgba(0, 0, 0, 0.45);
+  border: var(--g-thin-border);
+  border-radius: var(--g-thin-radius);
+  border-image: var(--g-thin-frame);
 }
 /* recuadro de arriba: 8/3/8/4 del panel + 2/6/2/6 del MarginContainer; 12 entre ícono y nombre */
 .gtip-head {
@@ -1518,10 +1475,10 @@ kbd {
   min-width: 0;
 }
 .gtip-sub {
-  color: var(--g-sub);
+  color: var(--g-subtitle);
 }
 .gtip-gray {
-  color: var(--g-gray);
+  color: var(--gtip-gray);
 }
 .gtip p {
   margin: 0;
@@ -1542,56 +1499,53 @@ kbd {
 
 /* el nombre y la rareza en el color de la rareza (ItemUIUtils.get_rarity_color, sin aclarar) */
 .g-common {
-  color: var(--g-text);
+  color: var(--g-rarity-common);
 }
 .g-uncommon {
-  color: #47c752;
+  color: var(--g-rarity-uncommon);
 }
 .g-rare {
-  color: #1c75ee;
+  color: var(--g-rarity-rare);
 }
 .g-epic {
-  color: #9b5bd8;
+  color: var(--g-rarity-epic);
 }
 .g-legendary {
-  color: #ff7221;
+  color: var(--g-rarity-legendary);
 }
 
-/* el ícono: 42 px, recortado con las esquinas del tooltip y el marco de su rareza encima
-   (ItemUIUtils.item_frame_styles): común en bronce; las demás con bisel, claro arriba y a la
-   izquierda, fuerte abajo y a la derecha (rarity_frame_tones) */
+/* el ícono: 42 px con el marco de su rareza encima, que sale 4 px por fuera (assets/ui/panels/rarity_*.png) */
 .gtip-icon {
+  --frame: var(--g-rarity-frame-common);
   flex: none;
   position: relative;
   width: 42px;
   height: 42px;
-  border-radius: 4px;
-  overflow: hidden;
-  box-shadow: 0 0 3px 1px rgba(0, 0, 0, 0.45);
 }
 .gtip-icon img {
   display: block;
   width: 100%;
   height: 100%;
+  border-radius: 3px;
 }
 .gtip-icon::after {
   content: '';
   position: absolute;
   inset: 0;
-  border: 1px solid rgba(138, 99, 50, 0.9);
-  border-radius: 4px;
+  border: 1px solid transparent;
+  border-image: var(--frame);
 }
-.gf-uncommon::after {
-  border-color: #bbfdac #3cf82a #3cf82a #bbfdac;
+.gf-uncommon {
+  --frame: var(--g-rarity-frame-uncommon);
 }
-.gf-rare::after {
-  border-color: #69d4f0 #026fcc #026fcc #69d4f0;
+.gf-rare {
+  --frame: var(--g-rarity-frame-rare);
 }
-.gf-epic::after {
-  border-color: #d69df9 #761de8 #761de8 #d69df9;
+.gf-epic {
+  --frame: var(--g-rarity-frame-epic);
 }
-.gf-legendary::after {
-  border-color: #facf69 #ee6102 #ee6102 #facf69;
+.gf-legendary {
+  --frame: var(--g-rarity-frame-legendary);
 }
 
 /* criaturas: mismo recuadro, con su captura y sus datos */
@@ -1611,7 +1565,7 @@ kbd {
   display: contents;
 }
 .tooltip-rows dt {
-  color: var(--g-sub);
+  color: var(--g-subtitle);
 }
 .tooltip-rows dd {
   margin: 0;
@@ -1626,17 +1580,18 @@ kbd {
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--text);
+  color: var(--g-text-soft);
   overflow: visible;
 }
 .lightbox::backdrop {
-  background: rgba(5, 4, 3, 0.9);
+  background: rgba(var(--dark), 0.92);
 }
 .lightbox img {
   display: block;
   max-width: 96vw;
   max-height: 88vh;
-  box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--slot-ring);
+  border: var(--g-window-border);
+  border-image: var(--g-window-frame);
 }
 .lightbox p {
   margin: 0.5rem 0 0;
@@ -1646,26 +1601,22 @@ kbd {
   position: fixed;
   top: 14px;
   right: 18px;
-  width: 42px;
-  height: 42px;
-  border: 0;
-  border-radius: 50%;
-  background: radial-gradient(circle at 50% 30%, #2c271f, #13110e 62%, #070605);
-  box-shadow: var(--medal-shadow);
-  color: var(--bone);
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   line-height: 1;
-  cursor: pointer;
 }
 
 /* ---------------------------------------------------------------- portada */
 
+/* el cuadro de la entrada, con el marco de las ventanas (el mismo de la web) */
 .home-banner {
   position: relative;
   display: flex;
   align-items: center;
-  min-height: 460px;
-  overflow: hidden;
+  width: var(--container-xl);
+  min-height: 420px;
+  margin: 1.5rem auto 0;
+  border: var(--g-window-border);
+  border-image: var(--g-window-frame);
 }
 .home-banner-bg {
   position: absolute;
@@ -1675,15 +1626,13 @@ kbd {
 .home-banner-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(3, 3, 3, 0.92) 0%, rgba(3, 3, 3, 0.7) 25%, rgba(3, 3, 3, 0.15) 50%), linear-gradient(0deg, rgba(5, 4, 3, 0.9), transparent 30%);
+  background: linear-gradient(90deg, rgba(var(--dark), 0.92), rgba(var(--dark), 0.7) 25%, rgba(var(--dark), 0.15) 50%), linear-gradient(0deg, rgba(var(--dark), 0.6), transparent 30%);
 }
 .home-banner-inner {
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: var(--container-xl);
-  margin: 0 auto;
-  padding: 0 1rem;
+  padding: 0 clamp(1rem, 4vw, 4rem);
 }
 .home-banner-content {
   display: flex;
@@ -1694,17 +1643,17 @@ kbd {
 }
 .home-banner-title {
   margin: 0;
-  font-family: var(--font-ui);
-  font-weight: 400;
-  font-size: clamp(1.7rem, 3.1vw, 2.4rem);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: clamp(2rem, 4vw, 3.2rem);
   line-height: 1.08;
   text-wrap: balance;
-  color: var(--bone);
+  color: var(--g-title-color);
 }
 .home-banner-text {
   margin: 0;
-  color: #c9c3b6;
-  font-size: 1.02rem;
+  color: var(--g-text-soft);
   line-height: 1.6;
 }
 .home-banner-ctas {
@@ -1714,20 +1663,21 @@ kbd {
   margin-top: 0.4rem;
 }
 
-/* franja de secciones: piedra a lo ancho, solo texto */
+/* las secciones: una ventana, solo texto */
 .separator {
-  background: var(--carved);
-  box-shadow: var(--panel-bevel);
-  border-top: 1px solid var(--bronze-dk);
-  border-bottom: 1px solid var(--bronze-dk);
+  width: var(--container-xl);
+  margin: 1.5rem auto 0;
+  background: var(--g-window-bg);
+  border: var(--g-window-border);
+  border-image: var(--g-window-frame);
+  box-shadow: var(--window-shadow);
 }
 .separator-inner {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1.5rem;
-  max-width: var(--container-xl);
-  margin: 0 auto;
-  padding: 1.75rem 1rem;
+  margin: 0;
+  padding: 1.75rem 1.5rem;
   list-style: none;
 }
 .separator-item {
@@ -1738,18 +1688,20 @@ kbd {
   color: inherit;
 }
 .separator-label {
-  font-family: var(--font-ui);
-  font-size: 1rem;
-  letter-spacing: 0.04em;
-  color: var(--bone);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: var(--g-title-size);
+  line-height: 1.2;
+  color: var(--g-title-color);
 }
 .separator-item:hover .separator-label {
-  color: var(--ember-hot);
+  color: var(--g-gold-bright);
 }
 .separator-desc {
   font-size: 0.9rem;
   line-height: 1.45;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 
 .home-grid {
@@ -1758,29 +1710,32 @@ kbd {
   gap: 1.5rem;
 }
 .home-box {
-  background: var(--carved);
-  box-shadow: var(--panel-bevel);
-  clip-path: var(--chipped);
+  background: var(--g-window-bg);
+  border: var(--g-window-border);
+  border-image: var(--g-window-frame);
+  box-shadow: var(--window-shadow);
 }
 .home-box-title {
   margin: 0;
   padding: 1.1rem 1.4rem 0.6rem;
-  background: var(--groove-line) bottom / 100% 2px no-repeat;
-  font-family: var(--font-ui);
-  font-weight: 400;
-  font-size: 1.15rem;
-  color: var(--bone);
+  background: var(--line) bottom / calc(100% - 1.5rem) 1px no-repeat;
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: 1.4rem;
+  line-height: 1.2;
+  color: var(--g-title-color);
 }
 .home-box-body {
   padding: 1.25rem 1.4rem 1.4rem;
 }
 .home-box-body h3 {
   margin: 1.1rem 0 0.4rem;
-  font-family: var(--font-ui);
-  font-weight: 400;
-  font-size: 0.85rem;
-  letter-spacing: 0.14em;
-  color: var(--light-grey);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: var(--g-section-size);
+  color: var(--g-title-color);
 }
 .home-box-body p {
   margin: 0 0 0.75rem;
@@ -1794,7 +1749,7 @@ kbd {
   padding: 0.5rem 0;
 }
 .home-list li + li {
-  background: var(--groove-line) top / 100% 2px no-repeat;
+  background: var(--line) top / 100% 1px no-repeat;
 }
 /* 404 */
 .notfound {
@@ -1806,30 +1761,22 @@ kbd {
 }
 .notfound-code {
   margin: 0;
-  font-family: var(--font-ui);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-variant-numeric: lining-nums;
   font-size: 4rem;
   line-height: 1;
-  color: var(--accent);
+  color: var(--g-title-color);
 }
 
 /* ---------------------------------------------------------------- pie */
-/* El pie propio de la wiki con el estilo del de la web: negro, filo de bronce, títulos en
-   adorn-serif y las redes en medallones. */
+/* El pie propio de la wiki con el estilo del de la web: cuero oscuro con el filo dorado. */
 
 .footer {
   position: relative;
-  background: var(--blk);
-  font-family: var(--font-ui);
-  color: #e3e3e3;
-}
-.footer::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: var(--bronze-dk);
+  background: linear-gradient(rgba(var(--dark), 0.45), rgba(var(--dark), 0.7)), var(--g-leather);
+  border-top: 1px solid var(--g-gilt);
 }
 .footer-inner {
   display: grid;
@@ -1861,22 +1808,21 @@ kbd {
 .footer-about p {
   max-width: 36ch;
   margin: 0;
-  font-family: var(--font-body);
   font-size: 0.92rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
 }
 .footer-about .footer-count {
   font-size: 0.85rem;
-  color: var(--input-placeholder);
+  color: var(--g-dim);
 }
 .footer-heading {
   margin: 0 0 0.25rem;
-  font-family: var(--font-ui);
-  font-weight: 400;
-  font-size: 0.9rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--bone);
+  font-family: var(--g-font-title);
+  font-weight: 700;
+  text-shadow: var(--g-title-shadow);
+  font-size: var(--g-title-size);
+  line-height: 1.2;
+  color: var(--g-title-color);
 }
 .footer-links {
   display: flex;
@@ -1889,12 +1835,11 @@ kbd {
   gap: 0.25rem 2.5rem;
 }
 .footer-links a {
-  font-family: var(--font-body);
-  font-size: 0.9rem;
-  color: var(--light-grey);
+  color: var(--g-muted);
+  font-size: 0.92rem;
 }
 .footer-links a:hover {
-  color: var(--accent);
+  color: var(--g-gold-bright);
 }
 .footer-socials {
   display: flex;
@@ -1903,14 +1848,13 @@ kbd {
 }
 .footer-bottom {
   padding-block: 1rem;
+  border-top: 1px solid var(--g-separator);
   text-align: center;
-  box-shadow: inset 0 2px 0 #050403, inset 0 3px 0 rgba(255, 255, 255, 0.04);
 }
 .footer-copy {
   margin: 0.15rem 0;
-  font-family: var(--font-body);
   font-size: 0.8rem;
-  color: var(--input-placeholder);
+  color: var(--g-dim);
 }
 
 /* ---------------------------------------------------------------- pantallas chicas (los cortes de la web) */
@@ -1946,8 +1890,10 @@ kbd {
     width: 280px;
     max-height: none;
     padding: 1.5rem 1rem;
-    background: var(--blk);
-    box-shadow: 1px 0 0 var(--bronze-dk);
+    background: var(--g-leather);
+    border: 0;
+    border-right: 1px solid var(--g-gilt);
+    border-image: none;
     transform: translateX(-105%);
     transition: transform 0.25s ease;
   }
@@ -1959,11 +1905,14 @@ kbd {
     position: fixed;
     inset: 0;
     z-index: 1400;
-    background: rgba(5, 4, 3, 0.82);
-    backdrop-filter: blur(4px);
+    background: var(--overlay-bg);
   }
   .separator-inner {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .home-banner,
+  .separator {
+    width: calc(100% - 2rem); /* el mismo margen que .layout */
   }
   .home-grid {
     grid-template-columns: 1fr;
@@ -2010,9 +1959,6 @@ kbd {
   .search-key {
     display: none;
   }
-  .article {
-    padding: 1.1rem 1rem 1.75rem;
-  }
   .infobox {
     float: none;
     width: auto;
@@ -2021,9 +1967,13 @@ kbd {
   }
   .home-banner {
     min-height: 0;
+    margin-top: 1rem;
+  }
+  .separator {
+    margin-top: 1rem;
   }
   .home-banner-overlay {
-    background: linear-gradient(0deg, rgba(3, 3, 3, 0.92) 0%, rgba(3, 3, 3, 0.6) 60%, rgba(3, 3, 3, 0.3) 100%);
+    background: linear-gradient(0deg, rgba(var(--dark), 0.92), rgba(var(--dark), 0.6) 60%, rgba(var(--dark), 0.3));
   }
   .home-banner-content {
     max-width: 100%;

@@ -7,10 +7,9 @@ La wiki del juego para jugadores, en [wiki.vetusrex.online](https://wiki.vetusre
   tooltips de objetos y criaturas al pasar el mouse, como Wowhead.
 - **Conectada al juego:** cada página sale de los datos que exporta el juego
   (`generado/datos/es.json` y `en.json`). Si cambia el juego, se exporta y la wiki cambia.
-- **La cara de la web:** los colores, las fuentes, los paneles tallados y los botones de
-  medallón de [vetusrex.online](https://vetusrex.online) (repo `vetus-rex-web`, `src/index.css`).
-  La wiki es un sitio aparte, con su propia barra y su propio pie, pero se ve de la misma familia.
-  Con menos adorno: ver "Estilo".
+- **La cara del juego:** la misma interfaz que el juego y que [vetusrex.online](https://vetusrex.online)
+  (repo `vetus-rex-web`): ventanas de cuero, botones y letras. La wiki es un sitio aparte, con su
+  propia barra y su propio pie. Ver "Estilo".
 - **El tooltip del juego:** el de los objetos es copia del que se ve adentro del juego
   (`scenes/ui/ItemTooltip.tscn`): mismos recuadros, colores, marco de rareza en el ícono y fuente.
 - **Ver en 3D:** las fichas de armas, armaduras, criaturas y personajes tienen el modelo del juego
@@ -40,24 +39,30 @@ del juego a `public/` y achican las capturas de `imagenes/` a WebP.
 | `lib/` | Lo que no dibuja: el contrato con los datos (`model.ts`), direcciones (`routes.ts`), textos en los dos idiomas (`i18n.ts`), búsqueda, formatos, el tooltip del juego (`game-tooltip.ts`) | Sí |
 | `components/` | El marco (`Shell.tsx`: barra, menú, pie), las fichas y las páginas de cada sección (`pages/`) | Sí |
 | `app/` | Las rutas de Next: una por idioma (`(es)`, `(en)`), el 404, el sitemap y el JSON que usa el navegador (`datos/wiki-*.json`) | Rara vez |
-| `styles/wiki.css` | Todo el estilo: los tokens de la web, el tooltip del juego, los cortes para celular | Sí |
+| `styles/wiki.css` | Todo el estilo: cómo se arman las piezas del juego, su tooltip, los cortes para celular | Sí |
+| `styles/game-ui.css`, `public/game-ui/` | La interfaz del juego (colores, marcos, texturas y fuentes). Los escribe la web: ver "Estilo" | No |
 | `scripts/` | `assets.mjs` (capturas e íconos), `postbuild.mjs` (revisa `out/`), `serve.mjs` (sirve como GitHub Pages), `e2e.mjs` (navegador) | Rara vez |
 | `tests/` | Pruebas de compuerta (vitest) | Sí |
-| `public/` | Logo y banner (los de la web), favicon, fuentes, `CNAME`, `robots.txt` | Sí |
+| `public/` | Logo y banner (los de la web), favicon, `CNAME`, `robots.txt` | Sí |
 
 ## Estilo
 
-Menos es más. Lo que hace que se vea Vetus Rex se queda:
+La wiki se ve como el juego: ventanas de cuero con marco de oro, botones de piedra ceniza y de brasa,
+títulos en Alegreya SC. Los colores, marcos, texturas y fuentes son los tokens `--g-*` de
+`styles/game-ui.css`, que sale de `assets/ui/Theme.tres` del juego. **No se edita a mano**: si cambia la
+interfaz del juego, correr `npm run game-ui` en `vetus-rex-web`, que lo escribe acá y en la web.
 
-- la piedra: los paneles con bordes astillados (`--carved` + `--chipped`) y los recuadros tallados
-  de tablas, contenidos y pestañas (los objetos van sueltos: ya tienen el marco de su ícono);
-- los botones de medallón con su aro de bronce;
-- el logo, adorn-serif en los títulos, el arte del banner y los colores de rareza del juego.
+- Ventana de cuero: el menú, la ficha, las tablas, las recetas y las cajas de la portada.
+- El texto del artículo va directo sobre la página, sin fondo ni borde, como las noticias de la web.
+- Tarjetas y capturas: el borde fino de la galería de la web, con la imagen hasta el borde.
+- El fondo de la página es casi negro (`--page`), bastante más oscuro que las ventanas.
+- Los botones miden todos lo mismo: 36 px, como en el juego.
+- Los colores de rareza son exactamente los del juego.
 
 Lo que no va:
 
-- **Títulos en degradado ni enormes.** Un solo color (`--bone`), o el de la rareza en los objetos.
-- **Íconos de sección.** El menú y la franja de la portada son texto; un ícono dibujado solo va
+- **Títulos en degradado ni enormes.** Un solo color (el dorado del juego), o el de la rareza en los objetos.
+- **Íconos de sección.** El menú y las secciones de la portada son texto; un ícono dibujado solo va
   adentro de un botón. Los dibujos de la wiki son los objetos del juego.
 - **Etiquetas con gema** debajo del título: tipo, rareza, nivel y rango ya están en la primera
   oración y en la ficha.
@@ -99,10 +104,8 @@ de la wiki vieja ya no existe, si un enlace interno apunta a una página que no 
 
 ## Fuentes
 
-- **Candara**, el texto, igual que la web (copiada de `vetus-rex-web/src/assets`).
-- **adorn-serif**, títulos y menús, del kit de Adobe Fonts de la web (`use.typekit.net/mer2bye.css`).
-- **Fira Sans**, solo en el tooltip de objetos: es la fuente de la UI del juego. Licencia OFL en
-  `public/fonts/FiraSans-OFL.txt`.
+Las dos del juego, en `public/game-ui/` (recortadas a los caracteres que usan los sitios) y con su
+licencia OFL al lado: **Fira Sans** para el texto y **Alegreya SC** para títulos y pestañas.
 
 ## Pruebas
 

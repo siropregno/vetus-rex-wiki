@@ -32,9 +32,7 @@ export default function Variantes({ label, options }: { label: string; options: 
     <details className="variants" ref={box}>
       <summary className="variants-toggle" aria-label={`${label}: ${current.name}`}>
         {current.name}
-        <span className="variants-arrow" aria-hidden>
-          ▼
-        </span>
+        <span className="variants-arrow" aria-hidden />
       </summary>
       <ul className="variants-menu">
         {options.map((o) => (

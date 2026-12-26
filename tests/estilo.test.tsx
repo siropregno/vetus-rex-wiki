@@ -1,8 +1,8 @@
-// La cara de la wiki: poco adorno y piedra. Lo que no tiene que volver (íconos de sección,
-// etiquetas con gema, títulos en degradado, cuadros vacíos de "sin imagen"), lo que no se toca (los
-// paneles astillados, los botones de medallón, las pestañas talladas) y que, al sacar las
-// etiquetas, lo que decían siga estando en la ficha. Las reglas, arriba de todo en styles/wiki.css.
-import { readFileSync } from 'node:fs'
+// La cara de la wiki: la interfaz del juego y poco adorno. Lo que no tiene que volver (íconos de
+// sección, etiquetas con gema, títulos en degradado, cuadros vacíos de "sin imagen"), las piezas del
+// juego (ventanas de cuero, cápsulas, pestañas) armadas con sus tokens, y que lo que decían las
+// etiquetas siga estando en la ficha. Las reglas, arriba de todo en styles/wiki.css.
+import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
@@ -24,7 +24,11 @@ const rendered = await Promise.all(
   LANGS.flatMap((lang) => allPages(wiki(lang).m).map(async (page) => ({ lang, page, name: `${lang} ${JSON.stringify(page)}`, out: await html(lang, page) }))),
 )
 
-const css = readFileSync(path.resolve(import.meta.dirname, '../styles/wiki.css'), 'utf-8').replace(/\/\*[\s\S]*?\*\//g, '')
+const root = path.resolve(import.meta.dirname, '..')
+const read = (file: string) => readFileSync(path.join(root, file), 'utf-8').replace(/\/\*[\s\S]*?\*\//g, '')
+const css = read('styles/wiki.css')
+/** Los tokens del juego: los escribe scripts/game_ui.py de la web. */
+const game = read('styles/game-ui.css')
 
 /** Lo que declara la regla con exactamente este selector (solo o en una lista). */
 function rule(selector: string): string {
@@ -86,42 +90,72 @@ describe('sin adornos de más', () => {
     for (const { name, out } of rendered) expect(out, name).not.toMatch(/<figure class="infobox-image"><\/figure>|class="card-image"><\/div>|noimg/)
   })
 
-  it('ningún texto en degradado', () => {
+  it('ningún texto en degradado: los títulos, en el dorado del juego', () => {
     expect(css).not.toMatch(/background-clip:\s*text|text-fill-color/)
-    for (const s of [".title:not([class*='r-'])", '.content-header-title', '.home-banner-title']) expect(rule(s)).toContain('color: var(--bone)')
+    for (const s of [".title:not([class*='r-'])", '.content-header-title', '.home-banner-title']) expect(rule(s)).toContain('color: var(--g-title-color)')
   })
 })
 
-describe('lo que hace que se vea Vetus Rex', () => {
-  it('los paneles son de piedra con bordes astillados', () => {
-    for (const s of ['.article', '.infobox', '.home-box', '.card-link', '.recipe-card']) {
-      expect(rule(s), s).toContain('clip-path: var(--chipped)')
-      expect(rule(s), s).toContain('var(--carved')
+describe('la interfaz del juego', () => {
+  it('las ventanas son de cuero con el marco de oro', () => {
+    for (const s of ['.sidebar', '.infobox', '.home-box', '.separator', '.wikitable', '.recipe-card']) {
+      expect(rule(s), s).toMatch(/background: var\(--g-window(-low)?-bg\)/)
+      expect(rule(s), s).toContain('border-image: var(--g-window-frame)')
     }
   })
 
-  it('los botones son los del juego: cápsula con aro de bronce y medallones', () => {
-    expect(rule('.button-b')).toContain('var(--gold-ring) border-box')
-    expect(rule('.button-a')).toContain('var(--face-ember)')
-    expect(rule('.medal-button')).toContain('var(--medal-shadow)')
-    expect(rule('.footer-socials a')).toContain('var(--medal-shadow)')
+  it('el texto del artículo va directo sobre la página, sin fondo ni borde', () => {
+    for (const s of ['.article', '.article-body', '.content']) expect(rule(s), s).not.toMatch(/background|border/)
   })
 
-  it('las tablas, los contenidos y el texto de las misiones van en su recuadro; los objetos, sueltos', () => {
-    expect(rule('.wikitable')).toContain('box-shadow: var(--panel-bevel)')
+  it('las tarjetas y las capturas llevan el borde fino de la galería de la web, sin cuero', () => {
+    for (const s of ['.card-link', '.gallery img']) {
+      expect(rule(s), s).toContain('border-image: var(--g-chat-frame)')
+      expect(rule(s), s).toContain('background: var(--g-thin-solid)')
+    }
+  })
+
+  it('los botones son las cápsulas del juego y miden todos lo mismo', () => {
+    expect(rule('.button-b')).toContain('--face: var(--g-btn-dark-normal)')
+    expect(rule('.button-a')).toContain('--face: var(--g-btn-ember-normal)')
+    expect(css.match(/height: var\(--g-btn-height\)/g)).toHaveLength(1)
+    expect(css).not.toContain('button-sm')
+    for (const s of ['.medal-button', '.footer-socials a', '.lightbox-close']) expect(rule(s), s).toContain('background: var(--g-round-normal)')
+  })
+
+  it('las categorías de la lista de objetos son las pestañas del juego', () => {
+    expect(rule('.tab')).toContain('border-image: var(--g-tab-frame)')
+    expect(rule('.tab.active')).toContain('--tab: var(--g-tab-open)')
     expect(rule('.item-grid li')).not.toMatch(/background|box-shadow/)
-    for (const s of ['.toc', '.quest-text']) expect(rule(s), s).toContain('box-shadow: var(--slot-shadow)')
   })
 
-  it('las categorías de la lista de objetos van en recuadros tallados', () => {
-    expect(rule('.tabs')).toContain('var(--slot-ring)')
-    expect(rule('.tab.active')).toContain('background: var(--panel-2)')
+  it('las rarezas son exactamente las del juego', () => {
+    for (const r of ['common', 'uncommon', 'rare', 'epic', 'legendary']) {
+      expect(rule(`.r-${r}`)).toContain(`color: var(--g-rarity-${r})`)
+      expect(rule(`.g-${r}`)).toContain(`color: var(--g-rarity-${r})`)
+    }
   })
 
-  it('todas las variables que se usan están definidas', () => {
-    const defined = new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]))
-    const missing = [...css.matchAll(/var\((--[\w-]+)/g)].map((m) => m[1]).filter((v) => !defined.has(v))
+  it('el fondo de la página es bastante más oscuro que las ventanas', () => {
+    const light = (hex: string) => [1, 3, 5].reduce((sum, i, n) => sum + parseInt(hex.slice(i, i + 2), 16) * [0.2126, 0.7152, 0.0722][n], 0)
+    const page = css.match(/--page: (#\w{6})/)![1]
+    const panel = game.match(/--g-panel: (#\w{6})/)![1]
+    expect(light(panel) / light(page)).toBeGreaterThan(3)
+  })
+
+  it('los colores salen del juego: en wiki.css no hay ninguno escrito a mano, salvo el fondo y sus sombras', () => {
+    const rules = css.replace(/:root \{[\s\S]*?\n\}/, '')
+    expect(rules.match(/#[0-9a-f]{3,8}\b|rgba?\((?!var)[^)]*\)/gi)).toEqual(['#000', '#bebebe']) // la máscara del fondo y el gris de Godot del tooltip
+    expect(css + read('components/root.tsx')).not.toMatch(/Candara|adorn|typekit/i)
+  })
+
+  it('todas las variables que se usan están definidas y las texturas y fuentes existen', () => {
+    const defined = new Set([...(css + game).matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]))
+    const missing = [...(css + game).matchAll(/var\((--[\w-]+)/g)].map((m) => m[1]).filter((v) => !defined.has(v))
     expect(missing).toEqual([])
+    const files = [...(css + game + read('components/root.tsx')).matchAll(/["'(](\/(?:game-ui|banner)[^"')]*)["')]/g)].map((m) => m[1])
+    expect(files.length).toBeGreaterThan(5)
+    expect(files.filter((f) => !existsSync(path.join(root, 'public', f)))).toEqual([])
   })
 })
 
@@ -132,7 +166,7 @@ describe('ver en 3D no es adorno', () => {
       if (page.kind !== 'entry' || (page.section !== 'items' && page.section !== 'creatures' && page.section !== 'npcs')) continue
       if (!view3d(page.section, page.id)) continue
       n++
-      expect(slice(out, 'aside', 'infobox'), name).toMatch(/class="(button-b button-sm visor3d-open|visor3d-stage)"/)
+      expect(slice(out, 'aside', 'infobox'), name).toMatch(/class="(button-b visor3d-open|visor3d-stage)"/)
     }
     // todas las criaturas y los personajes, y buena parte de los objetos, en los dos idiomas
     expect(n).toBeGreaterThan(100)
