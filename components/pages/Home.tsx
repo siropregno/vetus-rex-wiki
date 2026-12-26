@@ -1,4 +1,4 @@
-// La portada. Arriba, el banner con el arte del juego y la franja de piedra con las secciones.
+// La portada. Arriba, el banner con el arte del juego y la ventana con las secciones.
 // Abajo, los objetos más raros y para empezar.
 import type { ReactNode } from 'react'
 import { faArrowRight } from '@fortawesome/free-solid-svg-icons'
@@ -19,7 +19,7 @@ function Box({ title, children }: { title: string; children: ReactNode }) {
   )
 }
 
-/** El banner y la franja de secciones: van a lo ancho, arriba del menú lateral. */
+/** El banner y las secciones, arriba del menú lateral. */
 export function HomeHero({ w }: { w: W }) {
   const { t } = w
   return (

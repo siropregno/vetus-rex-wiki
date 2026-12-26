@@ -100,11 +100,11 @@ await check('portada: la barra propia de la wiki, sin la de la web', async (page
 })
 
 // Lo que el navegador termina dibujando (tests/estilo.test.tsx mira el HTML y el CSS por separado).
-await check('estilo: títulos de un color, piedra astillada, botones con aro e íconos nítidos', async (page) => {
+await check('estilo: títulos de un color, las piezas del juego, botones de un tamaño e íconos nítidos', async (page) => {
   const style = (sel, prop) => page.locator(sel).first().evaluate((el, p) => getComputedStyle(el).getPropertyValue(p), prop)
   for (const [url, title, panel] of [
     ['/', '.home-banner-title', '.home-box'],
-    ['/objetos/', '.content-header-title', '.article'],
+    ['/objetos/', '.content-header-title', '.wikitable'],
     ['/zonas/', '.content-header-title', '.card-link'],
     ['/objetos/redemption_sword', '.title', '.infobox'],
     ['/criaturas/spider_matriarch', '.title', '.infobox'],
@@ -112,13 +112,18 @@ await check('estilo: títulos de un color, piedra astillada, botones con aro e �
     await page.goto(BASE + url)
     assert((await style(title, 'background-image')) === 'none', `${url}: el título tiene degradado`)
     assert((await style(title, '-webkit-text-fill-color')) === (await style(title, 'color')), `${url}: el título no va en su color`)
-    assert((await style(panel, 'clip-path')).startsWith('polygon('), `${url}: ${panel} perdió los bordes de piedra`)
+    assert((await style(title, 'font-family')).includes('Alegreya SC'), `${url}: el título no va en la letra del juego`)
+    assert((await style(panel, 'border-image-source')).startsWith('url('), `${url}: ${panel} perdió el marco del juego`)
     assert((await page.locator('.sidebar svg').count()) === 0, `${url}: volvieron los íconos del menú`)
-    assert((await style('.header-official', 'border-radius')) === '999px', `${url}: el botón perdió la cápsula`)
+    const heights = await page.locator('.button-a:visible, .button-b:visible').evaluateAll((all) => [...new Set(all.map((b) => b.offsetHeight))])
+    assert(heights.length === 1 && heights[0] === 36, `${url}: los botones miden ${heights}`)
+    const fonts = await page.evaluate(async () => { await document.fonts.ready; return [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family.replace(/['"]/g, '')) })
+    assert(fonts.includes('Alegreya SC') && fonts.includes('Fira Sans'), `${url}: no cargaron las fuentes (${fonts})`)
+    assert((await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, `${url}: la página se sale de la pantalla`)
   }
-  // épico: el título va en el color de la rareza
+  // épico: el título va en el color exacto de la rareza (ItemUIUtils.gd)
   await page.goto(BASE + '/objetos/redemption_sword')
-  assert((await style('.title', 'color')) === 'rgb(166, 107, 224)', 'el título de un épico no es violeta')
+  assert((await style('.title', 'color')) === 'rgb(155, 91, 216)', 'el título de un épico no es violeta')
   // el ícono de 56 px, al doble: estirado a todo el ancho se ve borroso
   const box = await page.locator('.infobox-icon img').boundingBox()
   assert(Math.round(box.width) === 112, `el ícono de la ficha mide ${box.width}`)

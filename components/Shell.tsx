@@ -1,7 +1,6 @@
 // El marco de todas las páginas. La wiki es un sitio aparte de la web (vetusrex.online), con su
-// propia barra y su propio pie, pero de la misma familia: el negro de la barra con el filo de
-// bronce, el logo, los botones de medallón, la piedra tallada y el menú de idioma con bandera. El
-// menú lateral es solo texto.
+// propia barra y su propio pie, pero con la misma cara: la interfaz del juego (styles/game-ui.css),
+// el logo y el menú de idioma con bandera. El menú lateral es solo texto.
 // Estructura de wiki: arriba la búsqueda (Fandom, Wowhead), a la izquierda el menú (Wikipedia).
 import type { ReactNode } from 'react'
 import { faInstagram, faXTwitter, faYoutube } from '@fortawesome/free-brands-svg-icons'
@@ -49,7 +48,7 @@ export default function Shell({ w, page, hero, children }: { w: W; page: Page; h
               <Fa icon={faDice} />
             </RandomPage>
             <LangMenu current={lang} hrefs={hrefs} label={t.changeLanguage} />
-            <a className="button-b button-sm header-official" href={official}>
+            <a className="button-b header-official" href={official}>
               {t.official} <Fa icon={faArrowUpRightFromSquare} />
             </a>
           </div>

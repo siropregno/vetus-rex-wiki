@@ -26,7 +26,7 @@ export default function Visor3D({ view, labels, start = false, children }: { vie
     return (
       <>
         {children}
-        <button type="button" className="button-b button-sm visor3d-open" onClick={() => setOpen(true)}>
+        <button type="button" className="button-b visor3d-open" onClick={() => setOpen(true)}>
           <Fa icon={faCube} /> {labels.open}
         </button>
       </>

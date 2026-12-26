@@ -5,6 +5,7 @@ import type { ReactNode } from 'react'
 import { strings } from '@/lib/i18n'
 import type { Lang } from '@/lib/model'
 import { SITE } from '@/lib/routes'
+import '@/styles/game-ui.css'
 import '@/styles/wiki.css'
 
 export function rootMetadata(lang: Lang): Metadata {
@@ -18,17 +19,15 @@ export function rootMetadata(lang: Lang): Metadata {
   }
 }
 
-export const rootViewport: Viewport = { themeColor: '#050403', colorScheme: 'dark' }
+export const rootViewport: Viewport = { themeColor: '#050302', colorScheme: 'dark' }
 
 export function RootLayout({ lang, children }: { lang: Lang; children: ReactNode }) {
   return (
     <html lang={lang}>
       <head>
-        {/* Las fuentes de la web (vetus-rex-web, src/index.css): adorn-serif (Adobe Fonts, el mismo
-            kit) para títulos y menús, Candara para el texto. */}
-        <link rel="preconnect" href="https://use.typekit.net" crossOrigin="" />
-        <link rel="stylesheet" href="https://use.typekit.net/mer2bye.css" />
-        <link rel="preload" href="/fonts/Candara.woff2" as="font" type="font/woff2" crossOrigin="" />
+        {/* Las letras del juego (styles/game-ui.css): Fira Sans para el texto, Alegreya SC para los títulos. */}
+        <link rel="preload" href="/game-ui/FiraSans-Regular.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <link rel="preload" href="/game-ui/AlegreyaSC-Bold.woff2" as="font" type="font/woff2" crossOrigin="" />
       </head>
       <body>{children}</body>
     </html>
