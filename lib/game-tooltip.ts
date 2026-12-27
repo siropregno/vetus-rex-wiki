@@ -9,8 +9,8 @@
 //
 //   recuadro de arriba: ícono con el marco de su rareza, nombre en el color de la rareza y
 //                       debajo el tipo (en equipo: "Una mano · Mano principal")
-//   recuadro de abajo:  equipo:  las líneas base en marfil (BonusStats), los atributos en
-//                                celeste y los efectos en verde (SpecialEffects)
+//   recuadro de abajo:  equipo:  las líneas base en marfil (BonusStats), la pasiva en verde
+//                                (Passive) y los atributos en celeste (SpecialEffects)
 //                       lo demás: la descripción en gris, el efecto de uso en verde con
 //                                "Clic derecho para usar." en gris, y el resto en verde
 //                                (SpecialEffects, cuyo color de fábrica es verde)

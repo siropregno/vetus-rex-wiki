@@ -192,6 +192,8 @@ await check('tooltip de un objeto: el del juego', async (page) => {
   assert(await tip.locator('.gtip-name.g-epic').isVisible(), 'el nombre no va en el color de la rareza')
   assert(await tip.locator('.gtip-icon.gf-epic').isVisible(), 'el ícono no lleva el marco de su rareza')
   assert((await tip.locator('.gtip-attr').innerText()).includes('Vitalidad +5'), 'falta el atributo en celeste')
+  const body = await tip.innerText()
+  assert(body.includes('Pasiva:') && body.indexOf('Pasiva:') < body.indexOf('Vitalidad +5'), 'la pasiva no va antes de los atributos')
   assert((await tip.locator('.gtip-rarity').innerText()) === 'Épico', 'falta la rareza al pie')
   const font = await tip.locator('.gtip').evaluate((el) => getComputedStyle(el).fontFamily)
   assert(font.includes('Fira Sans'), `la fuente es ${font}`)
