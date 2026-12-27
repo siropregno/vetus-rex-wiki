@@ -124,8 +124,10 @@ licencia OFL al lado: **Fira Sans** para el texto y **Alegreya SC** para título
 
 ## Cada vez que cambian los datos
 
-Lo hace solo `.github/workflows/datos.yml`: todos los días mira qué build tienen los jugadores (el
-manifiesto del launcher) y, si la wiki es de otra, exporta ese commit, lo sube a `main` y publica.
+Lo hace solo `.github/workflows/datos.yml`: mira qué build tienen los jugadores (el manifiesto del
+launcher) y, si la wiki es de otra, exporta ese commit, lo sube a `main` y publica. Lo dispara la
+build del juego al publicar un PR con la etiqueta `release`; además corre todos los días, por si ese
+aviso falla.
 Si faltan páginas que estaban, no publica: para sacar algo a propósito se corre a mano con "Aceptar que
 falten páginas". Necesita estos secretos del repo:
 

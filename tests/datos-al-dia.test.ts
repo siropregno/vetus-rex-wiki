@@ -27,6 +27,20 @@ describe('de qué build son los datos', () => {
   })
 })
 
+describe('datos.yml', () => {
+  const yml = readFileSync(path.join(process.cwd(), '.github', 'workflows', 'datos.yml'), 'utf-8')
+
+  it('importa el juego con el mismo Blender que su build, no con el de apt', () => {
+    expect(yml).toContain('bash juego/tools/ci/install_blender.sh ~/blender')
+    expect(yml).not.toMatch(/apt-get install[^\n]*\bblender\b/)
+    expect(yml.indexOf('install_blender.sh ~/blender')).toBeLessThan(yml.indexOf('--headless --import'))
+  })
+
+  it('se puede disparar desde la build del juego', () => {
+    expect(yml).toMatch(/^  workflow_dispatch:/m)
+  })
+})
+
 describe('páginas perdidas en una exportación', () => {
   it('las nombra, y no se queja de las nuevas', () => {
     const before = { creatures: { pombero: {}, lobizon: {} }, items: { fire_bow: {} } }

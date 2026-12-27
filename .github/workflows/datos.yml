@@ -1,8 +1,9 @@
 name: Datos del juego
 
 # Pone la wiki al día con la build que tienen los jugadores: exporta los datos y los modelos 3D de
-# ese commit del juego, los sube a main y publica. Corre todos los días y a mano (Actions > Datos
-# del juego > Run workflow). Si ya está al día, termina en segundos.
+# ese commit del juego, los sube a main y publica. La dispara la build del juego cuando publica un
+# PR con la etiqueta "release" (job "wiki" de su build.yml); además corre todos los días, por si ese
+# aviso falla, y a mano (Actions > Datos del juego > Run workflow). Si ya está al día, termina en segundos.
 #
 # Secretos (Settings > Secrets and variables > Actions):
 # - GAME_REPO_TOKEN: token de GitHub que solo pueda LEER siropregno/Vetus-Rex (fine-grained,
@@ -85,11 +86,16 @@ jobs:
           token: ${{ secrets.GAME_REPO_TOKEN }}
           persist-credentials: false
 
-      # Lo mismo que hace tests.yml del juego para importar el proyecto.
+      # El mismo Blender que la build del juego, con su script: el de apt importa los .blend con
+      # otros materiales, y los modelos de "Ver en 3D" saldrían distintos.
+      - name: Blender (cache)
+        uses: actions/cache@v4
+        with:
+          path: ~/blender
+          key: blender-linux-${{ hashFiles('juego/tools/ci/install_blender.sh') }}
+
       - name: Blender (para importar los .blend)
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends blender python3-numpy
+        run: bash juego/tools/ci/install_blender.sh ~/blender
 
       - name: Godot ${{ env.GODOT_VERSION }}
         run: |
