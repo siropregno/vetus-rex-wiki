@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { clientData, type ItemTip } from '@/lib/client-data'
 import { load } from '@/lib/data'
 import { LANGS } from '@/lib/model'
-import { gameTooltip, isAttribute, isEffect, isTag } from '@/lib/game-tooltip'
+import { gameTooltip, isAttribute, isEffect, isTag, SHOW_DESCRIPTION } from '@/lib/game-tooltip'
 
 describe('clasificar líneas', () => {
   it('atributos: "Nombre +N" o "+N%", sin dos puntos', () => {
@@ -90,6 +90,15 @@ describe.each(LANGS)('con los datos del juego en %s', (lang) => {
       expect([...shown].sort(), it.id).toEqual(it.stats.filter((l) => !isTag(l)).sort())
       expect(tags.length > 0 ? it.stats.filter(isTag).join(' · ') : '', it.id).toBe(tags.join(' · '))
     }
+  })
+
+  it('de lo que es equipo, solo las de Redención y las de Fuego muestran su descripción', () => {
+    const shown = Object.values(m.items).filter((it) => {
+      const g = (tips[`items/${it.id}`] as ItemTip).game
+      if (g.description) expect(g.description, it.id).toBe(it.description)
+      return g.equipable && g.description
+    })
+    expect(shown.map((it) => it.id).sort()).toEqual([...SHOW_DESCRIPTION].sort())
   })
 
   it('armas y armaduras son equipo; materiales y consumibles no', () => {
