@@ -112,6 +112,24 @@ await check('portada: la imagen de borde a borde y la ventana encima, sin tapar 
   }
 })
 
+// El texto contra el punto más claro de la imagen que tiene detrás: 4,5:1 (WCAG AA). Como en la web.
+await check('portada: el texto se lee sobre la imagen', async (page) => {
+  const light = (rgb) => rgb.map((v) => v / 255).map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)).reduce((sum, v, i) => sum + v * [0.2126, 0.7152, 0.0722][i], 0)
+  for (const width of [1920, 1280, 1200, 1000, 800, 700, 390]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto(BASE + '/')
+    const text = page.locator('.home-banner-text')
+    const ink = await text.evaluate((el) => getComputedStyle(el).color.match(/[\d.]+/g).slice(0, 3).map(Number))
+    const clip = await text.boundingBox()
+    await page.addStyleTag({ content: '.home-banner-content { visibility: hidden }' })
+    const px = await sharp(await page.screenshot({ clip })).removeAlpha().raw().toBuffer()
+    let back = 0
+    for (let i = 0; i < px.length; i += 3) back = Math.max(back, light([px[i], px[i + 1], px[i + 2]]))
+    const contrast = (light(ink) + 0.05) / (back + 0.05)
+    assert(contrast >= 4.5, `${width}: ${contrast.toFixed(1)}:1`)
+  }
+})
+
 // Lo que el navegador termina dibujando (tests/estilo.test.tsx mira el HTML y el CSS por separado).
 await check('estilo: títulos de un color, las piezas del juego, botones de un tamaño e íconos nítidos', async (page) => {
   const style = (sel, prop) => page.locator(sel).first().evaluate((el, p) => getComputedStyle(el).getPropertyValue(p), prop)
