@@ -4,7 +4,7 @@
 //
 // El exportador manda las líneas del tooltip en una sola lista (WikiExport.gd, _stat_lines):
 //   [tipo de arma] [ranura] [Daño] [Velocidad] [Armadura] [Rango] [Nivel requerido]
-//   [efecto "Pasiva: ..."] [atributos "Vitalidad +5"] [Material] [efecto "Uso: ..."] [Peso]
+//   [atributos "Vitalidad +5"] [efecto "Pasiva: ..."] [Material] [efecto "Uso: ..."] [Peso]
 // Acá se reparten como las muestra el juego:
 //
 //   recuadro de arriba: ícono con el marco de su rareza, nombre en el color de la rareza y
