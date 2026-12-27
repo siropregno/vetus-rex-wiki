@@ -11,7 +11,7 @@
    "slot": "MAIN_HAND",
    "weapon_type": "one_handed",
    "two_handed": false,
-   "model": "m/bec6f71d1d127ec8.glb",
+   "model": "m/5bca4a47bee7c4b6.glb",
    "glow": "#2eff38"
   },
   "redemption_staff": {
@@ -32,8 +32,22 @@
    "slot": "MAIN_HAND",
    "weapon_type": "bow",
    "two_handed": true,
-   "model": "m/9a9ea2fe8f2e3636.glb",
+   "model": "m/aea40596803e2af2.glb",
    "glow": "#2eff38"
+  },
+  "fire_sword": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "one_handed",
+   "two_handed": false,
+   "model": "m/a913fcee4d7281d4.glb",
+   "glow": "#ffd826"
+  },
+  "fire_bow": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "bow",
+   "two_handed": true,
+   "model": "m/74ef38ef6dc25aae.glb",
+   "glow": "#ffd826"
   },
   "scythe": {
    "slot": "MAIN_HAND",
@@ -347,11 +361,26 @@
    "slot": "",
    "two_handed": false,
    "model": "m/2171ce3ea4b57b7a.glb"
+  },
+  "ore_bronze": {
+   "slot": "",
+   "two_handed": false,
+   "model": "m/5d138fbe117ba458.glb"
+  },
+  "ore_iron": {
+   "slot": "",
+   "two_handed": false,
+   "model": "m/fbba1f9a3a7e7291.glb"
+  },
+  "ore_steel": {
+   "slot": "",
+   "two_handed": false,
+   "model": "m/2a471cd54dfdd873.glb"
   }
  },
  "creatures": {
   "tiny_forest_spider": {
-   "model": "m/c3e40b7fee2ab386.glb",
+   "model": "m/0098c151ef5d597f.glb",
    "scale": 0.55,
    "animations": [
     "attack",
@@ -362,7 +391,7 @@
    ]
   },
   "medium_forest_spider": {
-   "model": "m/c3e40b7fee2ab386.glb",
+   "model": "m/0098c151ef5d597f.glb",
    "scale": 0.8,
    "animations": [
     "attack",
@@ -373,7 +402,7 @@
    ]
   },
   "forest_spider": {
-   "model": "m/c3e40b7fee2ab386.glb",
+   "model": "m/0098c151ef5d597f.glb",
    "scale": 1,
    "animations": [
     "attack",
@@ -383,8 +412,17 @@
     "walk"
    ]
   },
+  "pombero": {
+   "model": "m/132c6a777dd5d39e.glb",
+   "scale": 1,
+   "animations": [
+    "attack",
+    "idle",
+    "walk"
+   ]
+  },
   "fire_spider": {
-   "model": "m/2af3ead247caeca8.glb",
+   "model": "m/3b1ef760d302e1fd.glb",
    "scale": 1.25,
    "animations": [
     "attack",
@@ -394,8 +432,17 @@
     "walk"
    ]
   },
+  "lobizon": {
+   "model": "m/0c5c070f32b594a2.glb",
+   "scale": 1,
+   "animations": [
+    "attack",
+    "idle",
+    "walk"
+   ]
+  },
   "spider_matriarch": {
-   "model": "m/c3e40b7fee2ab386.glb",
+   "model": "m/0098c151ef5d597f.glb",
    "scale": 2,
    "animations": [
     "attack",
@@ -437,9 +484,9 @@
    "hair": 1,
    "hair_color": 0,
    "outfit": [
-    "m/24cc987b7a0ab39a.webp",
-    "m/24cc987b7a0ab39a.webp",
-    "m/24cc987b7a0ab39a.webp"
+    "m/b7209271d6bd1dcb.webp",
+    "m/b7209271d6bd1dcb.webp",
+    "m/b7209271d6bd1dcb.webp"
    ],
    "props": [
     {
@@ -464,7 +511,7 @@
   }
  },
  "character": {
-  "model": "m/7acceab34a365d97.glb",
+  "model": "m/e1fb7de6d3f02b4c.glb",
   "animations": [
    "attack",
    "attack_bow",
