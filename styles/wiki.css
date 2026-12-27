@@ -1912,6 +1912,10 @@ kbd {
   .separator-inner {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+  /* acá el texto pasa la mitad de la imagen: lo oscuro llega hasta donde termina */
+  .home-banner-overlay {
+    background: linear-gradient(90deg, rgba(var(--dark), 0.92), rgba(var(--dark), 0.75) 540px, rgba(var(--dark), 0.15) 780px);
+  }
   .home-banner-inner,
   .separator {
     width: calc(100% - 2rem); /* el mismo margen que .layout */
@@ -1972,7 +1976,7 @@ kbd {
     min-height: 0;
   }
   .home-banner-overlay {
-    background: linear-gradient(0deg, rgba(var(--dark), 0.92), rgba(var(--dark), 0.6) 60%, rgba(var(--dark), 0.3));
+    background: linear-gradient(0deg, rgba(var(--dark), 0.92), rgba(var(--dark), 0.7) 60%, rgba(var(--dark), 0.4));
   }
   .home-banner-content {
     max-width: 100%;
