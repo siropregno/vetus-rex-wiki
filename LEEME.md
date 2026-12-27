@@ -122,6 +122,12 @@ licencia OFL al lado: **Fira Sans** para el texto y **Alegreya SC** para título
   teclado, tooltips, cambio de idioma, tablas, variantes, página al azar, menú del celular, el estilo ya
   dibujado, 404 y ningún error en la consola. En Windows usa Edge; en Linux, `npx playwright-core install chromium`.
 
+## El caché del navegador
+
+GitHub Pages le dice al navegador que guarde todo 10 minutos. Los datos de la búsqueda y los tooltips
+(`/datos/wiki-*.json`) se piden con la versión de su contenido (`?v=...`, `clientDataVersion` en
+`lib/client-data.ts`): después de publicar, con recargar la página ya se ven los nuevos.
+
 ## Cada vez que cambian los datos
 
 Lo hace solo `.github/workflows/datos.yml`: mira qué build tienen los jugadores (el manifiesto del

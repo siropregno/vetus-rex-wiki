@@ -5,7 +5,8 @@
 //
 // Navegador: en Windows usa Edge (ya instalado); en otro lado el Chromium de playwright-core
 // (npx playwright-core install chromium). E2E_CHANNEL=chrome|msedge|... para elegir otro.
-import { existsSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { Document, NodeIO } from '@gltf-transform/core'
@@ -204,6 +205,16 @@ await check('tooltip de un objeto: el del juego', async (page) => {
   assert(font.includes('Fira Sans'), `la fuente es ${font}`)
   await page.mouse.move(1, 1)
   await tip.waitFor({ state: 'detached' })
+})
+
+await check('los datos de los tooltips se piden con la versión de su contenido', async (page) => {
+  for (const [lang, url] of [['es', '/objetos/'], ['en', '/en/items/']]) {
+    const asked = page.waitForRequest((r) => r.url().includes(`/datos/wiki-${lang}.json`))
+    await page.goto(BASE + url)
+    await page.locator('[data-tip="items/redemption_sword"]').first().hover()
+    const sha = createHash('sha256').update(readFileSync(path.join(ROOT, 'out', 'datos', `wiki-${lang}.json`))).digest('hex')
+    assert(new URL((await asked).url()).search === `?v=${sha.slice(0, 12)}`, `${(await asked).url()} no lleva la versión del archivo`)
+  }
 })
 
 await check('tooltip de un consumible: uso y "Clic derecho para usar."', async (page) => {
