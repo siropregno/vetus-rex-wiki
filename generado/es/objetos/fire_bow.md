@@ -4,7 +4,7 @@
 
 _Arma · Épico_
 
-> Arrancado a las arañas de fuego de la cueva. Sus palas todavía brillan como brasas. Tira desde 10 m.
+> Arrancado a las arañas de fuego de la cueva. Sus palas todavía brillan como brasas.
 
 ## Características
 

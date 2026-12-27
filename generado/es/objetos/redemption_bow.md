@@ -4,7 +4,7 @@
 
 _Arma · Épico_
 
-> La recompensa de Lobbe por el trofeo de la Matriarca. Sus palas brillan de un verde enfermizo. Tira desde 10 m.
+> La recompensa de Lobbe por el trofeo de la Matriarca. Sus palas brillan de un verde enfermizo.
 
 ## Características
 

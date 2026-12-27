@@ -4,7 +4,7 @@
 
 _Weapon · Common_
 
-> Its tips curve away from the archer: more power from the same pull. Shoots from 10 m.
+> Its tips curve away from the archer: more power from the same pull.
 
 ## Stats
 

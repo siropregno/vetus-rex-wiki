@@ -4,7 +4,7 @@
 
 _Weapon · Common_
 
-> A plain wooden bow, the kind hunters carry into the woods. Shoots from 10 m.
+> A plain wooden bow, the kind hunters carry into the woods.
 
 ## Stats
 

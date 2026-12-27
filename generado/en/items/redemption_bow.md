@@ -4,7 +4,7 @@
 
 _Weapon · Epic_
 
-> Lobbe's reward for the Matriarch's trophy. Its limbs glow a sickly green. Shoots from 10 m.
+> Lobbe's reward for the Matriarch's trophy. Its limbs glow a sickly green.
 
 ## Stats
 

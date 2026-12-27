@@ -1438,7 +1438,7 @@
       "uses": []
     },
     "fire_bow": {
-      "description": "Arrancado a las arañas de fuego de la cueva. Sus palas todavía brillan como brasas. Tira desde 10 m.",
+      "description": "Arrancado a las arañas de fuego de la cueva. Sus palas todavía brillan como brasas.",
       "icon": "iconos/fire_bow.png",
       "id": "fire_bow",
       "level": 10,
@@ -1498,7 +1498,7 @@
       "uses": []
     },
     "hunting_bow_oak": {
-      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque. Tira desde 10 m.",
+      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque.",
       "icon": "iconos/hunting_bow_oak.png",
       "id": "hunting_bow_oak",
       "level": 3,
@@ -1551,7 +1551,7 @@
       "uses": []
     },
     "hunting_bow_quebracho": {
-      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque. Tira desde 10 m.",
+      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque.",
       "icon": "iconos/hunting_bow_quebracho.png",
       "id": "hunting_bow_quebracho",
       "level": 4,
@@ -1610,7 +1610,7 @@
       "uses": []
     },
     "hunting_bow_walnut": {
-      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque. Tira desde 10 m.",
+      "description": "Un arco simple de madera, de los que llevan los cazadores al bosque.",
       "icon": "iconos/hunting_bow_walnut.png",
       "id": "hunting_bow_walnut",
       "level": 1,
@@ -3603,7 +3603,7 @@
       "uses": []
     },
     "recurve_bow_oak": {
-      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón. Tira desde 10 m.",
+      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón.",
       "icon": "iconos/recurve_bow_oak.png",
       "id": "recurve_bow_oak",
       "level": 7,
@@ -3668,7 +3668,7 @@
       "uses": []
     },
     "recurve_bow_quebracho": {
-      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón. Tira desde 10 m.",
+      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón.",
       "icon": "iconos/recurve_bow_quebracho.png",
       "id": "recurve_bow_quebracho",
       "level": 9,
@@ -3721,7 +3721,7 @@
       "uses": []
     },
     "recurve_bow_walnut": {
-      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón. Tira desde 10 m.",
+      "description": "Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón.",
       "icon": "iconos/recurve_bow_walnut.png",
       "id": "recurve_bow_walnut",
       "level": 5,
@@ -3780,7 +3780,7 @@
       "uses": []
     },
     "redemption_bow": {
-      "description": "La recompensa de Lobbe por el trofeo de la Matriarca. Sus palas brillan de un verde enfermizo. Tira desde 10 m.",
+      "description": "La recompensa de Lobbe por el trofeo de la Matriarca. Sus palas brillan de un verde enfermizo.",
       "icon": "iconos/redemption_bow.png",
       "id": "redemption_bow",
       "level": 10,

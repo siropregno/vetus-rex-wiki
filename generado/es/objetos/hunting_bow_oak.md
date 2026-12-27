@@ -4,7 +4,7 @@
 
 _Arma · Común_
 
-> Un arco simple de madera, de los que llevan los cazadores al bosque. Tira desde 10 m.
+> Un arco simple de madera, de los que llevan los cazadores al bosque.
 
 ## Características
 

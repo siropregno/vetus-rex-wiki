@@ -4,7 +4,7 @@
 
 _Weapon · Epic_
 
-> Taken from the fire spiders of the cave. Its limbs still glow like embers. Shoots from 10 m.
+> Taken from the fire spiders of the cave. Its limbs still glow like embers.
 
 ## Stats
 

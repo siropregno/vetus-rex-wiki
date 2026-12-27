@@ -4,7 +4,7 @@
 
 _Arma · Común_
 
-> Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón. Tira desde 10 m.
+> Sus puntas se curvan hacia afuera: más fuerza con el mismo tirón.
 
 ## Características
 

@@ -1438,7 +1438,7 @@
       "uses": []
     },
     "fire_bow": {
-      "description": "Taken from the fire spiders of the cave. Its limbs still glow like embers. Shoots from 10 m.",
+      "description": "Taken from the fire spiders of the cave. Its limbs still glow like embers.",
       "icon": "iconos/fire_bow.png",
       "id": "fire_bow",
       "level": 10,
@@ -1498,7 +1498,7 @@
       "uses": []
     },
     "hunting_bow_oak": {
-      "description": "A plain wooden bow, the kind hunters carry into the woods. Shoots from 10 m.",
+      "description": "A plain wooden bow, the kind hunters carry into the woods.",
       "icon": "iconos/hunting_bow_oak.png",
       "id": "hunting_bow_oak",
       "level": 3,
@@ -1551,7 +1551,7 @@
       "uses": []
     },
     "hunting_bow_quebracho": {
-      "description": "A plain wooden bow, the kind hunters carry into the woods. Shoots from 10 m.",
+      "description": "A plain wooden bow, the kind hunters carry into the woods.",
       "icon": "iconos/hunting_bow_quebracho.png",
       "id": "hunting_bow_quebracho",
       "level": 4,
@@ -1610,7 +1610,7 @@
       "uses": []
     },
     "hunting_bow_walnut": {
-      "description": "A plain wooden bow, the kind hunters carry into the woods. Shoots from 10 m.",
+      "description": "A plain wooden bow, the kind hunters carry into the woods.",
       "icon": "iconos/hunting_bow_walnut.png",
       "id": "hunting_bow_walnut",
       "level": 1,
@@ -3603,7 +3603,7 @@
       "uses": []
     },
     "recurve_bow_oak": {
-      "description": "Its tips curve away from the archer: more power from the same pull. Shoots from 10 m.",
+      "description": "Its tips curve away from the archer: more power from the same pull.",
       "icon": "iconos/recurve_bow_oak.png",
       "id": "recurve_bow_oak",
       "level": 7,
@@ -3668,7 +3668,7 @@
       "uses": []
     },
     "recurve_bow_quebracho": {
-      "description": "Its tips curve away from the archer: more power from the same pull. Shoots from 10 m.",
+      "description": "Its tips curve away from the archer: more power from the same pull.",
       "icon": "iconos/recurve_bow_quebracho.png",
       "id": "recurve_bow_quebracho",
       "level": 9,
@@ -3721,7 +3721,7 @@
       "uses": []
     },
     "recurve_bow_walnut": {
-      "description": "Its tips curve away from the archer: more power from the same pull. Shoots from 10 m.",
+      "description": "Its tips curve away from the archer: more power from the same pull.",
       "icon": "iconos/recurve_bow_walnut.png",
       "id": "recurve_bow_walnut",
       "level": 5,
@@ -3780,7 +3780,7 @@
       "uses": []
     },
     "redemption_bow": {
-      "description": "Lobbe's reward for the Matriarch's trophy. Its limbs glow a sickly green. Shoots from 10 m.",
+      "description": "Lobbe's reward for the Matriarch's trophy. Its limbs glow a sickly green.",
       "icon": "iconos/redemption_bow.png",
       "id": "redemption_bow",
       "level": 10,
