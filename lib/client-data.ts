@@ -2,6 +2,7 @@
 // índice de la búsqueda y los tooltips de objetos y criaturas (al pasar el mouse por un enlace,
 // como en Wowhead). Lo arma el servidor en el build; los componentes de cliente solo importan
 // los tipos.
+import { createHash } from 'node:crypto'
 import { decimal, int, range } from './format'
 import { gameTooltip, type GameTooltip } from './game-tooltip'
 import { shotsOf } from './images'
@@ -101,4 +102,18 @@ export function clientData(lang: Lang): ClientData {
 
   const pages = search.filter((e) => e.group < SECTIONS.length && !e.variantOf).map((e) => e.href)
   return { lang, search, tips, pages }
+}
+
+const versions = new Map<Lang, string>()
+
+/** Cambia si cambia el contenido de /datos/wiki-<idioma>.json. Va en su dirección (?v=...):
+ *  GitHub Pages hace que el navegador guarde el archivo 10 minutos, y sin esto después de publicar
+ *  se veían los tooltips viejos con la página nueva. */
+export function clientDataVersion(lang: Lang): string {
+  let v = versions.get(lang)
+  if (!v) {
+    v = createHash('sha256').update(JSON.stringify(clientData(lang))).digest('hex').slice(0, 12)
+    versions.set(lang, v)
+  }
+  return v
 }

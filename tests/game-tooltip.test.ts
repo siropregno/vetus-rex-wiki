@@ -1,7 +1,7 @@
 // El tooltip de objetos como el del juego (lib/game-tooltip.ts <- ItemTooltip.gd): qué línea va
 // en qué lugar y en qué color. Con líneas de ejemplo y con los datos reales del exportador.
 import { describe, expect, it } from 'vitest'
-import { clientData, type ItemTip } from '@/lib/client-data'
+import { clientData, clientDataVersion, type ItemTip } from '@/lib/client-data'
 import { load } from '@/lib/data'
 import { LANGS } from '@/lib/model'
 import { gameTooltip, isAttribute, isEffect, isTag, SHOW_DESCRIPTION } from '@/lib/game-tooltip'
@@ -116,4 +116,10 @@ describe.each(LANGS)('con los datos del juego en %s', (lang) => {
       if (!g.equipable && g.effects.length > 0) expect(g.hint, it.id).toBe(true)
     }
   })
+})
+
+it('la versión de los datos es fija y distinta por idioma', () => {
+  expect(clientDataVersion('es')).toMatch(/^[0-9a-f]{12}$/)
+  expect(clientDataVersion('es')).toBe(clientDataVersion('es'))
+  expect(clientDataVersion('es')).not.toBe(clientDataVersion('en'))
 })
