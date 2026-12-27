@@ -101,8 +101,9 @@ function ItemTooltip({ tip, useHint }: { tip: ItemTip; useHint: string }) {
         </div>
       </div>
       <div className="gtip-panel gtip-body">
-        {g.description && <p className="gtip-gray gtip-block">{g.description}</p>}
+        {!g.equipable && g.description && <p className="gtip-gray gtip-block">{g.description}</p>}
         <Lines lines={g.base} className="gtip-base" />
+        {g.equipable && g.description && <p className="gtip-gray gtip-desc">{g.description}</p>}
         {(g.attributes.length > 0 || g.effects.length > 0 || g.info.length > 0) && (
           <div className="gtip-special">
             {/* la pasiva antes de los atributos, como en el juego */}

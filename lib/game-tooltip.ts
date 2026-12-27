@@ -9,8 +9,9 @@
 //
 //   recuadro de arriba: ícono con el marco de su rareza, nombre en el color de la rareza y
 //                       debajo el tipo (en equipo: "Una mano · Mano principal")
-//   recuadro de abajo:  equipo:  las líneas base en marfil (BonusStats), la pasiva en verde
-//                                (Passive) y los atributos en celeste (SpecialEffects)
+//   recuadro de abajo:  equipo:  las líneas base en marfil (BonusStats), la descripción en gris
+//                                (solo SHOW_DESCRIPTION), la pasiva en verde (Passive) y los
+//                                atributos en celeste (SpecialEffects)
 //                       lo demás: la descripción en gris, el efecto de uso en verde con
 //                                "Clic derecho para usar." en gris, y el resto en verde
 //                                (SpecialEffects, cuyo color de fábrica es verde)
@@ -23,12 +24,23 @@ export const EFFECT_LABELS: Record<Lang, { passive: string; use: string }> = {
   en: { passive: 'Passive', use: 'Use' },
 }
 
+/** Las armas que muestran su descripción en el tooltip: las que tienen show_description en
+ *  ItemDatabase.gd (repo del juego). El exportador no lo manda: si allá cambia, se cambia acá. */
+export const SHOW_DESCRIPTION: ReadonlySet<string> = new Set([
+  'redemption_sword',
+  'redemption_staff',
+  'redemption_spear',
+  'redemption_bow',
+  'fire_sword',
+  'fire_bow',
+])
+
 export type GameTooltip = {
   /** Debajo del nombre: el tipo de arma y la ranura en equipo, el tipo de objeto en lo demás. */
   subtitle: string
   /** true en equipo (armas, armaduras): el exportador siempre manda su ranura. */
   equipable: boolean
-  /** Solo en lo que no es equipo (en equipo el juego no la muestra). */
+  /** En lo que no es equipo, siempre; en equipo, solo las de SHOW_DESCRIPTION. */
   description: string
   /** Marfil: daño, velocidad, armadura, rango, nivel, material, peso (en equipo). */
   base: string[]
@@ -57,7 +69,7 @@ export function isTag(line: string): boolean {
   return !line.includes(': ') && !isAttribute(line)
 }
 
-export function gameTooltip(item: { type: string; description: string; stats: readonly string[] }, lang: Lang): GameTooltip {
+export function gameTooltip(item: { id?: string; type: string; description: string; stats: readonly string[] }, lang: Lang): GameTooltip {
   const tags = item.stats.filter(isTag)
   const equipable = tags.length > 0
   const attributes = item.stats.filter(isAttribute)
@@ -67,7 +79,7 @@ export function gameTooltip(item: { type: string; description: string; stats: re
   return {
     subtitle: equipable ? tags.join(' · ') : item.type,
     equipable,
-    description: equipable ? '' : item.description,
+    description: !equipable || SHOW_DESCRIPTION.has(item.id ?? '') ? item.description : '',
     base: equipable ? rest : [],
     attributes,
     effects,

@@ -1488,6 +1488,10 @@ kbd {
 .gtip-block:not(:last-child) {
   margin-bottom: 1.3em;
 }
+/* la descripción de un arma: el mismo aire arriba que abajo (DescriptionMargin en ItemTooltip.tscn) */
+.gtip .gtip-desc {
+  margin: 14px 0;
+}
 .gtip-special {
   color: var(--g-good);
 }
