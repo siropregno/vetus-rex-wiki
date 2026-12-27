@@ -245,21 +245,21 @@
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/24cc987b7a0ab39a.webp",
+   "texture": "m/71136b9885faeee2.webp",
    "surface": 0
   },
   "plate_gloves_bronze": {
    "slot": "GLOVES",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/24cc987b7a0ab39a.webp",
+   "texture": "m/71136b9885faeee2.webp",
    "surface": 1
   },
   "plate_leggings_bronze": {
    "slot": "LEGS",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/24cc987b7a0ab39a.webp",
+   "texture": "m/71136b9885faeee2.webp",
    "surface": 2
   },
   "plate_helmet_iron": {
@@ -272,21 +272,21 @@
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/a6ec3ed91d2cbcf6.webp",
+   "texture": "m/9dead99d8bc837dc.webp",
    "surface": 0
   },
   "plate_gloves_iron": {
    "slot": "GLOVES",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/a6ec3ed91d2cbcf6.webp",
+   "texture": "m/9dead99d8bc837dc.webp",
    "surface": 1
   },
   "plate_leggings_iron": {
    "slot": "LEGS",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/a6ec3ed91d2cbcf6.webp",
+   "texture": "m/9dead99d8bc837dc.webp",
    "surface": 2
   },
   "plate_helmet_steel": {
@@ -299,21 +299,21 @@
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/9de6d6fbc3550edc.webp",
+   "texture": "m/ec46a0d136baaad5.webp",
    "surface": 0
   },
   "plate_gloves_steel": {
    "slot": "GLOVES",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/9de6d6fbc3550edc.webp",
+   "texture": "m/ec46a0d136baaad5.webp",
    "surface": 1
   },
   "plate_leggings_steel": {
    "slot": "LEGS",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/9de6d6fbc3550edc.webp",
+   "texture": "m/ec46a0d136baaad5.webp",
    "surface": 2
   },
   "tunic_linen": {
@@ -456,13 +456,13 @@
  "npcs": {
   "andren": {
    "skin": 4,
-   "face": 0,
+   "face": 4,
    "hair": 2,
    "hair_color": 4,
    "outfit": [
-    "m/a1c4350515d50511.webp",
-    "m/a1c4350515d50511.webp",
-    "m/a1c4350515d50511.webp"
+    "m/bdae09a96a7d12e3.webp",
+    "m/bdae09a96a7d12e3.webp",
+    "m/bdae09a96a7d12e3.webp"
    ],
    "props": []
   },
@@ -472,15 +472,15 @@
    "hair": 3,
    "hair_color": 2,
    "outfit": [
-    "m/92402064f6e54c3b.webp",
-    "m/92402064f6e54c3b.webp",
-    "m/92402064f6e54c3b.webp"
+    "m/ec46a0d136baaad5.webp",
+    "m/a254377b8d19d374.webp",
+    "m/ec46a0d136baaad5.webp"
    ],
    "props": []
   },
   "nivo": {
    "skin": 1,
-   "face": 0,
+   "face": 6,
    "hair": 1,
    "hair_color": 0,
    "outfit": [
@@ -526,8 +526,8 @@
    "jump",
    "runfront"
   ],
-  "skin_shade": "m/824a671c14761174.webp",
-  "outfit_base": "m/3bd90dbe8d03ef86.webp",
+  "skin_shade": "m/4154a8fff5cadb30.webp",
+  "outfit_base": "m/a254377b8d19d374.webp",
   "skin_tones": [
    "#f6d4b6",
    "#ecba8e",
@@ -539,31 +539,87 @@
    "#7a9654"
   ],
   "hair_colors": [
-   "#343c3f",
-   "#483c31",
-   "#5f3e2f",
-   "#70604a",
-   "#c49a6c",
-   "#f0e6c8",
-   "#e6e6e6",
-   "#4f6aa8"
+   "#312f2c",
+   "#4f3a2c",
+   "#74402a",
+   "#836845",
+   "#bd9c6c",
+   "#d6c7a5",
+   "#94928b",
+   "#333f52",
+   "#dcd8ce",
+   "#5c1f1e",
+   "#434c33"
   ],
   "hair_styles": [
    "",
-   "m/6391729cf7b8faf2.glb",
-   "m/7405d570f6120641.glb",
-   "m/8ddaf7e1ab780e26.glb"
+   "m/b3fc971e49800125.glb",
+   "m/9a9261ad32cf8551.glb",
+   "m/cc16bad39363147b.glb",
+   "m/3ceaebeae7b7756f.glb",
+   "m/d35c8c1d0b25520f.glb",
+   "m/b603550fb48d2aae.glb"
   ],
   "faces": [
    {
-    "model": "m/2b99af3aa6ffd486.glb",
-    "shade": "m/090da51e2f8a5bae.webp",
-    "drawing": "m/a6aca69ec76649ce.webp"
+    "model": "m/a13961fa689a0b34.glb",
+    "shade": "m/48a44cf43b6b4948.webp",
+    "drawing": "m/fa782d516a510141.webp"
    },
    {
-    "model": "m/cbc6c89b3183bb63.glb",
-    "shade": "m/b1d69528ddbba631.webp",
-    "drawing": "m/aa37d141e2efd448.webp"
+    "model": "m/29f11d60c5ea9210.glb",
+    "shade": "m/5b6cc645995ff103.webp",
+    "drawing": "m/d3f9d6fe41191c0b.webp"
+   },
+   {
+    "model": "m/6282ad3703e51128.glb",
+    "shade": "m/769262fbefedc6e3.webp",
+    "drawing": "m/d77f41a7b10418ab.webp"
+   },
+   {
+    "model": "m/6e9ab67475803a90.glb",
+    "shade": "m/24ffa39f72d36871.webp",
+    "drawing": "m/6003283b1b348c31.webp"
+   },
+   {
+    "model": "m/a4129817f895079b.glb",
+    "shade": "m/58e82506637a2360.webp",
+    "drawing": "m/7621a60592f89b4b.webp"
+   },
+   {
+    "model": "m/f91028c65587235d.glb",
+    "shade": "m/68df83232ed82163.webp",
+    "drawing": "m/25a2d0090155a5af.webp"
+   },
+   {
+    "model": "m/ce9cc381368d269e.glb",
+    "shade": "m/f293b04152bf73dc.webp",
+    "drawing": "m/2089cd4fb39a5643.webp"
+   },
+   {
+    "model": "m/3144323a49b086f0.glb",
+    "shade": "m/55cb6974c6ae7ced.webp",
+    "drawing": "m/b3648c180c31ee5d.webp"
+   },
+   {
+    "model": "m/1f9f0102042cb325.glb",
+    "shade": "m/1b2ae366884dc489.webp",
+    "drawing": "m/c75e57392b552a89.webp"
+   },
+   {
+    "model": "m/18f2d89bed147211.glb",
+    "shade": "m/1c15aee2ceb7e046.webp",
+    "drawing": "m/6633d1e37136c628.webp"
+   },
+   {
+    "model": "m/c277dbb4a10be08d.glb",
+    "shade": "m/94c9aa25e090cbfe.webp",
+    "drawing": "m/afdf8732eded4421.webp"
+   },
+   {
+    "model": "m/f882c5aa9eebf916.glb",
+    "shade": "m/f5dee0f58e727fdc.webp",
+    "drawing": "m/04e36ff258eafb46.webp"
    }
   ],
   "default_skin": 2,
