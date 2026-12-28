@@ -9,7 +9,7 @@ _Armadura · Común_
 ## Características
 
 - Torso
-- Armadura: 10
+- Armadura: 18
 - Nivel requerido: 1
 - Material: Lino
 - Peso: 2 kg

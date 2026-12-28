@@ -9,7 +9,7 @@ _Armor · Common_
 ## Stats
 
 - Chest
-- Armor: 18
+- Armor: 32
 - Level Required: 5
 - Material: Wool
 - Weight: 2 kg

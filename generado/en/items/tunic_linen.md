@@ -9,7 +9,7 @@ _Armor · Common_
 ## Stats
 
 - Chest
-- Armor: 10
+- Armor: 18
 - Level Required: 1
 - Material: Linen
 - Weight: 2 kg

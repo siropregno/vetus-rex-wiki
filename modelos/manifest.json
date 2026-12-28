@@ -299,43 +299,64 @@
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/65d8bbb9947d05cc.webp",
+   "texture": "m/f16329ad0e05353e.webp",
    "surface": 0
   },
   "plate_gloves_steel": {
    "slot": "GLOVES",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/65d8bbb9947d05cc.webp",
+   "texture": "m/f16329ad0e05353e.webp",
    "surface": 1
   },
   "plate_leggings_steel": {
    "slot": "LEGS",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/65d8bbb9947d05cc.webp",
+   "texture": "m/f16329ad0e05353e.webp",
    "surface": 2
   },
   "tunic_linen": {
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/39a2b24212e261d7.webp",
+   "texture": "m/13d67f4ada5ecdae.webp",
    "surface": 0
+  },
+  "gloves_linen": {
+   "slot": "GLOVES",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/13d67f4ada5ecdae.webp",
+   "surface": 1
   },
   "tunic_wool": {
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/ae6f8f0a28fb31d4.webp",
+   "texture": "m/9c187950d5072dd4.webp",
    "surface": 0
+  },
+  "gloves_wool": {
+   "slot": "GLOVES",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/9c187950d5072dd4.webp",
+   "surface": 1
   },
   "tunic_silk": {
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/2c2864eab095dc5d.webp",
+   "texture": "m/ed68ce4dbd1a6e28.webp",
    "surface": 0
+  },
+  "gloves_silk": {
+   "slot": "GLOVES",
+   "weapon_type": "none",
+   "two_handed": false,
+   "texture": "m/ed68ce4dbd1a6e28.webp",
+   "surface": 1
   },
   "craft_flower": {
    "slot": "",
@@ -472,9 +493,9 @@
    "hair": 3,
    "hair_color": 2,
    "outfit": [
-    "m/65d8bbb9947d05cc.webp",
+    "m/f16329ad0e05353e.webp",
     "m/a254377b8d19d374.webp",
-    "m/65d8bbb9947d05cc.webp"
+    "m/f16329ad0e05353e.webp"
    ],
    "props": []
   },
@@ -508,6 +529,30 @@
      ]
     }
    ]
+  },
+  "orvel": {
+   "skin": 0,
+   "face": 4,
+   "hair": 3,
+   "hair_color": 8,
+   "outfit": [
+    "m/ed68ce4dbd1a6e28.webp",
+    "m/ed68ce4dbd1a6e28.webp",
+    "m/ed68ce4dbd1a6e28.webp"
+   ],
+   "props": []
+  },
+  "tadeo": {
+   "skin": 1,
+   "face": 3,
+   "hair": 1,
+   "hair_color": 2,
+   "outfit": [
+    "m/a88555e1e55cd980.webp",
+    "m/a88555e1e55cd980.webp",
+    "m/a88555e1e55cd980.webp"
+   ],
+   "props": []
   }
  },
  "character": {

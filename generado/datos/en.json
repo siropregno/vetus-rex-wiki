@@ -1479,6 +1479,150 @@
       "type_order": 0,
       "uses": []
     },
+    "gloves_linen": {
+      "description": "Undyed linen gloves under wide leather cuffs.",
+      "icon": "iconos/gloves_linen.png",
+      "id": "gloves_linen",
+      "level": 1,
+      "name": "Apprentice's Gloves (linen)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Tiny Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Forest Spider",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Gloves",
+        "Armor: 4",
+        "Level Required: 1",
+        "Material: Linen",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "gloves_silk": {
+      "description": "Black silk gloves under wide leather cuffs, thin enough to turn a page.",
+      "icon": "iconos/gloves_silk.png",
+      "id": "gloves_silk",
+      "level": 9,
+      "name": "Apprentice's Gloves (silk)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Gloves",
+        "Armor: 10",
+        "Level Required: 9",
+        "Material: Silk",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
+    "gloves_wool": {
+      "description": "Brown wool gloves under wide leather cuffs. Warm, if a little rough.",
+      "icon": "iconos/gloves_wool.png",
+      "id": "gloves_wool",
+      "level": 5,
+      "name": "Apprentice's Gloves (wool)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Big Forest Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizon",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Gloves",
+        "Armor: 7",
+        "Level Required: 5",
+        "Material: Wool",
+        "Weight: 2 kg"
+      ],
+      "type": "Armor",
+      "type_order": 1,
+      "uses": []
+    },
     "hunting_bow_oak": {
       "description": "A plain wooden bow, the kind hunters carry into the woods.",
       "icon": "iconos/hunting_bow_oak.png",
@@ -4257,7 +4401,7 @@
       ],
       "stats": [
         "Chest",
-        "Armor: 10",
+        "Armor: 18",
         "Level Required: 1",
         "Material: Linen",
         "Weight: 2 kg"
@@ -4301,7 +4445,7 @@
       ],
       "stats": [
         "Chest",
-        "Armor: 26",
+        "Armor: 46",
         "Level Required: 9",
         "Material: Silk",
         "Weight: 2 kg"
@@ -4351,7 +4495,7 @@
       ],
       "stats": [
         "Chest",
-        "Armor: 18",
+        "Armor: 32",
         "Level Required: 5",
         "Material: Wool",
         "Weight: 2 kg"
@@ -4718,14 +4862,6 @@
         {
           "id": "quest_aranas_01",
           "title": "Going cheap"
-        },
-        {
-          "id": "quest_flores_01",
-          "title": "Herbs for the road"
-        },
-        {
-          "id": "quest_pocion_01",
-          "title": "A brew for the wounds"
         }
       ],
       "role": "Fisherman",
@@ -4816,6 +4952,29 @@
           "price": 36
         }
       ]
+    },
+    "orvel": {
+      "id": "orvel",
+      "name": "Orvel",
+      "quests": [
+        {
+          "id": "quest_flores_01",
+          "title": "Herbs for the road"
+        },
+        {
+          "id": "quest_pocion_01",
+          "title": "A brew for the wounds"
+        }
+      ],
+      "role": "Alchemist",
+      "shop": []
+    },
+    "tadeo": {
+      "id": "tadeo",
+      "name": "Tadeo",
+      "quests": [],
+      "role": "Carpenter",
+      "shop": []
     }
   },
   "quests": {
@@ -4857,15 +5016,15 @@
       "gold": 0,
       "id": "quest_flores_01",
       "items": [],
-      "npc": "andren",
-      "npc_name": "Andren",
+      "npc": "orvel",
+      "npc_name": "Orvel",
       "objectives": [
         {
           "count": 5,
           "text": "Pick white daisies along the dock road"
         }
       ],
-      "order": 2,
+      "order": 1,
       "required_level": 1,
       "title": "Herbs for the road",
       "xp": 30
@@ -4908,19 +5067,23 @@
     },
     "quest_pocion_01": {
       "choices": [],
-      "description": "Five daisies, good. Now something useful: press K to open your crafting, choose the Regeneration Potion in Alchemy and brew it with those daisies. It takes a moment to be ready; collect it when it is done. Drink it when a fight goes badly.",
+      "description": "Five daisies, good. Now something useful: go to my alchemy table, choose the Regeneration Potion and brew it with those daisies. It takes a moment to be ready; collect it when it is done. Drink it when a fight goes badly.",
       "gold": 15,
       "id": "quest_pocion_01",
       "items": [],
-      "npc": "andren",
-      "npc_name": "Andren",
+      "npc": "orvel",
+      "npc_name": "Orvel",
       "objectives": [
+        {
+          "count": 1,
+          "text": "Use Orvel's alchemy table"
+        },
         {
           "count": 1,
           "text": "Brew a Regeneration Potion"
         }
       ],
-      "order": 3,
+      "order": 2,
       "required_level": 1,
       "title": "A brew for the wounds",
       "xp": 40

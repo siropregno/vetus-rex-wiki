@@ -47,16 +47,19 @@
 
 | | Name | Level | Rarity |
 |---|---|---|---|
+| <img src="../../iconos/gloves_linen.png" width="32" alt=""> | [Apprentice's Gloves (linen)](gloves_linen.md) | 1 | Common |
 | <img src="../../iconos/tunic_linen.png" width="32" alt=""> | [Apprentice's Tunic (linen)](tunic_linen.md) | 1 | Common |
 | <img src="../../iconos/plate_chestplate_bronze.png" width="32" alt=""> | [Plate Chestplate (bronze)](plate_chestplate_bronze.md) | 1 | Common |
 | <img src="../../iconos/plate_gloves_bronze.png" width="32" alt=""> | [Plate Gloves (bronze)](plate_gloves_bronze.md) | 1 | Common |
 | <img src="../../iconos/plate_helmet_bronze.png" width="32" alt=""> | [Plate Helmet (bronze)](plate_helmet_bronze.md) | 1 | Common |
 | <img src="../../iconos/plate_leggings_bronze.png" width="32" alt=""> | [Plate Leggings (bronze)](plate_leggings_bronze.md) | 1 | Common |
+| <img src="../../iconos/gloves_wool.png" width="32" alt=""> | [Apprentice's Gloves (wool)](gloves_wool.md) | 5 | Common |
 | <img src="../../iconos/tunic_wool.png" width="32" alt=""> | [Apprentice's Tunic (wool)](tunic_wool.md) | 5 | Common |
 | <img src="../../iconos/plate_chestplate_iron.png" width="32" alt=""> | [Plate Chestplate (iron)](plate_chestplate_iron.md) | 5 | Common |
 | <img src="../../iconos/plate_gloves_iron.png" width="32" alt=""> | [Plate Gloves (iron)](plate_gloves_iron.md) | 5 | Common |
 | <img src="../../iconos/plate_helmet_iron.png" width="32" alt=""> | [Plate Helmet (iron)](plate_helmet_iron.md) | 5 | Common |
 | <img src="../../iconos/plate_leggings_iron.png" width="32" alt=""> | [Plate Leggings (iron)](plate_leggings_iron.md) | 5 | Common |
+| <img src="../../iconos/gloves_silk.png" width="32" alt=""> | [Apprentice's Gloves (silk)](gloves_silk.md) | 9 | Common |
 | <img src="../../iconos/tunic_silk.png" width="32" alt=""> | [Apprentice's Tunic (silk)](tunic_silk.md) | 9 | Common |
 | <img src="../../iconos/plate_chestplate_steel.png" width="32" alt=""> | [Plate Chestplate (steel)](plate_chestplate_steel.md) | 10 | Common |
 | <img src="../../iconos/plate_gloves_steel.png" width="32" alt=""> | [Plate Gloves (steel)](plate_gloves_steel.md) | 10 | Common |

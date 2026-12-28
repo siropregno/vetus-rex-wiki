@@ -47,16 +47,19 @@
 
 | | Nombre | Nivel | Rareza |
 |---|---|---|---|
+| <img src="../../iconos/gloves_linen.png" width="32" alt=""> | [Guantes de aprendiz (lino)](gloves_linen.md) | 1 | Común |
 | <img src="../../iconos/plate_gloves_bronze.png" width="32" alt=""> | [Guantes de placas (bronce)](plate_gloves_bronze.md) | 1 | Común |
 | <img src="../../iconos/plate_leggings_bronze.png" width="32" alt=""> | [Perneras de placas (bronce)](plate_leggings_bronze.md) | 1 | Común |
 | <img src="../../iconos/plate_chestplate_bronze.png" width="32" alt=""> | [Peto de placas (bronce)](plate_chestplate_bronze.md) | 1 | Común |
 | <img src="../../iconos/tunic_linen.png" width="32" alt=""> | [Túnica de aprendiz (lino)](tunic_linen.md) | 1 | Común |
 | <img src="../../iconos/plate_helmet_bronze.png" width="32" alt=""> | [Yelmo de placas (bronce)](plate_helmet_bronze.md) | 1 | Común |
+| <img src="../../iconos/gloves_wool.png" width="32" alt=""> | [Guantes de aprendiz (lana)](gloves_wool.md) | 5 | Común |
 | <img src="../../iconos/plate_gloves_iron.png" width="32" alt=""> | [Guantes de placas (hierro)](plate_gloves_iron.md) | 5 | Común |
 | <img src="../../iconos/plate_leggings_iron.png" width="32" alt=""> | [Perneras de placas (hierro)](plate_leggings_iron.md) | 5 | Común |
 | <img src="../../iconos/plate_chestplate_iron.png" width="32" alt=""> | [Peto de placas (hierro)](plate_chestplate_iron.md) | 5 | Común |
 | <img src="../../iconos/tunic_wool.png" width="32" alt=""> | [Túnica de aprendiz (lana)](tunic_wool.md) | 5 | Común |
 | <img src="../../iconos/plate_helmet_iron.png" width="32" alt=""> | [Yelmo de placas (hierro)](plate_helmet_iron.md) | 5 | Común |
+| <img src="../../iconos/gloves_silk.png" width="32" alt=""> | [Guantes de aprendiz (seda)](gloves_silk.md) | 9 | Común |
 | <img src="../../iconos/tunic_silk.png" width="32" alt=""> | [Túnica de aprendiz (seda)](tunic_silk.md) | 9 | Común |
 | <img src="../../iconos/plate_gloves_steel.png" width="32" alt=""> | [Guantes de placas (acero)](plate_gloves_steel.md) | 10 | Común |
 | <img src="../../iconos/plate_leggings_steel.png" width="32" alt=""> | [Perneras de placas (acero)](plate_leggings_steel.md) | 10 | Común |

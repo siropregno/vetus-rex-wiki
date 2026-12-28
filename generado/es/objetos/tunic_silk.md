@@ -9,7 +9,7 @@ _Armadura · Común_
 ## Características
 
 - Torso
-- Armadura: 26
+- Armadura: 46
 - Nivel requerido: 9
 - Material: Seda
 - Peso: 2 kg

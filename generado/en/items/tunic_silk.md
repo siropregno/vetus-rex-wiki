@@ -9,7 +9,7 @@ _Armor · Common_
 ## Stats
 
 - Chest
-- Armor: 26
+- Armor: 46
 - Level Required: 9
 - Material: Silk
 - Weight: 2 kg

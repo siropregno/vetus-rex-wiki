@@ -9,7 +9,7 @@ _Armadura · Común_
 ## Características
 
 - Torso
-- Armadura: 18
+- Armadura: 32
 - Nivel requerido: 5
 - Material: Lana
 - Peso: 2 kg

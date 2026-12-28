@@ -1479,6 +1479,150 @@
       "type_order": 0,
       "uses": []
     },
+    "gloves_linen": {
+      "description": "Guantes de lino sin teñir bajo puños anchos de cuero.",
+      "icon": "iconos/gloves_linen.png",
+      "id": "gloves_linen",
+      "level": 1,
+      "name": "Guantes de aprendiz (lino)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "tiny_forest_spider",
+          "creature_name": "Araña diminuta del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "medium_forest_spider",
+          "creature_name": "Araña del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Guantes",
+        "Armadura: 4",
+        "Nivel requerido: 1",
+        "Material: Lino",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "gloves_silk": {
+      "description": "Guantes de seda negra bajo puños anchos de cuero, tan finos que se puede pasar una página.",
+      "icon": "iconos/gloves_silk.png",
+      "id": "gloves_silk",
+      "level": 9,
+      "name": "Guantes de aprendiz (seda)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Guantes",
+        "Armadura: 10",
+        "Nivel requerido: 9",
+        "Material: Seda",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
+    "gloves_wool": {
+      "description": "Guantes de lana parda bajo puños anchos de cuero. Abrigan, aunque raspan un poco.",
+      "icon": "iconos/gloves_wool.png",
+      "id": "gloves_wool",
+      "level": 5,
+      "name": "Guantes de aprendiz (lana)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "forest_spider",
+          "creature_name": "Araña grande del bosque",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Pombero",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobizón",
+          "elite": false,
+          "kind": "equipment"
+        }
+      ],
+      "stats": [
+        "Guantes",
+        "Armadura: 7",
+        "Nivel requerido: 5",
+        "Material: Lana",
+        "Peso: 2 kg"
+      ],
+      "type": "Armadura",
+      "type_order": 1,
+      "uses": []
+    },
     "hunting_bow_oak": {
       "description": "Un arco simple de madera, de los que llevan los cazadores al bosque.",
       "icon": "iconos/hunting_bow_oak.png",
@@ -4257,7 +4401,7 @@
       ],
       "stats": [
         "Torso",
-        "Armadura: 10",
+        "Armadura: 18",
         "Nivel requerido: 1",
         "Material: Lino",
         "Peso: 2 kg"
@@ -4301,7 +4445,7 @@
       ],
       "stats": [
         "Torso",
-        "Armadura: 26",
+        "Armadura: 46",
         "Nivel requerido: 9",
         "Material: Seda",
         "Peso: 2 kg"
@@ -4351,7 +4495,7 @@
       ],
       "stats": [
         "Torso",
-        "Armadura: 18",
+        "Armadura: 32",
         "Nivel requerido: 5",
         "Material: Lana",
         "Peso: 2 kg"
@@ -4718,14 +4862,6 @@
         {
           "id": "quest_aranas_01",
           "title": "A lo barato"
-        },
-        {
-          "id": "quest_flores_01",
-          "title": "Hierbas para el camino"
-        },
-        {
-          "id": "quest_pocion_01",
-          "title": "Un brebaje para las heridas"
         }
       ],
       "role": "Pescador",
@@ -4816,6 +4952,29 @@
           "price": 36
         }
       ]
+    },
+    "orvel": {
+      "id": "orvel",
+      "name": "Orvel",
+      "quests": [
+        {
+          "id": "quest_flores_01",
+          "title": "Hierbas para el camino"
+        },
+        {
+          "id": "quest_pocion_01",
+          "title": "Un brebaje para las heridas"
+        }
+      ],
+      "role": "Alquimista",
+      "shop": []
+    },
+    "tadeo": {
+      "id": "tadeo",
+      "name": "Tadeo",
+      "quests": [],
+      "role": "Carpintero",
+      "shop": []
     }
   },
   "quests": {
@@ -4857,15 +5016,15 @@
       "gold": 0,
       "id": "quest_flores_01",
       "items": [],
-      "npc": "andren",
-      "npc_name": "Andren",
+      "npc": "orvel",
+      "npc_name": "Orvel",
       "objectives": [
         {
           "count": 5,
           "text": "Recoger margaritas blancas junto al camino del muelle"
         }
       ],
-      "order": 2,
+      "order": 1,
       "required_level": 1,
       "title": "Hierbas para el camino",
       "xp": 30
@@ -4908,19 +5067,23 @@
     },
     "quest_pocion_01": {
       "choices": [],
-      "description": "Cinco margaritas, bien. Ahora algo útil: aprieta K para abrir la fabricación, elige la Poción de regeneración en Alquimia y prepárala con esas margaritas. Tarda un momento; retírala cuando esté lista. Tómala cuando una pelea se ponga fea.",
+      "description": "Cinco margaritas, bien. Ahora algo útil: ve a mi mesa de alquimia, elige la Poción de regeneración y prepárala con esas margaritas. Tarda un momento; retírala cuando esté lista. Tómala cuando una pelea se ponga fea.",
       "gold": 15,
       "id": "quest_pocion_01",
       "items": [],
-      "npc": "andren",
-      "npc_name": "Andren",
+      "npc": "orvel",
+      "npc_name": "Orvel",
       "objectives": [
+        {
+          "count": 1,
+          "text": "Usar la mesa de alquimia de Orvel"
+        },
         {
           "count": 1,
           "text": "Preparar una Poción de regeneración"
         }
       ],
-      "order": 3,
+      "order": 2,
       "required_level": 1,
       "title": "Un brebaje para las heridas",
       "xp": 40
