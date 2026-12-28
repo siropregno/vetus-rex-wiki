@@ -245,21 +245,21 @@
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/71136b9885faeee2.webp",
+   "texture": "m/8771d5f63e02f234.webp",
    "surface": 0
   },
   "plate_gloves_bronze": {
    "slot": "GLOVES",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/71136b9885faeee2.webp",
+   "texture": "m/8771d5f63e02f234.webp",
    "surface": 1
   },
   "plate_leggings_bronze": {
    "slot": "LEGS",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/71136b9885faeee2.webp",
+   "texture": "m/8771d5f63e02f234.webp",
    "surface": 2
   },
   "plate_helmet_iron": {
@@ -272,21 +272,21 @@
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/9dead99d8bc837dc.webp",
+   "texture": "m/3d735fc52f5224e0.webp",
    "surface": 0
   },
   "plate_gloves_iron": {
    "slot": "GLOVES",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/9dead99d8bc837dc.webp",
+   "texture": "m/3d735fc52f5224e0.webp",
    "surface": 1
   },
   "plate_leggings_iron": {
    "slot": "LEGS",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/9dead99d8bc837dc.webp",
+   "texture": "m/3d735fc52f5224e0.webp",
    "surface": 2
   },
   "plate_helmet_steel": {
@@ -299,21 +299,21 @@
    "slot": "CHEST",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/ec46a0d136baaad5.webp",
+   "texture": "m/65d8bbb9947d05cc.webp",
    "surface": 0
   },
   "plate_gloves_steel": {
    "slot": "GLOVES",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/ec46a0d136baaad5.webp",
+   "texture": "m/65d8bbb9947d05cc.webp",
    "surface": 1
   },
   "plate_leggings_steel": {
    "slot": "LEGS",
    "weapon_type": "none",
    "two_handed": false,
-   "texture": "m/ec46a0d136baaad5.webp",
+   "texture": "m/65d8bbb9947d05cc.webp",
    "surface": 2
   },
   "tunic_linen": {
@@ -472,9 +472,9 @@
    "hair": 3,
    "hair_color": 2,
    "outfit": [
-    "m/ec46a0d136baaad5.webp",
+    "m/65d8bbb9947d05cc.webp",
     "m/a254377b8d19d374.webp",
-    "m/ec46a0d136baaad5.webp"
+    "m/65d8bbb9947d05cc.webp"
    ],
    "props": []
   },

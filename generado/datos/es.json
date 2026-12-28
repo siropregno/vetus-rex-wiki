@@ -978,25 +978,7 @@
       ]
     }
   },
-  "events": [
-    {
-      "every": [
-        8,
-        12
-      ],
-      "from": [
-        12,
-        1
-      ],
-      "id": "santa",
-      "name": "Papá Noel",
-      "text": "Papá Noel cruza el cielo en su trineo cada 8 a 12 minutos y deja caer un regalo cerca de ti.",
-      "to": [
-        1,
-        6
-      ]
-    }
-  ],
+  "events": [],
   "items": {
     "bastard_sword_bronze": {
       "description": "Una espada de mano y media: empuñadura larga y rango más largo.",
