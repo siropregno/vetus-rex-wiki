@@ -6,7 +6,7 @@ _Monstruo · Normal_
 
 | Nivel | Vida | Daño | Armadura | Velocidad |
 |---|---|---|---|---|
-| 9 | 130 | 70 | 0 | 3,0 m/s |
+| 9 | 140 | 70 | 0 | 3,0 m/s |
 
 **Botín**
 
@@ -21,7 +21,7 @@ _Los porcentajes se ven en el Atlas del juego al completar la entrada._
 
 | Nivel | Vida | Daño | Armadura | Velocidad |
 |---|---|---|---|---|
-| 10 | 650 | 105 | 0 | 3,0 m/s |
+| 10 | 700 | 105 | 0 | 3,0 m/s |
 
 **Botín**
 

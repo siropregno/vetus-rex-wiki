@@ -70,12 +70,16 @@
 
 | | Nombre | Nivel | Rareza |
 |---|---|---|---|
+| <img src="../../iconos/mana_potion.png" width="32" alt=""> | [Poción de maná](mana_potion.md) | 1 | Poco común |
 | <img src="../../iconos/regeneration_potion.png" width="32" alt=""> | [Poción de regeneración](regeneration_potion.md) | 1 | Común |
+| <img src="../../iconos/mana_regeneration_potion.png" width="32" alt=""> | [Poción de regeneración de maná](mana_regeneration_potion.md) | 1 | Común |
+| <img src="../../iconos/health_potion.png" width="32" alt=""> | [Poción de vida](health_potion.md) | 1 | Poco común |
 
 ## Material
 
 | | Nombre | Nivel | Rareza |
 |---|---|---|---|
+| <img src="../../iconos/craft_agapanthus.png" width="32" alt=""> | [Agapanto](craft_agapanthus.md) | 1 | Común |
 | <img src="../../iconos/craft_pumpkin.png" width="32" alt=""> | [Calabaza](craft_pumpkin.md) | 1 | Común |
 | <img src="../../iconos/spider_fang.png" width="32" alt=""> | [Colmillo de araña](spider_fang.md) | 1 | Común |
 | <img src="../../iconos/ingot_steel.png" width="32" alt=""> | [Lingote de acero](ingot_steel.md) | 1 | Común |

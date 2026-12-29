@@ -2,10 +2,10 @@
 
 _Generated from the game data by `tools/wiki_export.gd`: do not edit by hand._
 
-- [Items](items/index.md) (77)
+- [Items](items/index.md) (81)
 - [Creatures](creatures/index.md) (7)
 - [Zones](zones/index.md) (6)
 - [Quests](quests/index.md) (4)
 - [Recipes](recipes/index.md) (4)
-- [Characters](characters/index.md) (5)
+- [Characters](characters/index.md) (6)
 - [Controls](controls.md)

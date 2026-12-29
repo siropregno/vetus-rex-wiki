@@ -70,12 +70,16 @@
 
 | | Name | Level | Rarity |
 |---|---|---|---|
+| <img src="../../iconos/health_potion.png" width="32" alt=""> | [Health Potion](health_potion.md) | 1 | Uncommon |
+| <img src="../../iconos/mana_potion.png" width="32" alt=""> | [Mana Potion](mana_potion.md) | 1 | Uncommon |
+| <img src="../../iconos/mana_regeneration_potion.png" width="32" alt=""> | [Mana Regeneration Potion](mana_regeneration_potion.md) | 1 | Common |
 | <img src="../../iconos/regeneration_potion.png" width="32" alt=""> | [Regeneration Potion](regeneration_potion.md) | 1 | Common |
 
 ## Material
 
 | | Name | Level | Rarity |
 |---|---|---|---|
+| <img src="../../iconos/craft_agapanthus.png" width="32" alt=""> | [Agapanthus](craft_agapanthus.md) | 1 | Common |
 | <img src="../../iconos/ingot_bronze.png" width="32" alt=""> | [Bronze Ingot](ingot_bronze.md) | 1 | Common |
 | <img src="../../iconos/ore_bronze.png" width="32" alt=""> | [Bronze Ore](ore_bronze.md) | 1 | Common |
 | <img src="../../iconos/bronze_scrap.png" width="32" alt=""> | [Bronze Scrap](bronze_scrap.md) | 1 | Common |

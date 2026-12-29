@@ -10,10 +10,11 @@
         "kind": "zone",
         "m": [
           "craft_flower",
+          "craft_agapanthus",
           "log_walnut",
           "ore_bronze"
         ],
-        "max": 4,
+        "max": 5,
         "name": "Explorer: Dock Road",
         "of": "dock-road",
         "points": 10,
@@ -30,10 +31,11 @@
         "kind": "zone",
         "m": [
           "craft_flower",
+          "craft_agapanthus",
           "log_oak",
           "ore_iron"
         ],
-        "max": 5,
+        "max": 6,
         "name": "Explorer: Infested Forest",
         "of": "infested-forest",
         "points": 10,
@@ -632,8 +634,8 @@
         "equipment_chance": 1.0,
         "gold_max": 173,
         "gold_min": 58,
-        "health": 650,
-        "health_max": 650,
+        "health": 700,
+        "health_max": 700,
         "level": 10,
         "level_max": 10,
         "powers": [],
@@ -651,8 +653,8 @@
         "equipment_chance": 1.0,
         "gold_max": 32,
         "gold_min": 11,
-        "health": 130,
-        "health_max": 130,
+        "health": 140,
+        "health_max": 140,
         "level": 9,
         "level_max": 9,
         "powers": [],
@@ -752,14 +754,14 @@
     "pombero": {
       "elite": {
         "armor": 0,
-        "damage": 143,
-        "damage_max": 143,
+        "damage": 98,
+        "damage_max": 98,
         "drops": [],
         "equipment_chance": 1.0,
         "gold_max": 143,
         "gold_min": 48,
-        "health": 500,
-        "health_max": 500,
+        "health": 650,
+        "health_max": 650,
         "level": 8,
         "level_max": 8,
         "powers": [],
@@ -771,14 +773,14 @@
       "notes": [],
       "stats": {
         "armor": 0,
-        "damage": 95,
-        "damage_max": 95,
+        "damage": 65,
+        "damage_max": 65,
         "drops": [],
         "equipment_chance": 1.0,
         "gold_max": 26,
         "gold_min": 9,
-        "health": 100,
-        "health_max": 100,
+        "health": 130,
+        "health_max": 130,
         "level": 7,
         "level_max": 7,
         "powers": [],
@@ -810,7 +812,7 @@
             },
             {
               "name": "Phase 2 · 60% health",
-              "text": "She starts spitting webs at her target (2 s trapped) and slams every 7 s."
+              "text": "She starts spitting webs at her target (3 s trapped) and slams every 7 s."
             },
             {
               "name": "At 33% health",
@@ -1358,6 +1360,41 @@
         }
       ]
     },
+    "craft_agapanthus": {
+      "description": "A blue flower that grows in the wild. Alchemists use it to restore mana.",
+      "icon": "iconos/craft_agapanthus.png",
+      "id": "craft_agapanthus",
+      "level": 1,
+      "name": "Agapanthus",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "gather",
+          "zone": "infested-forest",
+          "zone_name": "Infested Forest"
+        },
+        {
+          "kind": "gather",
+          "zone": "dock-road",
+          "zone_name": "Dock Road"
+        }
+      ],
+      "stats": [
+        "Weight: 0.001 kg"
+      ],
+      "type": "Material",
+      "type_order": 4,
+      "uses": [
+        {
+          "kind": "recipe",
+          "recipe": "mana_regeneration_potion",
+          "result": "mana_regeneration_potion",
+          "result_name": "Mana Regeneration Potion",
+          "station": "alchemy",
+          "station_name": "Alchemy"
+        }
+      ]
+    },
     "craft_flower": {
       "description": "A small white flower that grows in the wild. Used in crafting and alchemy.",
       "icon": "iconos/craft_flower.png",
@@ -1621,6 +1658,29 @@
       ],
       "type": "Armor",
       "type_order": 1,
+      "uses": []
+    },
+    "health_potion": {
+      "description": "Thick, red and bitter. It closes wounds at once.",
+      "icon": "iconos/health_potion.png",
+      "id": "health_potion",
+      "level": 1,
+      "name": "Health Potion",
+      "rarity": "Uncommon",
+      "sources": [
+        {
+          "kind": "shop",
+          "npc": "jaguaru",
+          "npc_name": "Jaguaru",
+          "price": 120
+        }
+      ],
+      "stats": [
+        "Use: Restores 35% of your health.",
+        "Weight: 0.25 kg"
+      ],
+      "type": "Consumable",
+      "type_order": 3,
       "uses": []
     },
     "hunting_bow_oak": {
@@ -2793,6 +2853,52 @@
       ],
       "type": "Weapon",
       "type_order": 0,
+      "uses": []
+    },
+    "mana_potion": {
+      "description": "Cold and blue. It clears the mind at once.",
+      "icon": "iconos/mana_potion.png",
+      "id": "mana_potion",
+      "level": 1,
+      "name": "Mana Potion",
+      "rarity": "Uncommon",
+      "sources": [
+        {
+          "kind": "shop",
+          "npc": "jaguaru",
+          "npc_name": "Jaguaru",
+          "price": 120
+        }
+      ],
+      "stats": [
+        "Use: Restores 40% of your mana.",
+        "Weight: 0.25 kg"
+      ],
+      "type": "Consumable",
+      "type_order": 3,
+      "uses": []
+    },
+    "mana_regeneration_potion": {
+      "description": "A herbal brew made from agapanthus flowers.",
+      "icon": "iconos/mana_regeneration_potion.png",
+      "id": "mana_regeneration_potion",
+      "level": 1,
+      "name": "Mana Regeneration Potion",
+      "rarity": "Common",
+      "sources": [
+        {
+          "kind": "craft",
+          "recipe": "mana_regeneration_potion",
+          "station": "alchemy",
+          "station_name": "Alchemy"
+        }
+      ],
+      "stats": [
+        "Use: Restores 30% of your mana over 10 seconds.",
+        "Weight: 0.25 kg"
+      ],
+      "type": "Consumable",
+      "type_order": 3,
       "uses": []
     },
     "matriarch_trophy": {
@@ -4873,6 +4979,24 @@
         }
       ]
     },
+    "jaguaru": {
+      "id": "jaguaru",
+      "name": "Jaguaru",
+      "quests": [],
+      "role": "Merchant",
+      "shop": [
+        {
+          "id": "health_potion",
+          "name": "Health Potion",
+          "price": 120
+        },
+        {
+          "id": "mana_potion",
+          "name": "Mana Potion",
+          "price": 120
+        }
+      ]
+    },
     "lobbe": {
       "id": "lobbe",
       "name": "Lobbe",
@@ -5061,7 +5185,7 @@
         }
       ],
       "order": 1,
-      "required_level": 6,
+      "required_level": 10,
       "title": "Matriarch",
       "xp": 975
     },
@@ -5105,6 +5229,20 @@
           ],
           "result": "regeneration_potion",
           "result_name": "Regeneration Potion",
+          "result_quantity": 1,
+          "seconds": 30
+        },
+        {
+          "id": "mana_regeneration_potion",
+          "ingredients": [
+            {
+              "id": "craft_agapanthus",
+              "name": "Agapanthus",
+              "quantity": 5
+            }
+          ],
+          "result": "mana_regeneration_potion",
+          "result_name": "Mana Regeneration Potion",
           "result_quantity": 1,
           "seconds": 30
         }
@@ -5878,6 +6016,10 @@
           "name": "White Daisy"
         },
         {
+          "id": "craft_agapanthus",
+          "name": "Agapanthus"
+        },
+        {
           "id": "log_walnut",
           "name": "Walnut Log"
         },
@@ -5930,6 +6072,10 @@
         {
           "id": "craft_flower",
           "name": "White Daisy"
+        },
+        {
+          "id": "craft_agapanthus",
+          "name": "Agapanthus"
         },
         {
           "id": "log_oak",

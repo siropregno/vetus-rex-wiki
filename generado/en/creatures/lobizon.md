@@ -6,7 +6,7 @@ _Monster · Normal_
 
 | Level | Health | Damage | Armor | Speed |
 |---|---|---|---|---|
-| 9 | 130 | 70 | 0 | 3.0 m/s |
+| 9 | 140 | 70 | 0 | 3.0 m/s |
 
 **Loot**
 
@@ -21,7 +21,7 @@ _The chances show up in the in-game Atlas once the entry is complete._
 
 | Level | Health | Damage | Armor | Speed |
 |---|---|---|---|---|
-| 10 | 650 | 105 | 0 | 3.0 m/s |
+| 10 | 700 | 105 | 0 | 3.0 m/s |
 
 **Loot**
 

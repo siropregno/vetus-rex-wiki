@@ -26,7 +26,7 @@ _The chances show up in the in-game Atlas once the entry is complete._
 
 - **Phase 1.** She slams the ground every 9 s.
 - **At 66% health.** She lays 3 egg sacs.
-- **Phase 2 · 60% health.** She starts spitting webs at her target (2 s trapped) and slams every 7 s.
+- **Phase 2 · 60% health.** She starts spitting webs at her target (3 s trapped) and slams every 7 s.
 - **At 33% health.** She lays 3 egg sacs.
 
 ## Attacks

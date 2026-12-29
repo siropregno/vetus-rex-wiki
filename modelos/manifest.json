@@ -454,7 +454,7 @@
    ]
   },
   "lobizon": {
-   "model": "m/0c5c070f32b594a2.glb",
+   "model": "m/440599bacdd8770f.glb",
    "scale": 1,
    "animations": [
     "attack",
@@ -484,6 +484,18 @@
     "m/bdae09a96a7d12e3.webp",
     "m/bdae09a96a7d12e3.webp",
     "m/bdae09a96a7d12e3.webp"
+   ],
+   "props": []
+  },
+  "jaguaru": {
+   "skin": 6,
+   "face": 5,
+   "hair": 0,
+   "hair_color": 1,
+   "outfit": [
+    "m/7ec752b6092959b0.webp",
+    "m/7ec752b6092959b0.webp",
+    "m/7ec752b6092959b0.webp"
    ],
    "props": []
   },
