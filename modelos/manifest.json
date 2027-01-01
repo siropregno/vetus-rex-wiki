@@ -229,6 +229,24 @@
    "two_handed": true,
    "model": "m/0b74ed65a8a3454a.glb"
   },
+  "scythe_bronze": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "two_handed",
+   "two_handed": true,
+   "model": "m/6878431025458b12.glb"
+  },
+  "scythe_iron": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "two_handed",
+   "two_handed": true,
+   "model": "m/85a8fe56747b2027.glb"
+  },
+  "scythe_steel": {
+   "slot": "MAIN_HAND",
+   "weapon_type": "two_handed",
+   "two_handed": true,
+   "model": "m/2b6041200b212876.glb"
+  },
   "plate_helmet_bronze": {
    "slot": "HEAD",
    "weapon_type": "none",

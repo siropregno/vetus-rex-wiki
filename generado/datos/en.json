@@ -2310,6 +2310,14 @@
           "result_name": "Thrusting Sword (bronze)",
           "station": "smithing",
           "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_scythe_bronze",
+          "result": "scythe_bronze",
+          "result_name": "Scythe (bronze)",
+          "station": "smithing",
+          "station_name": "Smithing"
         }
       ]
     },
@@ -2421,6 +2429,14 @@
           "result_name": "Thrusting Sword (iron)",
           "station": "smithing",
           "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_scythe_iron",
+          "result": "scythe_iron",
+          "result_name": "Scythe (iron)",
+          "station": "smithing",
+          "station_name": "Smithing"
         }
       ]
     },
@@ -2530,6 +2546,14 @@
           "recipe": "smith_thrusting_sword_steel",
           "result": "thrusting_sword_steel",
           "result_name": "Thrusting Sword (steel)",
+          "station": "smithing",
+          "station_name": "Smithing"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_scythe_steel",
+          "result": "scythe_steel",
+          "result_name": "Scythe (steel)",
           "station": "smithing",
           "station_name": "Smithing"
         }
@@ -4773,6 +4797,153 @@
       "type_order": 3,
       "uses": []
     },
+    "scythe_bronze": {
+      "description": "A harvest blade on a long shaft. Slow to swing, but it cuts deep.",
+      "icon": "iconos/scythe_bronze.png",
+      "id": "scythe_bronze",
+      "level": 10,
+      "name": "Scythe (bronze)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Fire Spider",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Dark Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Dark Wolf",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_scythe_bronze",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Two-Handed",
+        "Main Hand",
+        "Damage: 42 - 58",
+        "Attack Speed: Very Slow",
+        "Range: 1 m",
+        "Level Required: 10",
+        "Material: Bronze",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "scythe_iron": {
+      "description": "A harvest blade on a long shaft. Slow to swing, but it cuts deep.",
+      "icon": "iconos/scythe_iron.png",
+      "id": "scythe_iron",
+      "level": 12,
+      "name": "Scythe (iron)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "seventh_son",
+          "creature_name": "Seventh son",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_scythe_iron",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Two-Handed",
+        "Main Hand",
+        "Damage: 48 - 64",
+        "Attack Speed: Very Slow",
+        "Range: 1 m",
+        "Level Required: 12",
+        "Material: Iron",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
+    "scythe_steel": {
+      "description": "A harvest blade on a long shaft. Slow to swing, but it cuts deep.",
+      "icon": "iconos/scythe_steel.png",
+      "id": "scythe_steel",
+      "level": 14,
+      "name": "Scythe (steel)",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "seventh_son",
+          "creature_name": "Seventh son",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_scythe_steel",
+          "station": "smithing",
+          "station_name": "Smithing"
+        }
+      ],
+      "stats": [
+        "Two-Handed",
+        "Main Hand",
+        "Damage: 52 - 70",
+        "Attack Speed: Very Slow",
+        "Range: 1 m",
+        "Level Required: 14",
+        "Material: Steel",
+        "Weight: 2 kg"
+      ],
+      "type": "Weapon",
+      "type_order": 0,
+      "uses": []
+    },
     "spider_fang": {
       "description": "Sharp fang from a forest spider. Contains traces of venom.",
       "icon": "iconos/spider_fang.png",
@@ -6721,6 +6892,20 @@
           "seconds": 60
         },
         {
+          "id": "smith_scythe_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Bronze Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "scythe_bronze",
+          "result_name": "Scythe (bronze)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
           "id": "smith_plate_helmet_iron",
           "ingredients": [
             {
@@ -6875,6 +7060,20 @@
           "seconds": 60
         },
         {
+          "id": "smith_scythe_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Iron Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "scythe_iron",
+          "result_name": "Scythe (iron)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
           "id": "smith_plate_helmet_steel",
           "ingredients": [
             {
@@ -7025,6 +7224,20 @@
           ],
           "result": "thrusting_sword_steel",
           "result_name": "Thrusting Sword (steel)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_scythe_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Steel Ingot",
+              "quantity": 1
+            }
+          ],
+          "result": "scythe_steel",
+          "result_name": "Scythe (steel)",
           "result_quantity": 1,
           "seconds": 60
         }

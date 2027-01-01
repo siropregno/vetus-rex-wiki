@@ -2,7 +2,7 @@
 
 _Generado desde los datos del juego con `tools/wiki_export.gd`: no se edita a mano._
 
-- [Objetos](objetos/index.md) (81)
+- [Objetos](objetos/index.md) (84)
 - [Criaturas](criaturas/index.md) (10)
 - [Zonas](zonas/index.md) (7)
 - [Misiones](misiones/index.md) (16)

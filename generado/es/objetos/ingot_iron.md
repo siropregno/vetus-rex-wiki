@@ -27,3 +27,4 @@ _Material · Común_
 - Ingrediente de [Lanza larga (hierro)](../objetos/long_spear_iron.md) ([Herrería](../recetas/smithing.md))
 - Ingrediente de [Espada bastarda (hierro)](../objetos/bastard_sword_iron.md) ([Herrería](../recetas/smithing.md))
 - Ingrediente de [Espada perforadora (hierro)](../objetos/thrusting_sword_iron.md) ([Herrería](../recetas/smithing.md))
+- Ingrediente de [Guadaña (hierro)](../objetos/scythe_iron.md) ([Herrería](../recetas/smithing.md))

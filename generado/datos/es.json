@@ -2310,6 +2310,14 @@
           "result_name": "Espada perforadora (bronce)",
           "station": "smithing",
           "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_scythe_bronze",
+          "result": "scythe_bronze",
+          "result_name": "Guadaña (bronce)",
+          "station": "smithing",
+          "station_name": "Herrería"
         }
       ]
     },
@@ -2421,6 +2429,14 @@
           "result_name": "Espada perforadora (hierro)",
           "station": "smithing",
           "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_scythe_iron",
+          "result": "scythe_iron",
+          "result_name": "Guadaña (hierro)",
+          "station": "smithing",
+          "station_name": "Herrería"
         }
       ]
     },
@@ -2530,6 +2546,14 @@
           "recipe": "smith_thrusting_sword_steel",
           "result": "thrusting_sword_steel",
           "result_name": "Espada perforadora (acero)",
+          "station": "smithing",
+          "station_name": "Herrería"
+        },
+        {
+          "kind": "recipe",
+          "recipe": "smith_scythe_steel",
+          "result": "scythe_steel",
+          "result_name": "Guadaña (acero)",
           "station": "smithing",
           "station_name": "Herrería"
         }
@@ -4773,6 +4797,153 @@
       "type_order": 3,
       "uses": []
     },
+    "scythe_bronze": {
+      "description": "Una hoja de cosecha en un mango largo. Lenta, pero corta hondo.",
+      "icon": "iconos/scythe_bronze.png",
+      "id": "scythe_bronze",
+      "level": 10,
+      "name": "Guadaña (bronce)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "fire_spider",
+          "creature_name": "Araña de fuego",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobo oscuro",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobo oscuro",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "spider_matriarch",
+          "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_scythe_bronze",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Dos manos",
+        "Mano principal",
+        "Daño: 42 - 58",
+        "Velocidad de ataque: Muy lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 10",
+        "Material: Bronce",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "scythe_iron": {
+      "description": "Una hoja de cosecha en un mango largo. Lenta, pero corta hondo.",
+      "icon": "iconos/scythe_iron.png",
+      "id": "scythe_iron",
+      "level": 12,
+      "name": "Guadaña (hierro)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "seventh_son",
+          "creature_name": "Séptimo hijo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_scythe_iron",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Dos manos",
+        "Mano principal",
+        "Daño: 48 - 64",
+        "Velocidad de ataque: Muy lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 12",
+        "Material: Hierro",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
+    "scythe_steel": {
+      "description": "Una hoja de cosecha en un mango largo. Lenta, pero corta hondo.",
+      "icon": "iconos/scythe_steel.png",
+      "id": "scythe_steel",
+      "level": 14,
+      "name": "Guadaña (acero)",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "seventh_son",
+          "creature_name": "Séptimo hijo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "kind": "craft",
+          "recipe": "smith_scythe_steel",
+          "station": "smithing",
+          "station_name": "Herrería"
+        }
+      ],
+      "stats": [
+        "Dos manos",
+        "Mano principal",
+        "Daño: 52 - 70",
+        "Velocidad de ataque: Muy lenta",
+        "Rango: 1 m",
+        "Nivel requerido: 14",
+        "Material: Acero",
+        "Peso: 2 kg"
+      ],
+      "type": "Arma",
+      "type_order": 0,
+      "uses": []
+    },
     "spider_fang": {
       "description": "Colmillo afilado de una araña del bosque. Tiene rastros de veneno.",
       "icon": "iconos/spider_fang.png",
@@ -6721,6 +6892,20 @@
           "seconds": 60
         },
         {
+          "id": "smith_scythe_bronze",
+          "ingredients": [
+            {
+              "id": "ingot_bronze",
+              "name": "Lingote de bronce",
+              "quantity": 1
+            }
+          ],
+          "result": "scythe_bronze",
+          "result_name": "Guadaña (bronce)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
           "id": "smith_plate_helmet_iron",
           "ingredients": [
             {
@@ -6875,6 +7060,20 @@
           "seconds": 60
         },
         {
+          "id": "smith_scythe_iron",
+          "ingredients": [
+            {
+              "id": "ingot_iron",
+              "name": "Lingote de hierro",
+              "quantity": 1
+            }
+          ],
+          "result": "scythe_iron",
+          "result_name": "Guadaña (hierro)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
           "id": "smith_plate_helmet_steel",
           "ingredients": [
             {
@@ -7025,6 +7224,20 @@
           ],
           "result": "thrusting_sword_steel",
           "result_name": "Espada perforadora (acero)",
+          "result_quantity": 1,
+          "seconds": 60
+        },
+        {
+          "id": "smith_scythe_steel",
+          "ingredients": [
+            {
+              "id": "ingot_steel",
+              "name": "Lingote de acero",
+              "quantity": 1
+            }
+          ],
+          "result": "scythe_steel",
+          "result_name": "Guadaña (acero)",
           "result_quantity": 1,
           "seconds": 60
         }

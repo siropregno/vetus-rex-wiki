@@ -36,11 +36,14 @@
 | <img src="../../iconos/fire_sword.png" width="32" alt=""> | [Espada de Fuego](fire_sword.md) | 10 | Épico |
 | <img src="../../iconos/redemption_sword.png" width="32" alt=""> | [Espada de Redención](redemption_sword.md) | 10 | Épico |
 | <img src="../../iconos/thrusting_sword_bronze.png" width="32" alt=""> | [Espada perforadora (bronce)](thrusting_sword_bronze.md) | 10 | Común |
+| <img src="../../iconos/scythe_bronze.png" width="32" alt=""> | [Guadaña (bronce)](scythe_bronze.md) | 10 | Común |
 | <img src="../../iconos/redemption_spear.png" width="32" alt=""> | [Lanza de Redención](redemption_spear.md) | 10 | Épico |
 | <img src="../../iconos/bastard_sword_iron.png" width="32" alt=""> | [Espada bastarda (hierro)](bastard_sword_iron.md) | 12 | Común |
 | <img src="../../iconos/thrusting_sword_iron.png" width="32" alt=""> | [Espada perforadora (hierro)](thrusting_sword_iron.md) | 12 | Común |
+| <img src="../../iconos/scythe_iron.png" width="32" alt=""> | [Guadaña (hierro)](scythe_iron.md) | 12 | Común |
 | <img src="../../iconos/bastard_sword_steel.png" width="32" alt=""> | [Espada bastarda (acero)](bastard_sword_steel.md) | 14 | Común |
 | <img src="../../iconos/thrusting_sword_steel.png" width="32" alt=""> | [Espada perforadora (acero)](thrusting_sword_steel.md) | 14 | Común |
+| <img src="../../iconos/scythe_steel.png" width="32" alt=""> | [Guadaña (acero)](scythe_steel.md) | 14 | Común |
 
 ## Armadura
 

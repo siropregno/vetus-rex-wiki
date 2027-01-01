@@ -2,7 +2,7 @@
 
 _Generated from the game data by `tools/wiki_export.gd`: do not edit by hand._
 
-- [Items](items/index.md) (81)
+- [Items](items/index.md) (84)
 - [Creatures](creatures/index.md) (10)
 - [Zones](zones/index.md) (7)
 - [Quests](quests/index.md) (16)

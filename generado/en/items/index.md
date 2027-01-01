@@ -32,14 +32,17 @@
 | <img src="../../iconos/bastard_sword_bronze.png" width="32" alt=""> | [Bastard Sword (bronze)](bastard_sword_bronze.md) | 10 | Common |
 | <img src="../../iconos/fire_bow.png" width="32" alt=""> | [Bow of Fire](fire_bow.md) | 10 | Epic |
 | <img src="../../iconos/redemption_bow.png" width="32" alt=""> | [Bow of Redemption](redemption_bow.md) | 10 | Epic |
+| <img src="../../iconos/scythe_bronze.png" width="32" alt=""> | [Scythe (bronze)](scythe_bronze.md) | 10 | Common |
 | <img src="../../iconos/redemption_spear.png" width="32" alt=""> | [Spear of Redemption](redemption_spear.md) | 10 | Epic |
 | <img src="../../iconos/redemption_staff.png" width="32" alt=""> | [Staff of Redemption](redemption_staff.md) | 10 | Epic |
 | <img src="../../iconos/fire_sword.png" width="32" alt=""> | [Sword of Fire](fire_sword.md) | 10 | Epic |
 | <img src="../../iconos/redemption_sword.png" width="32" alt=""> | [Sword of Redemption](redemption_sword.md) | 10 | Epic |
 | <img src="../../iconos/thrusting_sword_bronze.png" width="32" alt=""> | [Thrusting Sword (bronze)](thrusting_sword_bronze.md) | 10 | Common |
 | <img src="../../iconos/bastard_sword_iron.png" width="32" alt=""> | [Bastard Sword (iron)](bastard_sword_iron.md) | 12 | Common |
+| <img src="../../iconos/scythe_iron.png" width="32" alt=""> | [Scythe (iron)](scythe_iron.md) | 12 | Common |
 | <img src="../../iconos/thrusting_sword_iron.png" width="32" alt=""> | [Thrusting Sword (iron)](thrusting_sword_iron.md) | 12 | Common |
 | <img src="../../iconos/bastard_sword_steel.png" width="32" alt=""> | [Bastard Sword (steel)](bastard_sword_steel.md) | 14 | Common |
+| <img src="../../iconos/scythe_steel.png" width="32" alt=""> | [Scythe (steel)](scythe_steel.md) | 14 | Common |
 | <img src="../../iconos/thrusting_sword_steel.png" width="32" alt=""> | [Thrusting Sword (steel)](thrusting_sword_steel.md) | 14 | Common |
 
 ## Armor

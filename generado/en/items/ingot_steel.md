@@ -27,3 +27,4 @@ _Material · Common_
 - Ingredient of [Long Spear (steel)](../items/long_spear_steel.md) ([Smithing](../recipes/smithing.md))
 - Ingredient of [Bastard Sword (steel)](../items/bastard_sword_steel.md) ([Smithing](../recipes/smithing.md))
 - Ingredient of [Thrusting Sword (steel)](../items/thrusting_sword_steel.md) ([Smithing](../recipes/smithing.md))
+- Ingredient of [Scythe (steel)](../items/scythe_steel.md) ([Smithing](../recipes/smithing.md))
