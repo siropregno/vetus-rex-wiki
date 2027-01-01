@@ -59,3 +59,12 @@ _The default keys. Change them in Options > Keys._
 | Skill slot 10 | <kbd>0</kbd> |
 | Skill slot 11 | <kbd>Minus</kbd> |
 | Skill slot 12 | <kbd>Equal</kbd> |
+
+## Consumables
+
+| Action | Key |
+|---|---|
+| Consumable slot 1 | <kbd>F1</kbd> |
+| Consumable slot 2 | <kbd>F2</kbd> |
+| Consumable slot 3 | <kbd>F3</kbd> |
+| Consumable slot 4 | <kbd>F4</kbd> |

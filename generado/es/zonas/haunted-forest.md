@@ -2,5 +2,6 @@
 
 ## Criaturas
 
-- [Pombero](../criaturas/pombero.md)
-- [Lobizón](../criaturas/lobizon.md)
+- [Protector del bosque](../criaturas/pombero.md)
+- [Lobo oscuro](../criaturas/lobizon.md)
+- [Séptimo hijo](../criaturas/seventh_son.md)

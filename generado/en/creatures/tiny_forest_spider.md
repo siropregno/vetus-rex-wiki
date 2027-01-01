@@ -1,6 +1,6 @@
 # Tiny Forest Spider
 
-_Monster · Normal_
+_Vermin · Normal_
 
 **Where it appears:** [Dock Road](../zones/dock-road.md), [Infested Forest](../zones/infested-forest.md)
 

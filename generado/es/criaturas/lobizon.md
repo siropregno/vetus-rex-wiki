@@ -1,12 +1,12 @@
-# Lobizón
+# Lobo oscuro
 
-_Monstruo · Normal_
+_Bestia · Normal_
 
 **Dónde aparece:** [Bosque embrujado](../zonas/haunted-forest.md)
 
 | Nivel | Vida | Daño | Armadura | Velocidad |
 |---|---|---|---|---|
-| 9 | 140 | 70 | 0 | 3,0 m/s |
+| 9–10 | 140–154 | 70–75 | 0 | 3,0 m/s |
 
 **Botín**
 

@@ -1,6 +1,6 @@
 # Spider Matriarch
 
-_Unique_
+_Vermin · Unique_
 
 **Where it appears:** [Spider Nest](../zones/spider-nest.md)
 

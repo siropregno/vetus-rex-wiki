@@ -2,7 +2,7 @@
 
 **Given by:** [Orvel](../characters/orvel.md) · **Required level:** 1
 
-> Before you go any further, listen to an old man: out here nobody heals you for free. White daisies grow along the road by the dock. Pick five of them and come back to me. Keep them, though... you'll need them.
+> If you get hurt out there I won't be able to come and get you, so you had better learn to heal yourself. For that you need white daisies, they grow along the dock road. I used to pick them myself, but now I get tired halfway there. Bring me some and I'll show you how to prepare them.
 
 ## Objectives
 
@@ -10,4 +10,4 @@
 
 ## Rewards
 
-- 30 experience
+- 195 experience

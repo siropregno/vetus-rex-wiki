@@ -19,4 +19,5 @@ _Arma · Común_
 
 ## Cómo se consigue
 
+- Puede caer como equipo al azar de [Séptimo hijo](../criaturas/seventh_son.md)
 - Se fabrica en [Herrería](../recetas/smithing.md)

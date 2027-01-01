@@ -4,7 +4,7 @@
 
 _Material · Común_
 
-> Una pequeña flor blanca que crece en estado silvestre. Se usa en fabricación y alquimia.
+> Una pequeña flor blanca que crece en estado silvestre. Se usa en alquimia.
 
 ## Características
 

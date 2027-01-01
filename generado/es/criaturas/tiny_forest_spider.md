@@ -1,6 +1,6 @@
 # Araña diminuta del bosque
 
-_Monstruo · Normal_
+_Alimaña · Normal_
 
 **Dónde aparece:** [Camino del muelle](../zonas/dock-road.md), [Bosque infestado](../zonas/infested-forest.md)
 

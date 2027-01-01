@@ -16,4 +16,5 @@ _Material · Common_
 
 ## Used in
 
+- Asked for by the quest [Fallen walnuts](../quests/quest_troncos_01.md)
 - Ingredient of [Walnut Plank](../items/plank_walnut.md) ([Carpentry](../recipes/carpentry.md))

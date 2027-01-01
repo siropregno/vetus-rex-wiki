@@ -79,13 +79,14 @@
       {
         "c": [
           "pombero",
-          "lobizon"
+          "lobizon",
+          "seventh_son"
         ],
         "group": "Exploration",
         "id": "zone_haunted_forest",
         "kind": "zone",
         "m": [],
-        "max": 2,
+        "max": 3,
         "name": "Explorer: Haunted Forest",
         "of": "haunted-forest",
         "points": 10,
@@ -93,18 +94,35 @@
         "title": ""
       },
       {
-        "c": [],
+        "c": [
+          "chupacabra"
+        ],
         "group": "Exploration",
         "id": "zone_golden_forest",
         "kind": "zone",
         "m": [
           "craft_pumpkin"
         ],
-        "max": 1,
+        "max": 2,
         "name": "Explorer: Golden Forest",
         "of": "golden-forest",
         "points": 10,
         "text": "Discover everything in the Golden Forest.",
+        "title": ""
+      },
+      {
+        "c": [
+          "ice_wolf"
+        ],
+        "group": "Exploration",
+        "id": "zone_frozen_plateau",
+        "kind": "zone",
+        "m": [],
+        "max": 1,
+        "name": "Explorer: Frozen Plateau",
+        "of": "frozen-plateau",
+        "points": 10,
+        "text": "Discover everything on the Frozen Plateau.",
         "title": ""
       },
       {
@@ -509,9 +527,90 @@
         }
       ],
       "title": "Skill bar"
+    },
+    {
+      "actions": [
+        {
+          "id": "consumable_1",
+          "key": "F1",
+          "name": "Consumable slot 1"
+        },
+        {
+          "id": "consumable_2",
+          "key": "F2",
+          "name": "Consumable slot 2"
+        },
+        {
+          "id": "consumable_3",
+          "key": "F3",
+          "name": "Consumable slot 3"
+        },
+        {
+          "id": "consumable_4",
+          "key": "F4",
+          "name": "Consumable slot 4"
+        }
+      ],
+      "title": "Consumables"
     }
   ],
   "creatures": {
+    "chupacabra": {
+      "elite": {
+        "armor": 0,
+        "damage": 93,
+        "damage_max": 93,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 158,
+        "gold_min": 53,
+        "health": 650,
+        "health_max": 650,
+        "level": 9,
+        "level_max": 9,
+        "powers": [
+          {
+            "id": "bloody_bite",
+            "name": "Bloody Bite",
+            "rank": 3
+          }
+        ],
+        "rank": "Elite",
+        "speed": 3.0
+      },
+      "id": "chupacabra",
+      "name": "Bloodeater",
+      "notes": [],
+      "stats": {
+        "armor": 0,
+        "damage": 62,
+        "damage_max": 62,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 29,
+        "gold_min": 10,
+        "health": 130,
+        "health_max": 130,
+        "level": 8,
+        "level_max": 8,
+        "powers": [
+          {
+            "id": "bloody_bite",
+            "name": "Bloody Bite",
+            "rank": 3
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monster",
+      "zones": [
+        {
+          "id": "golden-forest",
+          "name": "Golden Forest"
+        }
+      ]
+    },
     "fire_spider": {
       "elite": {},
       "id": "fire_spider",
@@ -569,7 +668,7 @@
         "rank": "Elite",
         "speed": 3.0
       },
-      "subtitle": "Elite",
+      "subtitle": "Vermin",
       "zones": [
         {
           "id": "cave-ruins",
@@ -585,7 +684,7 @@
       "stats": {
         "armor": 0,
         "damage": 86,
-        "damage_max": 86,
+        "damage_max": 92,
         "drops": [
           {
             "item": "spider_silk",
@@ -604,9 +703,9 @@
         "gold_max": 20,
         "gold_min": 7,
         "health": 85,
-        "health_max": 85,
+        "health_max": 94,
         "level": 5,
-        "level_max": 5,
+        "level_max": 6,
         "powers": [
           {
             "id": "venomous_bite",
@@ -617,11 +716,77 @@
         "rank": "Normal",
         "speed": 3.0
       },
-      "subtitle": "Monster",
+      "subtitle": "Vermin",
       "zones": [
         {
           "id": "spider-nest",
           "name": "Spider Nest"
+        }
+      ]
+    },
+    "ice_wolf": {
+      "elite": {
+        "armor": 0,
+        "damage": 128,
+        "damage_max": 128,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 218,
+        "gold_min": 73,
+        "health": 875,
+        "health_max": 875,
+        "level": 13,
+        "level_max": 13,
+        "powers": [
+          {
+            "id": "frost_bite",
+            "name": "Frost Bite",
+            "rank": 3
+          },
+          {
+            "id": "frost_burst",
+            "name": "Frost Burst",
+            "rank": 3
+          }
+        ],
+        "rank": "Elite",
+        "speed": 3.0
+      },
+      "id": "ice_wolf",
+      "name": "Ice Wolf",
+      "notes": [],
+      "stats": {
+        "armor": 0,
+        "damage": 85,
+        "damage_max": 91,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 38,
+        "gold_min": 13,
+        "health": 175,
+        "health_max": 193,
+        "level": 11,
+        "level_max": 12,
+        "powers": [
+          {
+            "id": "frost_bite",
+            "name": "Frost Bite",
+            "rank": 3
+          },
+          {
+            "id": "frost_burst",
+            "name": "Frost Burst",
+            "rank": 3
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Beast",
+      "zones": [
+        {
+          "id": "frozen-plateau",
+          "name": "Frozen Plateau"
         }
       ]
     },
@@ -643,25 +808,25 @@
         "speed": 3.0
       },
       "id": "lobizon",
-      "name": "Lobizon",
+      "name": "Dark Wolf",
       "notes": [],
       "stats": {
         "armor": 0,
         "damage": 70,
-        "damage_max": 70,
+        "damage_max": 75,
         "drops": [],
         "equipment_chance": 1.0,
         "gold_max": 32,
         "gold_min": 11,
         "health": 140,
-        "health_max": 140,
+        "health_max": 154,
         "level": 9,
-        "level_max": 9,
+        "level_max": 10,
         "powers": [],
         "rank": "Normal",
         "speed": 3.0
       },
-      "subtitle": "Monster",
+      "subtitle": "Beast",
       "zones": [
         {
           "id": "haunted-forest",
@@ -743,7 +908,7 @@
         "rank": "Normal",
         "speed": 3.0
       },
-      "subtitle": "Monster",
+      "subtitle": "Vermin",
       "zones": [
         {
           "id": "infested-forest",
@@ -769,7 +934,7 @@
         "speed": 3.0
       },
       "id": "pombero",
-      "name": "Pombero",
+      "name": "Forest Keeper",
       "notes": [],
       "stats": {
         "armor": 0,
@@ -788,6 +953,51 @@
         "speed": 3.0
       },
       "subtitle": "Monster",
+      "zones": [
+        {
+          "id": "haunted-forest",
+          "name": "Haunted Forest"
+        }
+      ]
+    },
+    "seventh_son": {
+      "elite": {},
+      "id": "seventh_son",
+      "name": "Seventh son",
+      "notes": [
+        {
+          "rows": [
+            {
+              "name": "Howl",
+              "text": "It howls and more dark wolves appear out of the shadows, up to 5 at a time. Stun it before it finishes and none come. If it dies, they leave."
+            }
+          ],
+          "title": "Attacks"
+        }
+      ],
+      "stats": {
+        "armor": 0,
+        "damage": 70,
+        "damage_max": 70,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 248,
+        "gold_min": 83,
+        "health": 7000,
+        "health_max": 7000,
+        "level": 15,
+        "level_max": 15,
+        "powers": [
+          {
+            "id": "black_mist",
+            "name": "Black Mist",
+            "rank": 1
+          }
+        ],
+        "rank": "Unique",
+        "speed": 3.0
+      },
+      "subtitle": "Beast",
       "zones": [
         {
           "id": "haunted-forest",
@@ -885,7 +1095,7 @@
         "rank": "Unique",
         "speed": 3.0
       },
-      "subtitle": "Unique",
+      "subtitle": "Vermin",
       "zones": [
         {
           "id": "spider-nest",
@@ -967,7 +1177,7 @@
         "rank": "Normal",
         "speed": 3.0
       },
-      "subtitle": "Monster",
+      "subtitle": "Vermin",
       "zones": [
         {
           "id": "dock-road",
@@ -998,7 +1208,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -1006,6 +1222,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1038,6 +1266,24 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "seventh_son",
+          "creature_name": "Seventh son",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "smith_bastard_sword_iron",
           "station": "smithing",
@@ -1066,6 +1312,12 @@
       "name": "Bastard Sword (steel)",
       "rarity": "Common",
       "sources": [
+        {
+          "creature": "seventh_son",
+          "creature_name": "Seventh son",
+          "elite": false,
+          "kind": "equipment"
+        },
         {
           "kind": "craft",
           "recipe": "smith_bastard_sword_steel",
@@ -1103,13 +1355,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -1121,7 +1385,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
@@ -1156,13 +1420,25 @@
       "sources": [
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -1174,19 +1450,25 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
         {
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
           "elite": false,
           "kind": "equipment"
         },
@@ -1220,6 +1502,12 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
@@ -1227,13 +1515,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -1241,6 +1529,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1320,7 +1620,7 @@
       "uses": []
     },
     "bronze_scrap": {
-      "description": "A chunk of bronze salvaged from old gear. Used in smithing.",
+      "description": "A chunk of bronze, smelted from ore or salvaged from old gear. Used in smithing.",
       "icon": "iconos/bronze_scrap.png",
       "id": "bronze_scrap",
       "level": 1,
@@ -1396,7 +1696,7 @@
       ]
     },
     "craft_flower": {
-      "description": "A small white flower that grows in the wild. Used in crafting and alchemy.",
+      "description": "A small white flower that grows in the wild. Used in alchemy.",
       "icon": "iconos/craft_flower.png",
       "id": "craft_flower",
       "level": 1,
@@ -1436,7 +1736,7 @@
       ]
     },
     "craft_pumpkin": {
-      "description": "A small wild pumpkin. Used in cooking and crafting.",
+      "description": "A small wild pumpkin.",
       "icon": "iconos/craft_pumpkin.png",
       "id": "craft_pumpkin",
       "level": 1,
@@ -1553,6 +1853,12 @@
           "creature_name": "Big Forest Spider",
           "elite": false,
           "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "celso",
+          "npc_name": "Celso",
+          "price": 15
         }
       ],
       "stats": [
@@ -1575,6 +1881,12 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
@@ -1582,13 +1894,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -1596,6 +1908,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         }
       ],
@@ -1626,13 +1950,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -1644,7 +1980,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         }
@@ -1711,7 +2047,7 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
@@ -1758,14 +2094,20 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
           "kind": "equipment"
         },
         {
@@ -1837,7 +2179,7 @@
           "choice": true,
           "kind": "quest",
           "quest": "quest_aranas_01",
-          "quest_name": "Going cheap"
+          "quest_name": "Short of cloth"
         },
         {
           "kind": "craft",
@@ -2194,7 +2536,7 @@
       ]
     },
     "iron_scrap": {
-      "description": "A chunk of iron salvaged from old gear. Used in smithing.",
+      "description": "A chunk of iron, smelted from ore or salvaged from old gear. Used in smithing.",
       "icon": "iconos/iron_scrap.png",
       "id": "iron_scrap",
       "level": 1,
@@ -2203,8 +2545,8 @@
       "sources": [
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 36
         },
         {
@@ -2321,7 +2663,7 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
@@ -2368,14 +2710,20 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
           "kind": "equipment"
         },
         {
@@ -2486,6 +2834,11 @@
       "type_order": 4,
       "uses": [
         {
+          "kind": "quest",
+          "quest": "quest_troncos_01",
+          "quest_name": "Fallen walnuts"
+        },
+        {
           "kind": "recipe",
           "recipe": "carp_plank_walnut",
           "result": "plank_walnut",
@@ -2511,13 +2864,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -2529,7 +2894,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
@@ -2564,13 +2929,25 @@
       "sources": [
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -2582,19 +2959,25 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
         {
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
           "elite": false,
           "kind": "equipment"
         },
@@ -2628,6 +3011,12 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
@@ -2635,13 +3024,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -2649,6 +3038,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2720,7 +3121,7 @@
           "choice": true,
           "kind": "quest",
           "quest": "quest_aranas_01",
-          "quest_name": "Going cheap"
+          "quest_name": "Short of cloth"
         },
         {
           "kind": "craft",
@@ -2771,9 +3172,15 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "bruna",
+          "npc_name": "Bruna",
+          "price": 100
         },
         {
           "kind": "craft",
@@ -2818,14 +3225,20 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
           "kind": "equipment"
         },
         {
@@ -2928,6 +3341,44 @@
           "kind": "quest",
           "quest": "quest_lobbe_matriarch",
           "quest_name": "Matriarch"
+        }
+      ]
+    },
+    "nivo_hammer": {
+      "description": "The hammer Nivo used to teach Bruna the trade. The leather is gone from the handle.",
+      "icon": "iconos/nivo_hammer.png",
+      "id": "nivo_hammer",
+      "level": 1,
+      "name": "Nivo's Hammer",
+      "rarity": "Common",
+      "sources": [
+        {
+          "creature": "pombero",
+          "creature_name": "Forest Keeper",
+          "elite": false,
+          "kind": "drop",
+          "quest": "quest_pomberos_01",
+          "quest_name": "My father's hammer"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "drop",
+          "quest": "quest_pomberos_01",
+          "quest_name": "My father's hammer"
+        }
+      ],
+      "stats": [
+        "Weight: 1 kg"
+      ],
+      "type": "Quest",
+      "type_order": 5,
+      "uses": [
+        {
+          "kind": "quest",
+          "quest": "quest_pomberos_01",
+          "quest_name": "My father's hammer"
         }
       ]
     },
@@ -3240,13 +3691,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -3258,14 +3721,14 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 125
         },
         {
@@ -3302,7 +3765,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -3310,6 +3779,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3408,13 +3889,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -3426,14 +3919,14 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 45
         },
         {
@@ -3470,7 +3963,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -3478,6 +3977,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3576,13 +4087,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -3594,14 +4117,14 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 50
         },
         {
@@ -3638,7 +4161,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -3646,6 +4175,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3744,13 +4285,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -3762,14 +4315,14 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 95
         },
         {
@@ -3806,7 +4359,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -3814,6 +4373,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3844,13 +4415,25 @@
       "sources": [
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -3862,19 +4445,25 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
         {
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
           "elite": false,
           "kind": "equipment"
         },
@@ -3908,6 +4497,12 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
@@ -3915,13 +4510,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -3929,6 +4524,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3968,13 +4575,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -3986,7 +4605,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
@@ -4154,37 +4773,8 @@
       "type_order": 3,
       "uses": []
     },
-    "scythe": {
-      "description": "A scythe.",
-      "icon": "iconos/scythe.png",
-      "id": "scythe",
-      "level": 1,
-      "name": "Scythe",
-      "rarity": "Common",
-      "sources": [
-        {
-          "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
-          "price": 150
-        }
-      ],
-      "stats": [
-        "Two-Handed",
-        "Main Hand",
-        "Damage: 28 - 38",
-        "Attack Speed: Very Slow",
-        "Range: 1 m",
-        "Level Required: 1",
-        "Material: Iron",
-        "Weight: 2 kg"
-      ],
-      "type": "Weapon",
-      "type_order": 0,
-      "uses": []
-    },
     "spider_fang": {
-      "description": "Sharp fang from a forest spider. Contains traces of venom. Valuable for poison crafting.",
+      "description": "Sharp fang from a forest spider. Contains traces of venom.",
       "icon": "iconos/spider_fang.png",
       "id": "spider_fang",
       "level": 1,
@@ -4239,12 +4829,6 @@
           "elite": false,
           "kind": "drop",
           "quest": ""
-        },
-        {
-          "kind": "shop",
-          "npc": "andren",
-          "npc_name": "Andren",
-          "price": 9
         }
       ],
       "stats": [
@@ -4255,7 +4839,7 @@
       "uses": []
     },
     "spider_silk": {
-      "description": "Fine silk thread from forest spiders. Used in crafting and alchemy.",
+      "description": "Fine silk thread from forest spiders.",
       "icon": "iconos/spider_silk.png",
       "id": "spider_silk",
       "level": 1,
@@ -4320,7 +4904,7 @@
       "uses": []
     },
     "steel_scrap": {
-      "description": "A chunk of steel salvaged from old gear. Used in smithing.",
+      "description": "A chunk of steel, smelted from ore or salvaged from old gear. Used in smithing.",
       "icon": "iconos/steel_scrap.png",
       "id": "steel_scrap",
       "level": 1,
@@ -4377,7 +4961,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -4385,6 +4975,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -4417,6 +5019,24 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "seventh_son",
+          "creature_name": "Seventh son",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "smith_thrusting_sword_iron",
           "station": "smithing",
@@ -4445,6 +5065,12 @@
       "name": "Thrusting Sword (steel)",
       "rarity": "Common",
       "sources": [
+        {
+          "creature": "seventh_son",
+          "creature_name": "Seventh son",
+          "elite": false,
+          "kind": "equipment"
+        },
         {
           "kind": "craft",
           "recipe": "smith_thrusting_sword_steel",
@@ -4503,6 +5129,12 @@
           "creature_name": "Big Forest Spider",
           "elite": false,
           "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "celso",
+          "npc_name": "Celso",
+          "price": 65
         }
       ],
       "stats": [
@@ -4525,6 +5157,12 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
@@ -4532,13 +5170,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -4546,6 +5184,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         }
       ],
@@ -4576,13 +5226,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -4594,7 +5256,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         }
@@ -4626,13 +5288,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -4644,7 +5318,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
@@ -4679,13 +5353,25 @@
       "sources": [
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
           "elite": true,
           "kind": "equipment"
         },
@@ -4697,13 +5383,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -4712,6 +5398,18 @@
           "creature_name": "Spider Matriarch",
           "elite": false,
           "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "choice": false,
+          "kind": "quest",
+          "quest": "quest_pomberos_01",
+          "quest_name": "My father's hammer"
         },
         {
           "kind": "craft",
@@ -4743,6 +5441,12 @@
       "rarity": "Common",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bloodeater",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Fire Spider",
           "elite": false,
@@ -4750,13 +5454,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizon",
+          "creature_name": "Dark Wolf",
           "elite": true,
           "kind": "equipment"
         },
@@ -4764,6 +5468,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Spider Matriarch",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Ice Wolf",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -4868,7 +5584,7 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Forest Keeper",
           "elite": false,
           "kind": "equipment"
         },
@@ -4935,7 +5651,7 @@
           "choice": true,
           "kind": "quest",
           "quest": "quest_aranas_01",
-          "quest_name": "Going cheap"
+          "quest_name": "Short of cloth"
         },
         {
           "kind": "craft",
@@ -4964,20 +5680,123 @@
     "andren": {
       "id": "andren",
       "name": "Andren",
+      "quests": [],
+      "role": "Fisherman",
+      "shop": []
+    },
+    "arbos": {
+      "id": "arbos",
+      "name": "Arbos",
+      "quests": [
+        {
+          "id": "quest_lobizones_01",
+          "title": "Silence at night"
+        }
+      ],
+      "role": "Citizen",
+      "shop": []
+    },
+    "bruna": {
+      "id": "bruna",
+      "name": "Bruna",
+      "quests": [
+        {
+          "id": "quest_big_spiders_01",
+          "title": "The last of the firewood"
+        },
+        {
+          "id": "quest_big_spiders_02",
+          "title": "The woodcutters"
+        },
+        {
+          "id": "quest_pomberos_01",
+          "title": "My father's hammer"
+        },
+        {
+          "id": "quest_ice_wolves_01",
+          "title": "The wolves of the plateau"
+        }
+      ],
+      "role": "Blacksmith",
+      "shop": [
+        {
+          "id": "plate_helmet_iron",
+          "name": "Plate Helmet (iron)",
+          "price": 50
+        },
+        {
+          "id": "plate_chestplate_iron",
+          "name": "Plate Chestplate (iron)",
+          "price": 125
+        },
+        {
+          "id": "plate_gloves_iron",
+          "name": "Plate Gloves (iron)",
+          "price": 45
+        },
+        {
+          "id": "plate_leggings_iron",
+          "name": "Plate Leggings (iron)",
+          "price": 95
+        },
+        {
+          "id": "long_sword_iron",
+          "name": "Long Sword (iron)",
+          "price": 100
+        },
+        {
+          "id": "iron_scrap",
+          "name": "Iron Scrap",
+          "price": 36
+        }
+      ]
+    },
+    "celso": {
+      "id": "celso",
+      "name": "Celso",
       "quests": [
         {
           "id": "quest_aranas_01",
-          "title": "Going cheap"
+          "title": "Short of cloth"
+        },
+        {
+          "id": "quest_forest_spiders_01",
+          "title": "Warm clothes"
+        },
+        {
+          "id": "quest_forest_spiders_02",
+          "title": "One more mouth"
         }
       ],
-      "role": "Fisherman",
+      "role": "Tailor",
       "shop": [
         {
-          "id": "spider_fang",
-          "name": "Spider Fang",
-          "price": 9
+          "id": "tunic_linen",
+          "name": "Apprentice's Tunic (linen)",
+          "price": 65
+        },
+        {
+          "id": "gloves_linen",
+          "name": "Apprentice's Gloves (linen)",
+          "price": 15
         }
       ]
+    },
+    "irma": {
+      "id": "irma",
+      "name": "Irma",
+      "quests": [
+        {
+          "id": "quest_emil_01",
+          "title": "As far as the gate"
+        },
+        {
+          "id": "quest_chupacabras_01",
+          "title": "What happened to Emil"
+        }
+      ],
+      "role": "Citizen",
+      "shop": []
     },
     "jaguaru": {
       "id": "jaguaru",
@@ -5004,6 +5823,10 @@
         {
           "id": "quest_lobbe_matriarch",
           "title": "Matriarch"
+        },
+        {
+          "id": "quest_seventh_son",
+          "title": "The seventh son"
         }
       ],
       "role": "Veteran",
@@ -5036,44 +5859,14 @@
           "price": 60
         },
         {
-          "id": "plate_helmet_iron",
-          "name": "Plate Helmet (iron)",
-          "price": 50
-        },
-        {
-          "id": "plate_chestplate_iron",
-          "name": "Plate Chestplate (iron)",
-          "price": 125
-        },
-        {
-          "id": "plate_gloves_iron",
-          "name": "Plate Gloves (iron)",
-          "price": 45
-        },
-        {
-          "id": "plate_leggings_iron",
-          "name": "Plate Leggings (iron)",
-          "price": 95
-        },
-        {
           "id": "long_sword_bronze",
           "name": "Long Sword (bronze)",
           "price": 70
         },
         {
-          "id": "scythe",
-          "name": "Scythe",
-          "price": 150
-        },
-        {
           "id": "bronze_scrap",
           "name": "Bronze Scrap",
           "price": 20
-        },
-        {
-          "id": "iron_scrap",
-          "name": "Iron Scrap",
-          "price": 36
         }
       ]
     },
@@ -5096,8 +5889,24 @@
     "tadeo": {
       "id": "tadeo",
       "name": "Tadeo",
-      "quests": [],
+      "quests": [
+        {
+          "id": "quest_troncos_01",
+          "title": "Fallen walnuts"
+        },
+        {
+          "id": "quest_tablas_01",
+          "title": "From log to plank"
+        }
+      ],
       "role": "Carpenter",
+      "shop": []
+    },
+    "visen": {
+      "id": "visen",
+      "name": "Visen",
+      "quests": [],
+      "role": "Fisherman",
       "shop": []
     }
   },
@@ -5117,26 +5926,102 @@
           "name": "Wooden Staff (walnut)"
         }
       ],
-      "description": "You know what? I could really use some spider fangs. They're great for making really cheap fishing hooks...Oh, but I'm too old for that. Maybe you could hunt some tiny spiders in the forest and get their fangs for me? I'll reward you properly.",
+      "description": "I have hardly any cloth left, and nothing comes in from outside anymore. I've been trying the silk from the smallest spiders and it can be woven, but I don't know how to fight. Would you bring me some? They're on the road, as soon as you leave the dock. I'll pay you with a little gold and one of the weapons I've been keeping, because nobody here uses them anymore.",
       "gold": 50,
       "id": "quest_aranas_01",
       "items": [],
-      "npc": "andren",
-      "npc_name": "Andren",
+      "npc": "celso",
+      "npc_name": "Celso",
       "objectives": [
         {
           "count": 5,
-          "text": "Kill tiny spiders to get their fangs"
+          "text": "Kill tiny spiders to get their silk"
         }
       ],
       "order": 1,
       "required_level": 1,
-      "title": "Going cheap",
+      "title": "Short of cloth",
       "xp": 110
+    },
+    "quest_big_spiders_01": {
+      "choices": [],
+      "description": "Everyone in this city is waiting to die. My father gave up years ago, and I don't intend to end up like him.\n\nI need firewood to keep the forge lit. They used to cut it in the north of the forest, until the biggest spiders came. The woodcutters are still there, hanging from the trees. Kill those spiders. As long as there's fire, we can still defend ourselves.",
+      "gold": 50,
+      "id": "quest_big_spiders_01",
+      "items": [],
+      "npc": "bruna",
+      "npc_name": "Bruna",
+      "objectives": [
+        {
+          "count": 6,
+          "text": "Kill Big Forest Spiders"
+        }
+      ],
+      "order": 1,
+      "required_level": 4,
+      "title": "The last of the firewood",
+      "xp": 300
+    },
+    "quest_big_spiders_02": {
+      "choices": [],
+      "description": "I went to get the firewood myself. I wanted to take the woodcutters down from the trees to bury them, and one was still breathing. Then the spiders came back, and I ran.\n\nI've been calling my father a coward for years, and I left that man hanging there. Go and kill the spiders that are left. I want to bring them all home.",
+      "gold": 60,
+      "id": "quest_big_spiders_02",
+      "items": [],
+      "npc": "bruna",
+      "npc_name": "Bruna",
+      "objectives": [
+        {
+          "count": 8,
+          "text": "Kill Big Forest Spiders"
+        }
+      ],
+      "order": 2,
+      "required_level": 5,
+      "title": "The woodcutters",
+      "xp": 360
+    },
+    "quest_chupacabras_01": {
+      "choices": [],
+      "description": "My poor Emil. It was cold, and I asked him to go to the Golden Forest even though it was already late. I found him against a tree, without a drop of blood. It was the bloodeaters.\n\nHe would be here with me if it weren't for me. I'm asking you to kill them all. They won't give him back to me, I know that. I only want to be able to go to his grave and tell him that there are none left.",
+      "gold": 80,
+      "id": "quest_chupacabras_01",
+      "items": [],
+      "npc": "irma",
+      "npc_name": "Irma",
+      "objectives": [
+        {
+          "count": 10,
+          "text": "Kill Bloodeaters"
+        }
+      ],
+      "order": 2,
+      "required_level": 7,
+      "title": "What happened to Emil",
+      "xp": 495
+    },
+    "quest_emil_01": {
+      "choices": [],
+      "description": "I buried my son next to the church and never went back. Every day I walk as far as the gate and I can't go in. How could I face him?\n\nYou go, please. Stay with Emil for a while and tell him that his mother hasn't forgotten.",
+      "gold": 0,
+      "id": "quest_emil_01",
+      "items": [],
+      "npc": "irma",
+      "npc_name": "Irma",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Visit Emil's grave"
+        }
+      ],
+      "order": 1,
+      "required_level": 7,
+      "title": "As far as the gate",
+      "xp": 100
     },
     "quest_flores_01": {
       "choices": [],
-      "description": "Before you go any further, listen to an old man: out here nobody heals you for free. White daisies grow along the road by the dock. Pick five of them and come back to me. Keep them, though... you'll need them.",
+      "description": "If you get hurt out there I won't be able to come and get you, so you had better learn to heal yourself. For that you need white daisies, they grow along the dock road. I used to pick them myself, but now I get tired halfway there. Bring me some and I'll show you how to prepare them.",
       "gold": 0,
       "id": "quest_flores_01",
       "items": [],
@@ -5151,7 +6036,64 @@
       "order": 1,
       "required_level": 1,
       "title": "Herbs for the road",
-      "xp": 30
+      "xp": 195
+    },
+    "quest_forest_spiders_01": {
+      "choices": [],
+      "description": "That silk makes a very thin cloth, good for a shirt but not for the cold. The forest spiders are bigger, so their thread has to be thicker. If you bring me some of that, I can make coats for us, because last winter was very hard. I should warn you that those carry more venom, and there's nothing here to treat you with.",
+      "gold": 30,
+      "id": "quest_forest_spiders_01",
+      "items": [],
+      "npc": "celso",
+      "npc_name": "Celso",
+      "objectives": [
+        {
+          "count": 6,
+          "text": "Kill Forest Spiders"
+        }
+      ],
+      "order": 2,
+      "required_level": 2,
+      "title": "Warm clothes",
+      "xp": 195
+    },
+    "quest_forest_spiders_02": {
+      "choices": [],
+      "description": "I talked it over with Andren and Nivo, and we won't be able to feed you here, because what there is barely covers us. Don't take it badly, I know you helped us. If you want to try your luck, Belgren is further along the road, and maybe they can take you in there. Ask for Orvel, he's the one who decides.",
+      "gold": 40,
+      "id": "quest_forest_spiders_02",
+      "items": [],
+      "npc": "celso",
+      "npc_name": "Celso",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Talk to Orvel"
+        }
+      ],
+      "order": 3,
+      "required_level": 3,
+      "title": "One more mouth",
+      "xp": 245
+    },
+    "quest_ice_wolves_01": {
+      "choices": [],
+      "description": "The hammer came back without the leather on its handle, and underneath there are teeth marks. They're from the wolves of the plateau, behind the Golden Forest.\n\nMy mother tried to leave that way when all this began, and we never saw her again. I always believed my father hadn't gone to look for her, and I never forgave him for it. He did go, and he didn't have the courage to tell me what he found.\n\nKill those wolves. After that, maybe I can go to the dock and ask him to forgive me.",
+      "gold": 130,
+      "id": "quest_ice_wolves_01",
+      "items": [],
+      "npc": "bruna",
+      "npc_name": "Bruna",
+      "objectives": [
+        {
+          "count": 12,
+          "text": "Kill Ice Wolves"
+        }
+      ],
+      "order": 4,
+      "required_level": 10,
+      "title": "The wolves of the plateau",
+      "xp": 735
     },
     "quest_lobbe_matriarch": {
       "choices": [
@@ -5172,7 +6114,7 @@
           "name": "Bow of Redemption"
         }
       ],
-      "description": "Welcome, warrior. If you want to prove your strength and skill, you must defeat the Spider Matriarch and bring me the trophy of her fall. Listen well: when she marks a circle around her, get out of it, because a moment later she slams the ground. Right after, she is stuck in her web for a few seconds: that is when to hit her hardest, and stunning her while she winds up stops the slam. Twice in the fight she lays egg sacs: break them before they hatch, fire works best. Once she is badly hurt she spits webs: step out of the mark or you won't be able to move. Don't go alone.",
+      "description": "Not far from here lives the Matriarch. We tried to put an end to her, but that night I was the only one who managed to escape alive. I shouldn't be here talking, I should be dead, like the rest.\n\nI need you to defeat her. You could avenge them all and end this plague... Maybe then we can live again.",
       "gold": 150,
       "id": "quest_lobbe_matriarch",
       "items": [],
@@ -5189,9 +6131,28 @@
       "title": "Matriarch",
       "xp": 975
     },
+    "quest_lobizones_01": {
+      "choices": [],
+      "description": "Do you hear them? They used to howl only under a full moon. Now it's every night, and closer. Nobody on this street sleeps.",
+      "gold": 100,
+      "id": "quest_lobizones_01",
+      "items": [],
+      "npc": "arbos",
+      "npc_name": "Arbos",
+      "objectives": [
+        {
+          "count": 10,
+          "text": "Kill Dark Wolves"
+        }
+      ],
+      "order": 1,
+      "required_level": 8,
+      "title": "Silence at night",
+      "xp": 570
+    },
     "quest_pocion_01": {
       "choices": [],
-      "description": "Five daisies, good. Now something useful: go to my alchemy table, choose the Regeneration Potion and brew it with those daisies. It takes a moment to be ready; collect it when it is done. Drink it when a fight goes badly.",
+      "description": "Those are enough for one flask. Use my table, but leave everything as it was, because there are no new flasks to be had here. Crush the flowers and keep them on a low fire until the water changes color. The one you make is yours, keep it, because when someone comes in bitten I don't always have the time.",
       "gold": 15,
       "id": "quest_pocion_01",
       "items": [],
@@ -5210,7 +6171,96 @@
       "order": 2,
       "required_level": 1,
       "title": "A brew for the wounds",
-      "xp": 40
+      "xp": 195
+    },
+    "quest_pomberos_01": {
+      "choices": [],
+      "description": "The woodcutters we had left didn't want to go back to those trees, so they went to cut in the Haunted Forest. The forest keepers killed them with their own axes.\n\nNow they come down to the city at night. They got into the forge while I was asleep and took the hammer my father taught me with. It was the last thing of his I had left. Kill them, before they come back for us.",
+      "gold": 70,
+      "id": "quest_pomberos_01",
+      "items": [
+        {
+          "id": "war_hammer_iron",
+          "name": "War Hammer (iron)"
+        }
+      ],
+      "npc": "bruna",
+      "npc_name": "Bruna",
+      "objectives": [
+        {
+          "count": 8,
+          "text": "Kill Forest Keepers"
+        },
+        {
+          "count": 1,
+          "text": "Bring Bruna her father's hammer"
+        }
+      ],
+      "order": 3,
+      "required_level": 6,
+      "title": "My father's hammer",
+      "xp": 425
+    },
+    "quest_seventh_son": {
+      "choices": [],
+      "description": "There is one left. It seems that every time it howls, more of them come. They call it the Seventh son. But that abomination can be the son of nothing but the deepest evil.",
+      "gold": 250,
+      "id": "quest_seventh_son",
+      "items": [],
+      "npc": "lobbe",
+      "npc_name": "Lobbe",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Kill Seventh son"
+        }
+      ],
+      "order": 2,
+      "required_level": 12,
+      "title": "The seventh son",
+      "xp": 1688
+    },
+    "quest_tablas_01": {
+      "choices": [],
+      "description": "Keep the logs. You could use them to make some planks, enough to build something to defend yourself with. The axe is over there.\n\nI was going to make another coffin, but the dead can wait. I've already seen many leave the city with nothing in their hands.",
+      "gold": 15,
+      "id": "quest_tablas_01",
+      "items": [],
+      "npc": "tadeo",
+      "npc_name": "Tadeo",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Use the carpentry axe"
+        },
+        {
+          "count": 3,
+          "text": "Saw three walnut planks"
+        }
+      ],
+      "order": 2,
+      "required_level": 1,
+      "title": "From log to plank",
+      "xp": 195
+    },
+    "quest_troncos_01": {
+      "choices": [],
+      "description": "Almost everything they ask me for is coffins, and I have no wood left. Last week I opened an abandoned grave to use the boards.\n\nBy the dock road there are some fallen walnuts. Bring me some logs, please. I don't want to have to open another one.",
+      "gold": 0,
+      "id": "quest_troncos_01",
+      "items": [],
+      "npc": "tadeo",
+      "npc_name": "Tadeo",
+      "objectives": [
+        {
+          "count": 3,
+          "text": "Gather walnut logs along the dock road"
+        }
+      ],
+      "order": 1,
+      "required_level": 1,
+      "title": "Fallen walnuts",
+      "xp": 195
     }
   },
   "recipes": {
@@ -6030,8 +7080,24 @@
       ],
       "name": "Dock Road"
     },
+    "frozen-plateau": {
+      "creatures": [
+        {
+          "id": "ice_wolf",
+          "name": "Ice Wolf"
+        }
+      ],
+      "id": "frozen-plateau",
+      "materials": [],
+      "name": "Frozen Plateau"
+    },
     "golden-forest": {
-      "creatures": [],
+      "creatures": [
+        {
+          "id": "chupacabra",
+          "name": "Bloodeater"
+        }
+      ],
       "id": "golden-forest",
       "materials": [
         {
@@ -6045,11 +7111,15 @@
       "creatures": [
         {
           "id": "pombero",
-          "name": "Pombero"
+          "name": "Forest Keeper"
         },
         {
           "id": "lobizon",
-          "name": "Lobizon"
+          "name": "Dark Wolf"
+        },
+        {
+          "id": "seventh_son",
+          "name": "Seventh son"
         }
       ],
       "id": "haunted-forest",

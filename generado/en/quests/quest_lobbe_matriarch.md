@@ -2,7 +2,7 @@
 
 **Given by:** [Lobbe](../characters/lobbe.md) · **Required level:** 10
 
-> Welcome, warrior. If you want to prove your strength and skill, you must defeat the Spider Matriarch and bring me the trophy of her fall. Listen well: when she marks a circle around her, get out of it, because a moment later she slams the ground. Right after, she is stuck in her web for a few seconds: that is when to hit her hardest, and stunning her while she winds up stops the slam. Twice in the fight she lays egg sacs: break them before they hatch, fire works best. Once she is badly hurt she spits webs: step out of the mark or you won't be able to move. Don't go alone.
+> Not far from here lives the Matriarch. We tried to put an end to her, but that night I was the only one who managed to escape alive. I shouldn't be here talking, I should be dead, like the rest.  I need you to defeat her. You could avenge them all and end this plague... Maybe then we can live again.
 
 ## Objectives
 

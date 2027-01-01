@@ -2,7 +2,7 @@
 
 **Given by:** [Orvel](../characters/orvel.md) · **Required level:** 1
 
-> Five daisies, good. Now something useful: go to my alchemy table, choose the Regeneration Potion and brew it with those daisies. It takes a moment to be ready; collect it when it is done. Drink it when a fight goes badly.
+> Those are enough for one flask. Use my table, but leave everything as it was, because there are no new flasks to be had here. Crush the flowers and keep them on a low fire until the water changes color. The one you make is yours, keep it, because when someone comes in bitten I don't always have the time.
 
 ## Objectives
 
@@ -11,5 +11,5 @@
 
 ## Rewards
 
-- 40 experience
+- 195 experience
 - 15 g

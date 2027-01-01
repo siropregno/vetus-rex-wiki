@@ -79,13 +79,14 @@
       {
         "c": [
           "pombero",
-          "lobizon"
+          "lobizon",
+          "seventh_son"
         ],
         "group": "Exploration",
         "id": "zone_haunted_forest",
         "kind": "zone",
         "m": [],
-        "max": 2,
+        "max": 3,
         "name": "Explorador: Bosque embrujado",
         "of": "haunted-forest",
         "points": 10,
@@ -93,18 +94,35 @@
         "title": ""
       },
       {
-        "c": [],
+        "c": [
+          "chupacabra"
+        ],
         "group": "Exploration",
         "id": "zone_golden_forest",
         "kind": "zone",
         "m": [
           "craft_pumpkin"
         ],
-        "max": 1,
+        "max": 2,
         "name": "Explorador: Bosque Dorado",
         "of": "golden-forest",
         "points": 10,
         "text": "Descubrir todo en el Bosque Dorado.",
+        "title": ""
+      },
+      {
+        "c": [
+          "ice_wolf"
+        ],
+        "group": "Exploration",
+        "id": "zone_frozen_plateau",
+        "kind": "zone",
+        "m": [],
+        "max": 1,
+        "name": "Explorador: Meseta Helada",
+        "of": "frozen-plateau",
+        "points": 10,
+        "text": "Descubrir todo en la Meseta Helada.",
         "title": ""
       },
       {
@@ -509,9 +527,90 @@
         }
       ],
       "title": "Barra de habilidades"
+    },
+    {
+      "actions": [
+        {
+          "id": "consumable_1",
+          "key": "F1",
+          "name": "Casillero de consumible 1"
+        },
+        {
+          "id": "consumable_2",
+          "key": "F2",
+          "name": "Casillero de consumible 2"
+        },
+        {
+          "id": "consumable_3",
+          "key": "F3",
+          "name": "Casillero de consumible 3"
+        },
+        {
+          "id": "consumable_4",
+          "key": "F4",
+          "name": "Casillero de consumible 4"
+        }
+      ],
+      "title": "Consumibles"
     }
   ],
   "creatures": {
+    "chupacabra": {
+      "elite": {
+        "armor": 0,
+        "damage": 93,
+        "damage_max": 93,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 158,
+        "gold_min": 53,
+        "health": 650,
+        "health_max": 650,
+        "level": 9,
+        "level_max": 9,
+        "powers": [
+          {
+            "id": "bloody_bite",
+            "name": "Mordida sangrienta",
+            "rank": 3
+          }
+        ],
+        "rank": "Élite",
+        "speed": 3.0
+      },
+      "id": "chupacabra",
+      "name": "Bebesangres",
+      "notes": [],
+      "stats": {
+        "armor": 0,
+        "damage": 62,
+        "damage_max": 62,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 29,
+        "gold_min": 10,
+        "health": 130,
+        "health_max": 130,
+        "level": 8,
+        "level_max": 8,
+        "powers": [
+          {
+            "id": "bloody_bite",
+            "name": "Mordida sangrienta",
+            "rank": 3
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Monstruo",
+      "zones": [
+        {
+          "id": "golden-forest",
+          "name": "Bosque Dorado"
+        }
+      ]
+    },
     "fire_spider": {
       "elite": {},
       "id": "fire_spider",
@@ -569,7 +668,7 @@
         "rank": "Élite",
         "speed": 3.0
       },
-      "subtitle": "Élite",
+      "subtitle": "Alimaña",
       "zones": [
         {
           "id": "cave-ruins",
@@ -585,7 +684,7 @@
       "stats": {
         "armor": 0,
         "damage": 86,
-        "damage_max": 86,
+        "damage_max": 92,
         "drops": [
           {
             "item": "spider_silk",
@@ -604,9 +703,9 @@
         "gold_max": 20,
         "gold_min": 7,
         "health": 85,
-        "health_max": 85,
+        "health_max": 94,
         "level": 5,
-        "level_max": 5,
+        "level_max": 6,
         "powers": [
           {
             "id": "venomous_bite",
@@ -617,11 +716,77 @@
         "rank": "Normal",
         "speed": 3.0
       },
-      "subtitle": "Monstruo",
+      "subtitle": "Alimaña",
       "zones": [
         {
           "id": "spider-nest",
           "name": "Nido de arañas"
+        }
+      ]
+    },
+    "ice_wolf": {
+      "elite": {
+        "armor": 0,
+        "damage": 128,
+        "damage_max": 128,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 218,
+        "gold_min": 73,
+        "health": 875,
+        "health_max": 875,
+        "level": 13,
+        "level_max": 13,
+        "powers": [
+          {
+            "id": "frost_bite",
+            "name": "Mordida helada",
+            "rank": 3
+          },
+          {
+            "id": "frost_burst",
+            "name": "Estallido de escarcha",
+            "rank": 3
+          }
+        ],
+        "rank": "Élite",
+        "speed": 3.0
+      },
+      "id": "ice_wolf",
+      "name": "Lobo de hielo",
+      "notes": [],
+      "stats": {
+        "armor": 0,
+        "damage": 85,
+        "damage_max": 91,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 38,
+        "gold_min": 13,
+        "health": 175,
+        "health_max": 193,
+        "level": 11,
+        "level_max": 12,
+        "powers": [
+          {
+            "id": "frost_bite",
+            "name": "Mordida helada",
+            "rank": 3
+          },
+          {
+            "id": "frost_burst",
+            "name": "Estallido de escarcha",
+            "rank": 3
+          }
+        ],
+        "rank": "Normal",
+        "speed": 3.0
+      },
+      "subtitle": "Bestia",
+      "zones": [
+        {
+          "id": "frozen-plateau",
+          "name": "Meseta Helada"
         }
       ]
     },
@@ -643,25 +808,25 @@
         "speed": 3.0
       },
       "id": "lobizon",
-      "name": "Lobizón",
+      "name": "Lobo oscuro",
       "notes": [],
       "stats": {
         "armor": 0,
         "damage": 70,
-        "damage_max": 70,
+        "damage_max": 75,
         "drops": [],
         "equipment_chance": 1.0,
         "gold_max": 32,
         "gold_min": 11,
         "health": 140,
-        "health_max": 140,
+        "health_max": 154,
         "level": 9,
-        "level_max": 9,
+        "level_max": 10,
         "powers": [],
         "rank": "Normal",
         "speed": 3.0
       },
-      "subtitle": "Monstruo",
+      "subtitle": "Bestia",
       "zones": [
         {
           "id": "haunted-forest",
@@ -743,7 +908,7 @@
         "rank": "Normal",
         "speed": 3.0
       },
-      "subtitle": "Monstruo",
+      "subtitle": "Alimaña",
       "zones": [
         {
           "id": "infested-forest",
@@ -769,7 +934,7 @@
         "speed": 3.0
       },
       "id": "pombero",
-      "name": "Pombero",
+      "name": "Protector del bosque",
       "notes": [],
       "stats": {
         "armor": 0,
@@ -788,6 +953,51 @@
         "speed": 3.0
       },
       "subtitle": "Monstruo",
+      "zones": [
+        {
+          "id": "haunted-forest",
+          "name": "Bosque embrujado"
+        }
+      ]
+    },
+    "seventh_son": {
+      "elite": {},
+      "id": "seventh_son",
+      "name": "Séptimo hijo",
+      "notes": [
+        {
+          "rows": [
+            {
+              "name": "Aullido",
+              "text": "Aúlla y aparecen más lobos oscuros de las sombras, hasta 5 a la vez. Si lo aturdís antes de que termine, no viene ninguno. Si muere, se van."
+            }
+          ],
+          "title": "Ataques"
+        }
+      ],
+      "stats": {
+        "armor": 0,
+        "damage": 70,
+        "damage_max": 70,
+        "drops": [],
+        "equipment_chance": 1.0,
+        "gold_max": 248,
+        "gold_min": 83,
+        "health": 7000,
+        "health_max": 7000,
+        "level": 15,
+        "level_max": 15,
+        "powers": [
+          {
+            "id": "black_mist",
+            "name": "Niebla negra",
+            "rank": 1
+          }
+        ],
+        "rank": "Único",
+        "speed": 3.0
+      },
+      "subtitle": "Bestia",
       "zones": [
         {
           "id": "haunted-forest",
@@ -885,7 +1095,7 @@
         "rank": "Único",
         "speed": 3.0
       },
-      "subtitle": "Único",
+      "subtitle": "Alimaña",
       "zones": [
         {
           "id": "spider-nest",
@@ -967,7 +1177,7 @@
         "rank": "Normal",
         "speed": 3.0
       },
-      "subtitle": "Monstruo",
+      "subtitle": "Alimaña",
       "zones": [
         {
           "id": "dock-road",
@@ -998,7 +1208,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -1006,6 +1222,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1038,6 +1266,24 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "seventh_son",
+          "creature_name": "Séptimo hijo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "smith_bastard_sword_iron",
           "station": "smithing",
@@ -1066,6 +1312,12 @@
       "name": "Espada bastarda (acero)",
       "rarity": "Común",
       "sources": [
+        {
+          "creature": "seventh_son",
+          "creature_name": "Séptimo hijo",
+          "elite": false,
+          "kind": "equipment"
+        },
         {
           "kind": "craft",
           "recipe": "smith_bastard_sword_steel",
@@ -1103,13 +1355,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -1121,7 +1385,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
@@ -1156,13 +1420,25 @@
       "sources": [
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -1174,19 +1450,25 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
         {
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
           "elite": false,
           "kind": "equipment"
         },
@@ -1220,6 +1502,12 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
@@ -1227,13 +1515,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -1241,6 +1529,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -1320,7 +1620,7 @@
       "uses": []
     },
     "bronze_scrap": {
-      "description": "Un trozo de bronce sacado de equipo viejo. Se usa en herrería.",
+      "description": "Un trozo de bronce, fundido de mineral o sacado de equipo viejo. Se usa en herrería.",
       "icon": "iconos/bronze_scrap.png",
       "id": "bronze_scrap",
       "level": 1,
@@ -1396,7 +1696,7 @@
       ]
     },
     "craft_flower": {
-      "description": "Una pequeña flor blanca que crece en estado silvestre. Se usa en fabricación y alquimia.",
+      "description": "Una pequeña flor blanca que crece en estado silvestre. Se usa en alquimia.",
       "icon": "iconos/craft_flower.png",
       "id": "craft_flower",
       "level": 1,
@@ -1436,7 +1736,7 @@
       ]
     },
     "craft_pumpkin": {
-      "description": "Una pequeña calabaza silvestre. Se usa en cocina y fabricación.",
+      "description": "Una pequeña calabaza silvestre.",
       "icon": "iconos/craft_pumpkin.png",
       "id": "craft_pumpkin",
       "level": 1,
@@ -1553,6 +1853,12 @@
           "creature_name": "Araña grande del bosque",
           "elite": false,
           "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "celso",
+          "npc_name": "Celso",
+          "price": 15
         }
       ],
       "stats": [
@@ -1575,6 +1881,12 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
@@ -1582,13 +1894,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -1596,6 +1908,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         }
       ],
@@ -1626,13 +1950,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -1644,7 +1980,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         }
@@ -1711,7 +2047,7 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
@@ -1758,14 +2094,20 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
           "kind": "equipment"
         },
         {
@@ -1837,7 +2179,7 @@
           "choice": true,
           "kind": "quest",
           "quest": "quest_aranas_01",
-          "quest_name": "A lo barato"
+          "quest_name": "A falta de tela"
         },
         {
           "kind": "craft",
@@ -2194,7 +2536,7 @@
       ]
     },
     "iron_scrap": {
-      "description": "Un trozo de hierro sacado de equipo viejo. Se usa en herrería.",
+      "description": "Un trozo de hierro, fundido de mineral o sacado de equipo viejo. Se usa en herrería.",
       "icon": "iconos/iron_scrap.png",
       "id": "iron_scrap",
       "level": 1,
@@ -2203,8 +2545,8 @@
       "sources": [
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 36
         },
         {
@@ -2321,7 +2663,7 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
@@ -2368,14 +2710,20 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
           "kind": "equipment"
         },
         {
@@ -2486,6 +2834,11 @@
       "type_order": 4,
       "uses": [
         {
+          "kind": "quest",
+          "quest": "quest_troncos_01",
+          "quest_name": "Nogales caídos"
+        },
+        {
           "kind": "recipe",
           "recipe": "carp_plank_walnut",
           "result": "plank_walnut",
@@ -2511,13 +2864,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -2529,7 +2894,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
@@ -2564,13 +2929,25 @@
       "sources": [
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -2582,19 +2959,25 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
         {
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
           "elite": false,
           "kind": "equipment"
         },
@@ -2628,6 +3011,12 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
@@ -2635,13 +3024,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -2649,6 +3038,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -2720,7 +3121,7 @@
           "choice": true,
           "kind": "quest",
           "quest": "quest_aranas_01",
-          "quest_name": "A lo barato"
+          "quest_name": "A falta de tela"
         },
         {
           "kind": "craft",
@@ -2771,9 +3172,15 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "bruna",
+          "npc_name": "Bruna",
+          "price": 100
         },
         {
           "kind": "craft",
@@ -2818,14 +3225,20 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
           "kind": "equipment"
         },
         {
@@ -2928,6 +3341,44 @@
           "kind": "quest",
           "quest": "quest_lobbe_matriarch",
           "quest_name": "Matriarca"
+        }
+      ]
+    },
+    "nivo_hammer": {
+      "description": "El martillo con el que Nivo le enseñó el oficio a Bruna. Al mango le falta el cuero.",
+      "icon": "iconos/nivo_hammer.png",
+      "id": "nivo_hammer",
+      "level": 1,
+      "name": "Martillo de Nivo",
+      "rarity": "Común",
+      "sources": [
+        {
+          "creature": "pombero",
+          "creature_name": "Protector del bosque",
+          "elite": false,
+          "kind": "drop",
+          "quest": "quest_pomberos_01",
+          "quest_name": "El martillo de mi padre"
+        },
+        {
+          "creature": "pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "drop",
+          "quest": "quest_pomberos_01",
+          "quest_name": "El martillo de mi padre"
+        }
+      ],
+      "stats": [
+        "Peso: 1 kg"
+      ],
+      "type": "Misión",
+      "type_order": 5,
+      "uses": [
+        {
+          "kind": "quest",
+          "quest": "quest_pomberos_01",
+          "quest_name": "El martillo de mi padre"
         }
       ]
     },
@@ -3240,13 +3691,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -3258,14 +3721,14 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 125
         },
         {
@@ -3302,7 +3765,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -3310,6 +3779,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3408,13 +3889,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -3426,14 +3919,14 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 45
         },
         {
@@ -3470,7 +3963,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -3478,6 +3977,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3576,13 +4087,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -3594,14 +4117,14 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 50
         },
         {
@@ -3638,7 +4161,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -3646,6 +4175,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3744,13 +4285,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -3762,14 +4315,14 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
+          "npc": "bruna",
+          "npc_name": "Bruna",
           "price": 95
         },
         {
@@ -3806,7 +4359,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -3814,6 +4373,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3844,13 +4415,25 @@
       "sources": [
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -3862,19 +4445,25 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
         {
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
           "elite": false,
           "kind": "equipment"
         },
@@ -3908,6 +4497,12 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
@@ -3915,13 +4510,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -3929,6 +4524,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -3968,13 +4575,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -3986,7 +4605,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
@@ -4154,37 +4773,8 @@
       "type_order": 3,
       "uses": []
     },
-    "scythe": {
-      "description": "Una guadaña.",
-      "icon": "iconos/scythe.png",
-      "id": "scythe",
-      "level": 1,
-      "name": "Guadaña",
-      "rarity": "Común",
-      "sources": [
-        {
-          "kind": "shop",
-          "npc": "nivo",
-          "npc_name": "Nivo",
-          "price": 150
-        }
-      ],
-      "stats": [
-        "Dos manos",
-        "Mano principal",
-        "Daño: 28 - 38",
-        "Velocidad de ataque: Muy lenta",
-        "Rango: 1 m",
-        "Nivel requerido: 1",
-        "Material: Hierro",
-        "Peso: 2 kg"
-      ],
-      "type": "Arma",
-      "type_order": 0,
-      "uses": []
-    },
     "spider_fang": {
-      "description": "Colmillo afilado de una araña del bosque. Tiene rastros de veneno. Valioso para fabricar venenos.",
+      "description": "Colmillo afilado de una araña del bosque. Tiene rastros de veneno.",
       "icon": "iconos/spider_fang.png",
       "id": "spider_fang",
       "level": 1,
@@ -4239,12 +4829,6 @@
           "elite": false,
           "kind": "drop",
           "quest": ""
-        },
-        {
-          "kind": "shop",
-          "npc": "andren",
-          "npc_name": "Andren",
-          "price": 9
         }
       ],
       "stats": [
@@ -4255,7 +4839,7 @@
       "uses": []
     },
     "spider_silk": {
-      "description": "Hilo de seda fino de las arañas del bosque. Se usa en fabricación y alquimia.",
+      "description": "Hilo de seda fino de las arañas del bosque.",
       "icon": "iconos/spider_silk.png",
       "id": "spider_silk",
       "level": 1,
@@ -4320,7 +4904,7 @@
       "uses": []
     },
     "steel_scrap": {
-      "description": "Un trozo de acero sacado de equipo viejo. Se usa en herrería.",
+      "description": "Un trozo de acero, fundido de mineral o sacado de equipo viejo. Se usa en herrería.",
       "icon": "iconos/steel_scrap.png",
       "id": "steel_scrap",
       "level": 1,
@@ -4377,7 +4961,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "lobizon",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -4385,6 +4975,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -4417,6 +5019,24 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "seventh_son",
+          "creature_name": "Séptimo hijo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
           "kind": "craft",
           "recipe": "smith_thrusting_sword_iron",
           "station": "smithing",
@@ -4445,6 +5065,12 @@
       "name": "Espada perforadora (acero)",
       "rarity": "Común",
       "sources": [
+        {
+          "creature": "seventh_son",
+          "creature_name": "Séptimo hijo",
+          "elite": false,
+          "kind": "equipment"
+        },
         {
           "kind": "craft",
           "recipe": "smith_thrusting_sword_steel",
@@ -4503,6 +5129,12 @@
           "creature_name": "Araña grande del bosque",
           "elite": false,
           "kind": "equipment"
+        },
+        {
+          "kind": "shop",
+          "npc": "celso",
+          "npc_name": "Celso",
+          "price": 65
         }
       ],
       "stats": [
@@ -4525,6 +5157,12 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
@@ -4532,13 +5170,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -4546,6 +5184,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         }
       ],
@@ -4576,13 +5226,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -4594,7 +5256,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         }
@@ -4626,13 +5288,25 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -4644,7 +5318,7 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
@@ -4679,13 +5353,25 @@
       "sources": [
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
           "elite": true,
           "kind": "equipment"
         },
@@ -4697,13 +5383,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -4712,6 +5398,18 @@
           "creature_name": "Araña matriarca",
           "elite": false,
           "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "choice": false,
+          "kind": "quest",
+          "quest": "quest_pomberos_01",
+          "quest_name": "El martillo de mi padre"
         },
         {
           "kind": "craft",
@@ -4743,6 +5441,12 @@
       "rarity": "Común",
       "sources": [
         {
+          "creature": "chupacabra",
+          "creature_name": "Bebesangres",
+          "elite": true,
+          "kind": "equipment"
+        },
+        {
           "creature": "fire_spider",
           "creature_name": "Araña de fuego",
           "elite": false,
@@ -4750,13 +5454,13 @@
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": false,
           "kind": "equipment"
         },
         {
           "creature": "lobizon",
-          "creature_name": "Lobizón",
+          "creature_name": "Lobo oscuro",
           "elite": true,
           "kind": "equipment"
         },
@@ -4764,6 +5468,18 @@
           "creature": "spider_matriarch",
           "creature_name": "Araña matriarca",
           "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": false,
+          "kind": "equipment"
+        },
+        {
+          "creature": "ice_wolf",
+          "creature_name": "Lobo de hielo",
+          "elite": true,
           "kind": "equipment"
         },
         {
@@ -4868,7 +5584,7 @@
         },
         {
           "creature": "pombero",
-          "creature_name": "Pombero",
+          "creature_name": "Protector del bosque",
           "elite": false,
           "kind": "equipment"
         },
@@ -4935,7 +5651,7 @@
           "choice": true,
           "kind": "quest",
           "quest": "quest_aranas_01",
-          "quest_name": "A lo barato"
+          "quest_name": "A falta de tela"
         },
         {
           "kind": "craft",
@@ -4964,20 +5680,123 @@
     "andren": {
       "id": "andren",
       "name": "Andren",
+      "quests": [],
+      "role": "Pescador",
+      "shop": []
+    },
+    "arbos": {
+      "id": "arbos",
+      "name": "Arbos",
+      "quests": [
+        {
+          "id": "quest_lobizones_01",
+          "title": "Silencio de noche"
+        }
+      ],
+      "role": "Ciudadano",
+      "shop": []
+    },
+    "bruna": {
+      "id": "bruna",
+      "name": "Bruna",
+      "quests": [
+        {
+          "id": "quest_big_spiders_01",
+          "title": "La última leña"
+        },
+        {
+          "id": "quest_big_spiders_02",
+          "title": "Los leñadores"
+        },
+        {
+          "id": "quest_pomberos_01",
+          "title": "El martillo de mi padre"
+        },
+        {
+          "id": "quest_ice_wolves_01",
+          "title": "Los lobos de la meseta"
+        }
+      ],
+      "role": "Herrero",
+      "shop": [
+        {
+          "id": "plate_helmet_iron",
+          "name": "Yelmo de placas (hierro)",
+          "price": 50
+        },
+        {
+          "id": "plate_chestplate_iron",
+          "name": "Peto de placas (hierro)",
+          "price": 125
+        },
+        {
+          "id": "plate_gloves_iron",
+          "name": "Guantes de placas (hierro)",
+          "price": 45
+        },
+        {
+          "id": "plate_leggings_iron",
+          "name": "Perneras de placas (hierro)",
+          "price": 95
+        },
+        {
+          "id": "long_sword_iron",
+          "name": "Espada larga (hierro)",
+          "price": 100
+        },
+        {
+          "id": "iron_scrap",
+          "name": "Trozo de hierro",
+          "price": 36
+        }
+      ]
+    },
+    "celso": {
+      "id": "celso",
+      "name": "Celso",
       "quests": [
         {
           "id": "quest_aranas_01",
-          "title": "A lo barato"
+          "title": "A falta de tela"
+        },
+        {
+          "id": "quest_forest_spiders_01",
+          "title": "Ropa de abrigo"
+        },
+        {
+          "id": "quest_forest_spiders_02",
+          "title": "Una boca más"
         }
       ],
-      "role": "Pescador",
+      "role": "Sastre",
       "shop": [
         {
-          "id": "spider_fang",
-          "name": "Colmillo de araña",
-          "price": 9
+          "id": "tunic_linen",
+          "name": "Túnica de aprendiz (lino)",
+          "price": 65
+        },
+        {
+          "id": "gloves_linen",
+          "name": "Guantes de aprendiz (lino)",
+          "price": 15
         }
       ]
+    },
+    "irma": {
+      "id": "irma",
+      "name": "Irma",
+      "quests": [
+        {
+          "id": "quest_emil_01",
+          "title": "Hasta la reja"
+        },
+        {
+          "id": "quest_chupacabras_01",
+          "title": "Lo que le pasó a Emil"
+        }
+      ],
+      "role": "Ciudadano",
+      "shop": []
     },
     "jaguaru": {
       "id": "jaguaru",
@@ -5004,6 +5823,10 @@
         {
           "id": "quest_lobbe_matriarch",
           "title": "Matriarca"
+        },
+        {
+          "id": "quest_seventh_son",
+          "title": "El séptimo hijo"
         }
       ],
       "role": "Veterana",
@@ -5036,44 +5859,14 @@
           "price": 60
         },
         {
-          "id": "plate_helmet_iron",
-          "name": "Yelmo de placas (hierro)",
-          "price": 50
-        },
-        {
-          "id": "plate_chestplate_iron",
-          "name": "Peto de placas (hierro)",
-          "price": 125
-        },
-        {
-          "id": "plate_gloves_iron",
-          "name": "Guantes de placas (hierro)",
-          "price": 45
-        },
-        {
-          "id": "plate_leggings_iron",
-          "name": "Perneras de placas (hierro)",
-          "price": 95
-        },
-        {
           "id": "long_sword_bronze",
           "name": "Espada larga (bronce)",
           "price": 70
         },
         {
-          "id": "scythe",
-          "name": "Guadaña",
-          "price": 150
-        },
-        {
           "id": "bronze_scrap",
           "name": "Trozo de bronce",
           "price": 20
-        },
-        {
-          "id": "iron_scrap",
-          "name": "Trozo de hierro",
-          "price": 36
         }
       ]
     },
@@ -5096,8 +5889,24 @@
     "tadeo": {
       "id": "tadeo",
       "name": "Tadeo",
-      "quests": [],
+      "quests": [
+        {
+          "id": "quest_troncos_01",
+          "title": "Nogales caídos"
+        },
+        {
+          "id": "quest_tablas_01",
+          "title": "Del tronco a la tabla"
+        }
+      ],
       "role": "Carpintero",
+      "shop": []
+    },
+    "visen": {
+      "id": "visen",
+      "name": "Visen",
+      "quests": [],
+      "role": "Pescador",
       "shop": []
     }
   },
@@ -5117,26 +5926,102 @@
           "name": "Báculo (nogal)"
         }
       ],
-      "description": "¿Sabes qué? Me vendrían muy bien unos colmillos de araña. Son geniales para hacer anzuelos bien baratos... Ay, pero ya estoy muy viejo para eso. ¿Podrías cazar algunas arañas diminutas del bosque y conseguirme sus colmillos? Te recompensaré como corresponde.",
+      "description": "Casi no me queda tela, y de afuera ya no llega nada. Estuve probando con la seda de las arañas más pequeñas y se puede tejer, pero yo no sé pelear. ¿Me traerías un poco? Andan por el camino, apenas sales del muelle. Te pago con algo de oro y con una de las armas que tengo guardadas, porque aquí ya no las usa nadie.",
       "gold": 50,
       "id": "quest_aranas_01",
       "items": [],
-      "npc": "andren",
-      "npc_name": "Andren",
+      "npc": "celso",
+      "npc_name": "Celso",
       "objectives": [
         {
           "count": 5,
-          "text": "Matar arañas diminutas para obtener colmillos"
+          "text": "Matar arañas diminutas para obtener seda"
         }
       ],
       "order": 1,
       "required_level": 1,
-      "title": "A lo barato",
+      "title": "A falta de tela",
       "xp": 110
+    },
+    "quest_big_spiders_01": {
+      "choices": [],
+      "description": "En esta ciudad todos están esperando la muerte. Mi padre se dejó vencer hace años, y no pienso terminar como él.\n\nNecesito leña para mantener la fragua encendida. La cortaban en el norte del bosque, hasta que llegaron las arañas más grandes. Los leñadores siguen ahí, colgados de los árboles. Mátalas. Mientras haya fuego, todavía podemos defendernos.",
+      "gold": 50,
+      "id": "quest_big_spiders_01",
+      "items": [],
+      "npc": "bruna",
+      "npc_name": "Bruna",
+      "objectives": [
+        {
+          "count": 6,
+          "text": "Matar arañas grandes"
+        }
+      ],
+      "order": 1,
+      "required_level": 4,
+      "title": "La última leña",
+      "xp": 300
+    },
+    "quest_big_spiders_02": {
+      "choices": [],
+      "description": "Fui yo misma a buscar la leña. Quise bajar a los leñadores de los árboles para enterrarlos, y uno todavía respiraba. Entonces volvieron las arañas, y salí corriendo.\n\nHace años que llamo cobarde a mi padre, y yo dejé a ese hombre ahí colgado. Ve y mata a las que quedan. Quiero traerlos a todos a casa.",
+      "gold": 60,
+      "id": "quest_big_spiders_02",
+      "items": [],
+      "npc": "bruna",
+      "npc_name": "Bruna",
+      "objectives": [
+        {
+          "count": 8,
+          "text": "Matar arañas grandes"
+        }
+      ],
+      "order": 2,
+      "required_level": 5,
+      "title": "Los leñadores",
+      "xp": 360
+    },
+    "quest_chupacabras_01": {
+      "choices": [],
+      "description": "Mi pobre Emil. Hacía frío, y yo le pedí que fuera al Bosque Dorado aunque ya era tarde. Lo encontré contra un árbol, sin una gota de sangre. Fueron los Bebesangres.\n\nÉl estaría conmigo, aquí, de no haber sido por mí. Te pido que los mates a todos. No me lo van a devolver, ya lo sé. Solo quiero poder ir a su tumba y decirle que ya no queda ninguno.",
+      "gold": 80,
+      "id": "quest_chupacabras_01",
+      "items": [],
+      "npc": "irma",
+      "npc_name": "Irma",
+      "objectives": [
+        {
+          "count": 10,
+          "text": "Matar bebesangres"
+        }
+      ],
+      "order": 2,
+      "required_level": 7,
+      "title": "Lo que le pasó a Emil",
+      "xp": 495
+    },
+    "quest_emil_01": {
+      "choices": [],
+      "description": "Enterré a mi hijo al lado de la iglesia y no volví más. Todos los días camino hasta la reja y no puedo entrar. ¿Con qué cara me paro delante de él?\n\nVe tú, por favor. Quédate un rato con Emil y dile que su madre no se olvidó.",
+      "gold": 0,
+      "id": "quest_emil_01",
+      "items": [],
+      "npc": "irma",
+      "npc_name": "Irma",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Visitar la tumba de Emil"
+        }
+      ],
+      "order": 1,
+      "required_level": 7,
+      "title": "Hasta la reja",
+      "xp": 100
     },
     "quest_flores_01": {
       "choices": [],
-      "description": "Antes de seguir, hazle caso a un viejo: aquí afuera nadie te cura gratis. Junto al camino del muelle crecen margaritas blancas. Recoge cinco y vuelve conmigo. Eso sí, guárdalas... las vas a necesitar.",
+      "description": "Si te lastimas ahí afuera no voy a poder ir a buscarte, así que te conviene aprender a curarte. Para eso hacen falta margaritas blancas, crecen junto al camino del muelle. Antes las juntaba yo, pero ahora me canso a mitad de camino. Trae algunas y te enseño a prepararlas.",
       "gold": 0,
       "id": "quest_flores_01",
       "items": [],
@@ -5151,7 +6036,64 @@
       "order": 1,
       "required_level": 1,
       "title": "Hierbas para el camino",
-      "xp": 30
+      "xp": 195
+    },
+    "quest_forest_spiders_01": {
+      "choices": [],
+      "description": "Con esa seda sale una tela muy fina, sirve para una camisa pero no para el frío. Las arañas del bosque son más grandes y el hilo tiene que ser más grueso. Si me traes de ese, puedo hacer abrigos para nosotros, porque el último invierno fue muy duro. Te aviso que esas tienen más veneno, y aquí no hay con qué curarte.",
+      "gold": 30,
+      "id": "quest_forest_spiders_01",
+      "items": [],
+      "npc": "celso",
+      "npc_name": "Celso",
+      "objectives": [
+        {
+          "count": 6,
+          "text": "Matar arañas del bosque"
+        }
+      ],
+      "order": 2,
+      "required_level": 2,
+      "title": "Ropa de abrigo",
+      "xp": 195
+    },
+    "quest_forest_spiders_02": {
+      "choices": [],
+      "description": "Lo hablé con Andren y con Nivo, y aquí no vamos a poder darte de comer, porque lo que hay apenas alcanza para nosotros. No lo tomes a mal, sé que nos ayudaste. Si quieres probar suerte, siguiendo el camino está Belgren, y tal vez allí te puedan recibir. Pregunta por Orvel, que es el que decide.",
+      "gold": 40,
+      "id": "quest_forest_spiders_02",
+      "items": [],
+      "npc": "celso",
+      "npc_name": "Celso",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Hablar con Orvel"
+        }
+      ],
+      "order": 3,
+      "required_level": 3,
+      "title": "Una boca más",
+      "xp": 245
+    },
+    "quest_ice_wolves_01": {
+      "choices": [],
+      "description": "El martillo volvió sin el cuero del mango, y debajo hay marcas de dientes. Son de los lobos de la meseta, detrás del Bosque Dorado.\n\nMi madre quiso irse por ahí cuando empezó todo esto, y no volvimos a verla. Siempre creí que mi padre no había ido a buscarla, y nunca se lo perdoné. Sí fue, y no tuvo el valor de contarme lo que encontró.\n\nMata a esos lobos. Después, quizás pueda ir al muelle y pedirle perdón.",
+      "gold": 130,
+      "id": "quest_ice_wolves_01",
+      "items": [],
+      "npc": "bruna",
+      "npc_name": "Bruna",
+      "objectives": [
+        {
+          "count": 12,
+          "text": "Matar lobos de hielo"
+        }
+      ],
+      "order": 4,
+      "required_level": 10,
+      "title": "Los lobos de la meseta",
+      "xp": 735
     },
     "quest_lobbe_matriarch": {
       "choices": [
@@ -5172,7 +6114,7 @@
           "name": "Arco de Redención"
         }
       ],
-      "description": "Bienvenido, guerrero, si quieres demostrar tu fortaleza y destreza, deberás derrotar a la Araña Matriarca y traerme el trofeo de su caída. Escucha bien: cuando marque un círculo a su alrededor, sal de él, porque un momento después golpea el suelo. Justo después queda atrapada en su tela unos segundos: ese es el momento de pegarle con todo, y aturdirla mientras se prepara corta el golpe. Dos veces en la pelea pone sacos de huevos: rómpelos antes de que eclosionen, el fuego es lo mejor. Cuando ya está muy herida escupe telarañas: sal de la marca o no podrás moverte. No vayas sin compañía.",
+      "description": "No muy lejos de aquí, habita la Matriarca. Intentamos acabar con ella pero esa noche fui la única que logró escapar con vida. Yo no tendría que estar aquí hablando, debería estar muerta, como el resto.\n\nNecesito que la derrotes. Podrías vengarlos a todos y terminar con esta plaga... Quizás así, podamos volver a vivir.",
       "gold": 150,
       "id": "quest_lobbe_matriarch",
       "items": [],
@@ -5189,9 +6131,28 @@
       "title": "Matriarca",
       "xp": 975
     },
+    "quest_lobizones_01": {
+      "choices": [],
+      "description": "¿Los escuchas? Antes aullaban solo con luna llena. Ahora es todas las noches, y más cerca. En esta calle ya no duerme nadie.",
+      "gold": 100,
+      "id": "quest_lobizones_01",
+      "items": [],
+      "npc": "arbos",
+      "npc_name": "Arbos",
+      "objectives": [
+        {
+          "count": 10,
+          "text": "Matar lobos oscuros"
+        }
+      ],
+      "order": 1,
+      "required_level": 8,
+      "title": "Silencio de noche",
+      "xp": 570
+    },
     "quest_pocion_01": {
       "choices": [],
-      "description": "Cinco margaritas, bien. Ahora algo útil: ve a mi mesa de alquimia, elige la Poción de regeneración y prepárala con esas margaritas. Tarda un momento; retírala cuando esté lista. Tómala cuando una pelea se ponga fea.",
+      "description": "Con esas alcanza para un frasco. Usa mi mesa, pero deja todo como estaba, porque aquí ya no se consiguen frascos nuevos. Machaca las flores y ponlas a fuego bajo hasta que el agua cambie de color. La que prepares es para ti, guárdala, porque cuando alguien llega mordido no siempre me da el tiempo.",
       "gold": 15,
       "id": "quest_pocion_01",
       "items": [],
@@ -5210,7 +6171,96 @@
       "order": 2,
       "required_level": 1,
       "title": "Un brebaje para las heridas",
-      "xp": 40
+      "xp": 195
+    },
+    "quest_pomberos_01": {
+      "choices": [],
+      "description": "Los leñadores que quedaban no quisieron volver a esos árboles y fueron a cortar al Bosque embrujado. Los protectores del bosque los mataron con sus propias hachas.\n\nAhora bajan de noche a la ciudad. Entraron en la fragua mientras yo dormía y se llevaron el martillo con el que mi padre me enseñó. Era lo último que me quedaba de él. Mátalos, antes de que vuelvan por nosotros.",
+      "gold": 70,
+      "id": "quest_pomberos_01",
+      "items": [
+        {
+          "id": "war_hammer_iron",
+          "name": "Martillo de guerra (hierro)"
+        }
+      ],
+      "npc": "bruna",
+      "npc_name": "Bruna",
+      "objectives": [
+        {
+          "count": 8,
+          "text": "Matar protectores del bosque"
+        },
+        {
+          "count": 1,
+          "text": "Llevarle a Bruna el martillo de su padre"
+        }
+      ],
+      "order": 3,
+      "required_level": 6,
+      "title": "El martillo de mi padre",
+      "xp": 425
+    },
+    "quest_seventh_son": {
+      "choices": [],
+      "description": "Queda uno. Pareciera que cada vez que aúlla llegaran más. Lo llaman el Séptimo hijo. Pero esa aberración no puede ser hijo de nadie más que del mal más profundo.",
+      "gold": 250,
+      "id": "quest_seventh_son",
+      "items": [],
+      "npc": "lobbe",
+      "npc_name": "Lobbe",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Matar al Séptimo hijo"
+        }
+      ],
+      "order": 2,
+      "required_level": 12,
+      "title": "El séptimo hijo",
+      "xp": 1688
+    },
+    "quest_tablas_01": {
+      "choices": [],
+      "description": "Quédate con los troncos. Podrías usarlos para hacer unas tablas, lo suficiente para fabricar algo para defenderte. El hacha está ahí.\n\nIba a hacer otro ataúd, pero los muertos pueden esperar. Ya vi a muchos salir de la ciudad sin nada en las manos.",
+      "gold": 15,
+      "id": "quest_tablas_01",
+      "items": [],
+      "npc": "tadeo",
+      "npc_name": "Tadeo",
+      "objectives": [
+        {
+          "count": 1,
+          "text": "Usar el hacha de carpintería"
+        },
+        {
+          "count": 3,
+          "text": "Cortar tres tablas de nogal"
+        }
+      ],
+      "order": 2,
+      "required_level": 1,
+      "title": "Del tronco a la tabla",
+      "xp": 195
+    },
+    "quest_troncos_01": {
+      "choices": [],
+      "description": "Casi todo lo que me piden son ataúdes, y ya no tengo madera. La semana pasada abrí una tumba abandonada para usar las tablas.\n\nJunto al camino del muelle hay unos nogales caídos. Tráeme unos troncos, por favor. No quiero tener que abrir otra.",
+      "gold": 0,
+      "id": "quest_troncos_01",
+      "items": [],
+      "npc": "tadeo",
+      "npc_name": "Tadeo",
+      "objectives": [
+        {
+          "count": 3,
+          "text": "Juntar troncos de nogal junto al camino del muelle"
+        }
+      ],
+      "order": 1,
+      "required_level": 1,
+      "title": "Nogales caídos",
+      "xp": 195
     }
   },
   "recipes": {
@@ -6030,8 +7080,24 @@
       ],
       "name": "Camino del muelle"
     },
+    "frozen-plateau": {
+      "creatures": [
+        {
+          "id": "ice_wolf",
+          "name": "Lobo de hielo"
+        }
+      ],
+      "id": "frozen-plateau",
+      "materials": [],
+      "name": "Meseta Helada"
+    },
     "golden-forest": {
-      "creatures": [],
+      "creatures": [
+        {
+          "id": "chupacabra",
+          "name": "Bebesangres"
+        }
+      ],
       "id": "golden-forest",
       "materials": [
         {
@@ -6045,11 +7111,15 @@
       "creatures": [
         {
           "id": "pombero",
-          "name": "Pombero"
+          "name": "Protector del bosque"
         },
         {
           "id": "lobizon",
-          "name": "Lobizón"
+          "name": "Lobo oscuro"
+        },
+        {
+          "id": "seventh_son",
+          "name": "Séptimo hijo"
         }
       ],
       "id": "haunted-forest",

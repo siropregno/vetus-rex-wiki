@@ -19,5 +19,6 @@ _Weapon · Common_
 
 ## How to get it
 
-- Can drop as random equipment from [Pombero](../creatures/pombero.md), [Pombero](../creatures/pombero.md) (elite), [Fire Spider](../creatures/fire_spider.md), [Lobizon](../creatures/lobizon.md), [Lobizon](../creatures/lobizon.md) (elite), [Spider Matriarch](../creatures/spider_matriarch.md)
+- Can drop as random equipment from [Forest Keeper](../creatures/pombero.md), [Forest Keeper](../creatures/pombero.md) (elite), [Bloodeater](../creatures/chupacabra.md), [Bloodeater](../creatures/chupacabra.md) (elite), [Fire Spider](../creatures/fire_spider.md), [Dark Wolf](../creatures/lobizon.md), [Dark Wolf](../creatures/lobizon.md) (elite), [Spider Matriarch](../creatures/spider_matriarch.md), [Ice Wolf](../creatures/ice_wolf.md)
+- Reward of the quest [My father's hammer](../quests/quest_pomberos_01.md)
 - Crafted at [Smithing](../recipes/smithing.md)

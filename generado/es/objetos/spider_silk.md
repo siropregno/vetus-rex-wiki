@@ -4,7 +4,7 @@
 
 _Material · Común_
 
-> Hilo de seda fino de las arañas del bosque. Se usa en fabricación y alquimia.
+> Hilo de seda fino de las arañas del bosque.
 
 ## Características
 

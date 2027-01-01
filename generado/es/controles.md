@@ -59,3 +59,12 @@ _Las teclas de fábrica. Se cambian en Opciones > Teclas._
 | Casillero de habilidad 10 | <kbd>0</kbd> |
 | Casillero de habilidad 11 | <kbd>Minus</kbd> |
 | Casillero de habilidad 12 | <kbd>Equal</kbd> |
+
+## Consumibles
+
+| Acción | Tecla |
+|---|---|
+| Casillero de consumible 1 | <kbd>F1</kbd> |
+| Casillero de consumible 2 | <kbd>F2</kbd> |
+| Casillero de consumible 3 | <kbd>F3</kbd> |
+| Casillero de consumible 4 | <kbd>F4</kbd> |

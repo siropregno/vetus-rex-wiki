@@ -4,7 +4,7 @@
 
 _Material · Common_
 
-> A chunk of iron salvaged from old gear. Used in smithing.
+> A chunk of iron, smelted from ore or salvaged from old gear. Used in smithing.
 
 ## Stats
 
@@ -12,7 +12,7 @@ _Material · Common_
 
 ## How to get it
 
-- Sold by [Nivo](../characters/nivo.md) for 36 g
+- Sold by [Bruna](../characters/bruna.md) for 36 g
 - Crafted at [Mining](../recipes/mining.md)
 - Salvaging iron gear at the smithy
 

@@ -16,4 +16,4 @@ _Armadura · Común_
 
 ## Cómo se consigue
 
-- Puede caer como equipo al azar de [Araña grande del bosque](../criaturas/forest_spider.md), [Pombero](../criaturas/pombero.md), [Pombero](../criaturas/pombero.md) (élite), [Araña de fuego](../criaturas/fire_spider.md), [Lobizón](../criaturas/lobizon.md)
+- Puede caer como equipo al azar de [Araña grande del bosque](../criaturas/forest_spider.md), [Protector del bosque](../criaturas/pombero.md), [Protector del bosque](../criaturas/pombero.md) (élite), [Bebesangres](../criaturas/chupacabra.md), [Bebesangres](../criaturas/chupacabra.md) (élite), [Araña de fuego](../criaturas/fire_spider.md), [Lobo oscuro](../criaturas/lobizon.md)

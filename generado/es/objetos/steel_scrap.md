@@ -4,7 +4,7 @@
 
 _Material · Común_
 
-> Un trozo de acero sacado de equipo viejo. Se usa en herrería.
+> Un trozo de acero, fundido de mineral o sacado de equipo viejo. Se usa en herrería.
 
 ## Características
 

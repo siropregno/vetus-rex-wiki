@@ -19,5 +19,5 @@ _Arma · Común_
 
 ## Cómo se consigue
 
-- Puede caer como equipo al azar de [Araña del bosque](../criaturas/medium_forest_spider.md), [Araña del bosque](../criaturas/medium_forest_spider.md) (élite), [Araña grande del bosque](../criaturas/forest_spider.md), [Pombero](../criaturas/pombero.md)
+- Puede caer como equipo al azar de [Araña del bosque](../criaturas/medium_forest_spider.md), [Araña del bosque](../criaturas/medium_forest_spider.md) (élite), [Araña grande del bosque](../criaturas/forest_spider.md), [Protector del bosque](../criaturas/pombero.md)
 - Se fabrica en [Carpintería](../recetas/carpentry.md)

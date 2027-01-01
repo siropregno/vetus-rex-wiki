@@ -16,4 +16,5 @@ _Material · Común_
 
 ## Se usa en
 
+- Lo pide la misión [Nogales caídos](../misiones/quest_troncos_01.md)
 - Ingrediente de [Tabla de nogal](../objetos/plank_walnut.md) ([Carpintería](../recetas/carpentry.md))

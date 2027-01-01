@@ -1,12 +1,12 @@
-# Going cheap
+# Short of cloth
 
-**Given by:** [Andren](../characters/andren.md) · **Required level:** 1
+**Given by:** [Celso](../characters/celso.md) · **Required level:** 1
 
-> You know what? I could really use some spider fangs. They're great for making really cheap fishing hooks...Oh, but I'm too old for that. Maybe you could hunt some tiny spiders in the forest and get their fangs for me? I'll reward you properly.
+> I have hardly any cloth left, and nothing comes in from outside anymore. I've been trying the silk from the smallest spiders and it can be woven, but I don't know how to fight. Would you bring me some? They're on the road, as soon as you leave the dock. I'll pay you with a little gold and one of the weapons I've been keeping, because nobody here uses them anymore.
 
 ## Objectives
 
-- Kill tiny spiders to get their fangs (×5)
+- Kill tiny spiders to get their silk (×5)
 
 ## Rewards
 

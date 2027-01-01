@@ -4,7 +4,7 @@
 
 _Material · Common_
 
-> A small white flower that grows in the wild. Used in crafting and alchemy.
+> A small white flower that grows in the wild. Used in alchemy.
 
 ## Stats
 

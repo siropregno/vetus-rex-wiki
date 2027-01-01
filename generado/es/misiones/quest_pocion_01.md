@@ -2,7 +2,7 @@
 
 **La da:** [Orvel](../personajes/orvel.md) · **Nivel requerido:** 1
 
-> Cinco margaritas, bien. Ahora algo útil: ve a mi mesa de alquimia, elige la Poción de regeneración y prepárala con esas margaritas. Tarda un momento; retírala cuando esté lista. Tómala cuando una pelea se ponga fea.
+> Con esas alcanza para un frasco. Usa mi mesa, pero deja todo como estaba, porque aquí ya no se consiguen frascos nuevos. Machaca las flores y ponlas a fuego bajo hasta que el agua cambie de color. La que prepares es para ti, guárdala, porque cuando alguien llega mordido no siempre me da el tiempo.
 
 ## Objetivos
 
@@ -11,5 +11,5 @@
 
 ## Recompensas
 
-- 40 de experiencia
+- 195 de experiencia
 - 15 o

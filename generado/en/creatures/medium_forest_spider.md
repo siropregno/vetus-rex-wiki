@@ -1,6 +1,6 @@
 # Forest Spider
 
-_Monster · Normal_
+_Vermin · Normal_
 
 **Where it appears:** [Infested Forest](../zones/infested-forest.md)
 

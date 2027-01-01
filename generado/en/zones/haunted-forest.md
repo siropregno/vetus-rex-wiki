@@ -2,5 +2,6 @@
 
 ## Creatures
 
-- [Pombero](../creatures/pombero.md)
-- [Lobizon](../creatures/lobizon.md)
+- [Forest Keeper](../creatures/pombero.md)
+- [Dark Wolf](../creatures/lobizon.md)
+- [Seventh son](../creatures/seventh_son.md)

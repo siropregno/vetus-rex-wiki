@@ -4,7 +4,7 @@
 
 _Material · Common_
 
-> Fine silk thread from forest spiders. Used in crafting and alchemy.
+> Fine silk thread from forest spiders.
 
 ## Stats
 

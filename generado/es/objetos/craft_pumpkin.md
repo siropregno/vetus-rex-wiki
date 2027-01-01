@@ -4,7 +4,7 @@
 
 _Material · Común_
 
-> Una pequeña calabaza silvestre. Se usa en cocina y fabricación.
+> Una pequeña calabaza silvestre.
 
 ## Características
 

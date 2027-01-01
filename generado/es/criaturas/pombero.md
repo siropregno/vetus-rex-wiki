@@ -1,4 +1,4 @@
-# Pombero
+# Protector del bosque
 
 _Monstruo · Normal_
 

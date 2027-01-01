@@ -7,7 +7,6 @@
 | <img src="../../iconos/hunting_bow_walnut.png" width="32" alt=""> | [Arco de caza (nogal)](hunting_bow_walnut.md) | 1 | Común |
 | <img src="../../iconos/wooden_staff_walnut.png" width="32" alt=""> | [Báculo (nogal)](wooden_staff_walnut.md) | 1 | Común |
 | <img src="../../iconos/long_sword_bronze.png" width="32" alt=""> | [Espada larga (bronce)](long_sword_bronze.md) | 1 | Común |
-| <img src="../../iconos/scythe.png" width="32" alt=""> | [Guadaña](scythe.md) | 1 | Común |
 | <img src="../../iconos/light_axe_bronze.png" width="32" alt=""> | [Hacha ligera (bronce)](light_axe_bronze.md) | 1 | Común |
 | <img src="../../iconos/broken_paddle.png" width="32" alt=""> | [Remo roto](broken_paddle.md) | 1 | Común |
 | <img src="../../iconos/wooden_staff_oak.png" width="32" alt=""> | [Báculo (roble)](wooden_staff_oak.md) | 2 | Común |
@@ -104,4 +103,5 @@
 
 | | Nombre | Nivel | Rareza |
 |---|---|---|---|
+| <img src="../../iconos/nivo_hammer.png" width="32" alt=""> | [Martillo de Nivo](nivo_hammer.md) | 1 | Común |
 | <img src="../../iconos/matriarch_trophy.png" width="32" alt=""> | [Trofeo de la Matriarca](matriarch_trophy.md) | 1 | Raro |

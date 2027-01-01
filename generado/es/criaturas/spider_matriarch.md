@@ -1,6 +1,6 @@
 # Araña matriarca
 
-_Único_
+_Alimaña · Único_
 
 **Dónde aparece:** [Nido de arañas](../zonas/spider-nest.md)
 

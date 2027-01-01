@@ -4,7 +4,7 @@
 
 _Material · Common_
 
-> A chunk of steel salvaged from old gear. Used in smithing.
+> A chunk of steel, smelted from ore or salvaged from old gear. Used in smithing.
 
 ## Stats
 

@@ -1,6 +1,6 @@
 # Fire Spider
 
-_Elite_
+_Vermin · Elite_
 
 **Where it appears:** [Cave Ruins](../zones/cave-ruins.md)
 

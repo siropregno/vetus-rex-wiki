@@ -19,5 +19,5 @@ _Arma · Común_
 
 ## Cómo se consigue
 
-- Puede caer como equipo al azar de [Pombero](../criaturas/pombero.md), [Pombero](../criaturas/pombero.md) (élite), [Araña de fuego](../criaturas/fire_spider.md), [Lobizón](../criaturas/lobizon.md), [Lobizón](../criaturas/lobizon.md) (élite), [Araña matriarca](../criaturas/spider_matriarch.md)
+- Puede caer como equipo al azar de [Protector del bosque](../criaturas/pombero.md), [Protector del bosque](../criaturas/pombero.md) (élite), [Bebesangres](../criaturas/chupacabra.md), [Bebesangres](../criaturas/chupacabra.md) (élite), [Araña de fuego](../criaturas/fire_spider.md), [Lobo oscuro](../criaturas/lobizon.md), [Lobo oscuro](../criaturas/lobizon.md) (élite), [Araña matriarca](../criaturas/spider_matriarch.md), [Lobo de hielo](../criaturas/ice_wolf.md)
 - Se fabrica en [Herrería](../recetas/smithing.md)

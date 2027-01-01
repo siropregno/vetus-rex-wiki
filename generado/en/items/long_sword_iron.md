@@ -19,5 +19,6 @@ _Weapon · Common_
 
 ## How to get it
 
-- Can drop as random equipment from [Forest Spider](../creatures/medium_forest_spider.md), [Forest Spider](../creatures/medium_forest_spider.md) (elite), [Big Forest Spider](../creatures/forest_spider.md), [Pombero](../creatures/pombero.md)
+- Can drop as random equipment from [Forest Spider](../creatures/medium_forest_spider.md), [Forest Spider](../creatures/medium_forest_spider.md) (elite), [Big Forest Spider](../creatures/forest_spider.md), [Forest Keeper](../creatures/pombero.md)
+- Sold by [Bruna](../characters/bruna.md) for 100 g
 - Crafted at [Smithing](../recipes/smithing.md)

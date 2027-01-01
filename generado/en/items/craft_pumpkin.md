@@ -4,7 +4,7 @@
 
 _Material · Common_
 
-> A small wild pumpkin. Used in cooking and crafting.
+> A small wild pumpkin.
 
 ## Stats
 

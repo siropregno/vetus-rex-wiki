@@ -8,7 +8,6 @@
 | <img src="../../iconos/hunting_bow_walnut.png" width="32" alt=""> | [Hunting Bow (walnut)](hunting_bow_walnut.md) | 1 | Common |
 | <img src="../../iconos/light_axe_bronze.png" width="32" alt=""> | [Light Axe (bronze)](light_axe_bronze.md) | 1 | Common |
 | <img src="../../iconos/long_sword_bronze.png" width="32" alt=""> | [Long Sword (bronze)](long_sword_bronze.md) | 1 | Common |
-| <img src="../../iconos/scythe.png" width="32" alt=""> | [Scythe](scythe.md) | 1 | Common |
 | <img src="../../iconos/wooden_staff_walnut.png" width="32" alt=""> | [Wooden Staff (walnut)](wooden_staff_walnut.md) | 1 | Common |
 | <img src="../../iconos/wooden_staff_oak.png" width="32" alt=""> | [Wooden Staff (oak)](wooden_staff_oak.md) | 2 | Common |
 | <img src="../../iconos/hunting_bow_oak.png" width="32" alt=""> | [Hunting Bow (oak)](hunting_bow_oak.md) | 3 | Common |
@@ -105,3 +104,4 @@
 | | Name | Level | Rarity |
 |---|---|---|---|
 | <img src="../../iconos/matriarch_trophy.png" width="32" alt=""> | [Matriarch's Trophy](matriarch_trophy.md) | 1 | Rare |
+| <img src="../../iconos/nivo_hammer.png" width="32" alt=""> | [Nivo's Hammer](nivo_hammer.md) | 1 | Common |

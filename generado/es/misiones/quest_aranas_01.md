@@ -1,12 +1,12 @@
-# A lo barato
+# A falta de tela
 
-**La da:** [Andren](../personajes/andren.md) · **Nivel requerido:** 1
+**La da:** [Celso](../personajes/celso.md) · **Nivel requerido:** 1
 
-> ¿Sabes qué? Me vendrían muy bien unos colmillos de araña. Son geniales para hacer anzuelos bien baratos... Ay, pero ya estoy muy viejo para eso. ¿Podrías cazar algunas arañas diminutas del bosque y conseguirme sus colmillos? Te recompensaré como corresponde.
+> Casi no me queda tela, y de afuera ya no llega nada. Estuve probando con la seda de las arañas más pequeñas y se puede tejer, pero yo no sé pelear. ¿Me traerías un poco? Andan por el camino, apenas sales del muelle. Te pago con algo de oro y con una de las armas que tengo guardadas, porque aquí ya no las usa nadie.
 
 ## Objetivos
 
-- Matar arañas diminutas para obtener colmillos (×5)
+- Matar arañas diminutas para obtener seda (×5)
 
 ## Recompensas
 

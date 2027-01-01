@@ -1,6 +1,6 @@
 # Araña del bosque
 
-_Monstruo · Normal_
+_Alimaña · Normal_
 
 **Dónde aparece:** [Bosque infestado](../zonas/infested-forest.md)
 

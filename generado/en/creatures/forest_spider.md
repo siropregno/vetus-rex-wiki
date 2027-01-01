@@ -1,12 +1,12 @@
 # Big Forest Spider
 
-_Monster · Normal_
+_Vermin · Normal_
 
 **Where it appears:** [Spider Nest](../zones/spider-nest.md)
 
 | Level | Health | Damage | Armor | Speed |
 |---|---|---|---|---|
-| 5 | 85 | 86 | 0 | 3.0 m/s |
+| 5–6 | 85–94 | 86–92 | 0 | 3.0 m/s |
 
 **Powers:** Venomous Bite (rank 3)
 

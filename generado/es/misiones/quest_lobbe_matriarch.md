@@ -2,7 +2,7 @@
 
 **La da:** [Lobbe](../personajes/lobbe.md) · **Nivel requerido:** 10
 
-> Bienvenido, guerrero, si quieres demostrar tu fortaleza y destreza, deberás derrotar a la Araña Matriarca y traerme el trofeo de su caída. Escucha bien: cuando marque un círculo a su alrededor, sal de él, porque un momento después golpea el suelo. Justo después queda atrapada en su tela unos segundos: ese es el momento de pegarle con todo, y aturdirla mientras se prepara corta el golpe. Dos veces en la pelea pone sacos de huevos: rómpelos antes de que eclosionen, el fuego es lo mejor. Cuando ya está muy herida escupe telarañas: sal de la marca o no podrás moverte. No vayas sin compañía.
+> No muy lejos de aquí, habita la Matriarca. Intentamos acabar con ella pero esa noche fui la única que logró escapar con vida. Yo no tendría que estar aquí hablando, debería estar muerta, como el resto.  Necesito que la derrotes. Podrías vengarlos a todos y terminar con esta plaga... Quizás así, podamos volver a vivir.
 
 ## Objetivos
 

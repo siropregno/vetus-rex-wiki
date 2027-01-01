@@ -2,7 +2,7 @@
 
 **La da:** [Orvel](../personajes/orvel.md) · **Nivel requerido:** 1
 
-> Antes de seguir, hazle caso a un viejo: aquí afuera nadie te cura gratis. Junto al camino del muelle crecen margaritas blancas. Recoge cinco y vuelve conmigo. Eso sí, guárdalas... las vas a necesitar.
+> Si te lastimas ahí afuera no voy a poder ir a buscarte, así que te conviene aprender a curarte. Para eso hacen falta margaritas blancas, crecen junto al camino del muelle. Antes las juntaba yo, pero ahora me canso a mitad de camino. Trae algunas y te enseño a prepararlas.
 
 ## Objetivos
 
@@ -10,4 +10,4 @@
 
 ## Recompensas
 
-- 30 de experiencia
+- 195 de experiencia

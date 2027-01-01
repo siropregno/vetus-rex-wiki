@@ -49,12 +49,6 @@
    "model": "m/74ef38ef6dc25aae.glb",
    "glow": "#ffd826"
   },
-  "scythe": {
-   "slot": "MAIN_HAND",
-   "weapon_type": "two_handed",
-   "two_handed": true,
-   "model": "m/610c5f365d419c01.glb"
-  },
   "long_sword_bronze": {
    "slot": "MAIN_HAND",
    "weapon_type": "one_handed",
@@ -442,6 +436,15 @@
     "walk"
    ]
   },
+  "chupacabra": {
+   "model": "m/d8b47bb1d2dbf345.glb",
+   "scale": 1.15,
+   "animations": [
+    "attack",
+    "idle",
+    "walk"
+   ]
+  },
   "fire_spider": {
    "model": "m/3b1ef760d302e1fd.glb",
    "scale": 1.25,
@@ -472,6 +475,24 @@
     "idle",
     "walk"
    ]
+  },
+  "ice_wolf": {
+   "model": "m/62c45c6255fac6ee.glb",
+   "scale": 1,
+   "animations": [
+    "attack",
+    "idle",
+    "walk"
+   ]
+  },
+  "seventh_son": {
+   "model": "m/ea9299d7b867c86b.glb",
+   "scale": 1.9,
+   "animations": [
+    "attack",
+    "idle",
+    "walk"
+   ]
   }
  },
  "npcs": {
@@ -487,15 +508,101 @@
    ],
    "props": []
   },
+  "arbos": {
+   "skin": 3,
+   "face": 0,
+   "hair": 1,
+   "hair_color": 6,
+   "outfit": [
+    "m/3d735fc52f5224e0.webp",
+    "m/a254377b8d19d374.webp",
+    "m/cad0ebc0db464f37.webp"
+   ],
+   "props": [
+    {
+     "container": "hand_r_hold_container",
+     "model": "m/4846445ef93447a6.glb",
+     "transform": [
+      0.97818398475647,
+      0.207740366458893,
+      0,
+      -0.207740366458893,
+      0.97818398475647,
+      0,
+      0,
+      0,
+      1,
+      -0.124533839523792,
+      0.586390614509583,
+      0
+     ]
+    }
+   ]
+  },
+  "bruna": {
+   "skin": 1,
+   "face": 7,
+   "hair": 2,
+   "hair_color": 0,
+   "outfit": [
+    "m/de7988d39100dd58.webp",
+    "m/9c187950d5072dd4.webp",
+    "m/de7988d39100dd58.webp"
+   ],
+   "props": [
+    {
+     "container": "hand_r_hold_container",
+     "model": "m/56787ad38f6c0465.glb",
+     "transform": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0.159081742167473,
+      0
+     ]
+    }
+   ]
+  },
+  "celso": {
+   "skin": 2,
+   "face": 6,
+   "hair": 3,
+   "hair_color": 1,
+   "outfit": [
+    "m/a88555e1e55cd980.webp",
+    "m/a88555e1e55cd980.webp",
+    "m/a88555e1e55cd980.webp"
+   ],
+   "props": []
+  },
+  "irma": {
+   "skin": 2,
+   "face": 9,
+   "hair": 6,
+   "hair_color": 6,
+   "outfit": [
+    "m/13d67f4ada5ecdae.webp",
+    "m/a254377b8d19d374.webp",
+    "m/13d67f4ada5ecdae.webp"
+   ],
+   "props": []
+  },
   "jaguaru": {
    "skin": 6,
    "face": 5,
    "hair": 0,
    "hair_color": 1,
    "outfit": [
-    "m/7ec752b6092959b0.webp",
-    "m/7ec752b6092959b0.webp",
-    "m/7ec752b6092959b0.webp"
+    "m/cad0ebc0db464f37.webp",
+    "m/cad0ebc0db464f37.webp",
+    "m/cad0ebc0db464f37.webp"
    ],
    "props": []
   },
@@ -523,7 +630,7 @@
    ],
    "props": [
     {
-     "container": "hand_r_container",
+     "container": "hand_r_hold_container",
      "model": "m/56787ad38f6c0465.glb",
      "transform": [
       1,
@@ -536,7 +643,7 @@
       0,
       1,
       0,
-      0,
+      0.159081742167473,
       0
      ]
     }
@@ -563,6 +670,18 @@
     "m/a88555e1e55cd980.webp",
     "m/a88555e1e55cd980.webp",
     "m/a88555e1e55cd980.webp"
+   ],
+   "props": []
+  },
+  "visen": {
+   "skin": 4,
+   "face": 2,
+   "hair": 4,
+   "hair_color": 1,
+   "outfit": [
+    "m/a254377b8d19d374.webp",
+    "m/a254377b8d19d374.webp",
+    "m/a254377b8d19d374.webp"
    ],
    "props": []
   }

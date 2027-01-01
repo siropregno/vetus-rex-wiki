@@ -1,12 +1,12 @@
 # Araña grande del bosque
 
-_Monstruo · Normal_
+_Alimaña · Normal_
 
 **Dónde aparece:** [Nido de arañas](../zonas/spider-nest.md)
 
 | Nivel | Vida | Daño | Armadura | Velocidad |
 |---|---|---|---|---|
-| 5 | 85 | 86 | 0 | 3,0 m/s |
+| 5–6 | 85–94 | 86–92 | 0 | 3,0 m/s |
 
 **Poderes:** Mordida venenosa (rango 3)
 

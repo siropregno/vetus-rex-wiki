@@ -4,7 +4,7 @@
 
 _Material · Común_
 
-> Un trozo de bronce sacado de equipo viejo. Se usa en herrería.
+> Un trozo de bronce, fundido de mineral o sacado de equipo viejo. Se usa en herrería.
 
 ## Características
 

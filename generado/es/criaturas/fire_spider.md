@@ -1,6 +1,6 @@
 # Araña de fuego
 
-_Élite_
+_Alimaña · Élite_
 
 **Dónde aparece:** [Ruinas de la Cueva](../zonas/cave-ruins.md)
 

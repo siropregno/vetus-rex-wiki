@@ -1,12 +1,12 @@
-# Lobizon
+# Dark Wolf
 
-_Monster · Normal_
+_Beast · Normal_
 
 **Where it appears:** [Haunted Forest](../zones/haunted-forest.md)
 
 | Level | Health | Damage | Armor | Speed |
 |---|---|---|---|---|
-| 9 | 140 | 70 | 0 | 3.0 m/s |
+| 9–10 | 140–154 | 70–75 | 0 | 3.0 m/s |
 
 **Loot**
 

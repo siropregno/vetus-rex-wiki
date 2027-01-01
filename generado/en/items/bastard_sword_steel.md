@@ -19,4 +19,5 @@ _Weapon · Common_
 
 ## How to get it
 
+- Can drop as random equipment from [Seventh son](../creatures/seventh_son.md)
 - Crafted at [Smithing](../recipes/smithing.md)
